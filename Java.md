@@ -2,11 +2,11 @@ Install Java in Ubuntu by using the command below in your terminal:
 ```
   $ sudo apt-get install openjdk-7-jdk
 ```
-Since Appium requires both the **JAVA_HOME** variable and Java in your path, you need to edit the *~/.bashrc* file by doing the following:
+Since Appium requires both the ``JAVA_HOME`` variable and Java in your path, you need to edit the ``~/.bashrc`` file by doing the following:
 ```
   $ sudo nano ~/.bashrc
 ```
-Then, type your password when prompted. Type the path of the java folder in your computer inside the *~/.bashrc* file as seen below:
+Then, type your password when prompted. Type the path of the java folder in your computer inside the ``~/.bashrc`` file as seen below:
 
 ```python
      export JAVA_HOME="/usr/lib/jvm/java-7-openjdk-amd64"
