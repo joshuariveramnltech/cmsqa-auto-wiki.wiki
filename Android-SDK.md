@@ -35,3 +35,11 @@ Now, set up the path by(``fix according to your path``):
   export ANDROID_SDK_ROOT="$PATH:usr/lib/android-sdk-linux/bin/tools"
   export LD_LIBRARY_PATH="$PATH:usr/lib/android-sdk-linux/bin/tools"
 ```
+
+***
+Running the Android Studio in Ubuntu:
+
+Go to the folder android-studio and open the terminal in the bin folder then type the command:
+```
+  $ ./studio.sh
+```
