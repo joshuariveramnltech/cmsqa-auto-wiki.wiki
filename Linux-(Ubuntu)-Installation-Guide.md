@@ -5,6 +5,6 @@
    * [Ruby](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Ruby)
 * [Grunt-CLI](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Grunt-CLI)
 * [Appium](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium)
-* [Java JRE 6](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Java-JRE-6)
+   * [Appium Doctor](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium-Doctor)
 * [Android SDK](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Android-SDK)
 
