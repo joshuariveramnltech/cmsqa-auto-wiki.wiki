@@ -1,6 +1,6 @@
 ### Automation Setup Guide
 * Mobile
-* Web
+* [Web](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Web-Automation-Setup)
 
 
 ### Installation Guides
