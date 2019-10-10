@@ -1,5 +1,7 @@
+### Installing APPIUM
 
-#### INSTALLATION GUIDES
+
+### Installation Guides
 
 * [Windows](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Windows-Installation-Guide)
 
