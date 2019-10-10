@@ -3,16 +3,20 @@
 * [Web](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Web-Automation-Setup)
 
 
-### Installation Guides
+### UI Automation References
+* Web
+* Mobile
+* Native
+
+
+### Info
 
 * [Windows](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Windows-Installation-Guide)
 * [Linux (Ubuntu)](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Linux-(Ubuntu)-Installation-Guide)
-
+* [Phone Setup](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Phone-Setup)
 
 ***
 
-### Phone Setup
-* [Phone Setup](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Phone-Setup)
 
 ### Company Test Libraries
 * [rf-captchalibrary](https://github.com/MainSystemDev/rf-captchalibrary)
