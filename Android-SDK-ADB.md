@@ -6,6 +6,8 @@ Be sure to tick the terms and conditions when downloading.
 
 https://www.toolsqa.com/mobile-automation/appium/install-android-sdk-adb-on-windows/
 
+***
+
 If you only downloaded the tools:
 
 Make sure in your path, the ``java bin`` is before the ``system32`` since ``SDK Manager`` uses ``java`` which it ends up finding the one in the ``system32`` folder.
@@ -19,6 +21,8 @@ Right click and ``run as administrator`` which should install the basic packages
 ```python
   > sdkmanager “platform-tools” “platforms;android-28”
 ```
+
+***
 
 If you download Android Studio itself:
 
