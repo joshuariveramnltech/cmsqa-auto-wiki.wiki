@@ -1,4 +1,6 @@
-### Installing APPIUM
+### Automation Setup Guide
+* Mobile
+* Web
 
 
 ### Installation Guides
