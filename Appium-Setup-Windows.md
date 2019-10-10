@@ -9,11 +9,6 @@ Needed:
 >NodeJs
 >Microsoft .net Framework
 >Appium Desktop Client
->PDaNet
->Eclipse IDE
 
 
-Phone:
->Enable Developer Options on mobile
->Usb
->Enable Usb thingy 
+
