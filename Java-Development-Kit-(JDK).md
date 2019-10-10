@@ -1,1 +1,53 @@
-.
+Download JAVA 8  from the link(``Make sure to choose Accept License Agreement``):
+
+  https://www.oracle.com/technetwork/java/javase/downloads/jdk12-downloads-5295953.html
+
+Run the installer after downloading. 
+
+To check if Java is automatically set or not do:
+
+```python
+  > javac
+```
+If the display is:
+  >    ‘javac’ is not recognized as an internal or external command, operable program or batch file
+
+You need to set up the Java Environment Variable Path:
+
+```python
+  Open ‘Control Panel’ >> ‘System or Security’ >>‘System’ or right click ‘MyComputer’ >> choose ‘Properties’
+```
+```python
+  >> Choose ‘Advanced System Settings’ >> Under the Advanced tab choose the ‘Environment Variables...’
+```
+
+In the ``Systems Variables``(bottom one), select ``New`` and define the variable name and the variable value as:
+
+```
+  JAVA_HOME
+
+  C:\Program Files\Java\jdk1.8.0_45
+```
+
+For the ``jdk1.8.0_45``, change it to the real location. Modify the value to reflect the real location.
+
+Next, look for the Path in the system variables then press the *Edit…* button. Add the ff:
+
+```
+  %JAVA_HOME%\bin
+```
+Then add it again in the user variables:
+```
+  JAVA_HOME
+  %JAVA_HOME%\bin
+```
+Finally, go to ``Start`` and type ``cmd`` or press the ``Windows key``+``R`` and then type the commands below to the cmd to show Java information:
+```python 
+  > java -version
+```
+or 
+```python 
+  > javac
+``` 
+
+Note: Restart the computer in order to make your system aware of these changes or restart the system once you are done with the complete Appium installation process.
