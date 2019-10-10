@@ -1,3 +1,5 @@
+CMS Automation WIKI
+==============
 Welcome to the cmsqa-auto-wiki wiki!
 
 This wiki contains all the information about CMS Automation.
