@@ -1,3 +1,6 @@
+
+***
+
 ### Appium Setup Windows (Android)
 * [Java Development Kit (JDK)](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Java-Development-Kit-(JDK)) 
 * [Android SDK/ADB](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Android-SDK-ADB)
@@ -23,3 +26,5 @@
 * [Phone Setup](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Phone-Setup)
 
 
+
+***
