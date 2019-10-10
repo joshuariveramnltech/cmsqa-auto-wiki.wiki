@@ -6,7 +6,7 @@ Since Appium requires both the **JAVA_HOME** variable and Java in your path, you
 ```
   $ sudo nano ~/.bashrc
 ```
-Then, type your password when prompted. Type the path of the java folder in your computer inside the *~/.bashrc~* file as seen below:
+Then, type your password when prompted. Type the path of the java folder in your computer inside the *~/.bashrc* file as seen below:
 
 ```python
      export JAVA_HOME="/usr/lib/jvm/java-7-openjdk-amd64"
