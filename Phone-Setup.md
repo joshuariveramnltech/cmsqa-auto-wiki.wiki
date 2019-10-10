@@ -1,1 +1,33 @@
-.
+Enabling Developer Options on Android:
+```python
+  Go to settings >> About Device >> then tap the Build Number 7 times to enable Developer Options.
+```
+
+Once Developer Options is enabled, tap on it and ``enable USB Debugging``. 
+
+***
+
+Select App to be debugged:
+
+It is useful for specifying what app you want to run the script in. Below are the commands and their use.
+
+Get the ``device name``:
+```python
+  > adb devices
+```
+Get the ``appPackage`` and ``appActivity`` 
+```python
+  > adb shell dumpsys window windows|grep mCurrentFocus
+```
+Get the ``platform number``:
+```python
+  > adb shell getprop ro.build.version.release
+```
+
+Note: If the device android version is  4         - ``Appium`` as automation name
+Else if 5 or above(our case)			  - ``uiautomator2`` automation name
+
+If you get:
+>   device unauthorized
+
+Unplug the device and go to ``developer options``, then, revoke all usb debugging authorization. Plug the usb again and choose allow.
