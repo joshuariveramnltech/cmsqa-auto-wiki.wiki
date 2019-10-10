@@ -1,10 +1,10 @@
 
 #### INSTALLATION GUIDES
 
-* [Windows](www.google.com)
+* [Windows](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Windows-Installation-Guide)
 
 
-* [Linux (Ubuntu)](www.google.com)
+* [Linux (Ubuntu)](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Linux-(Ubuntu)-Installation-Guide)
 
 
 ***
