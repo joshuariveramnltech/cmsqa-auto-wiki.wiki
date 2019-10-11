@@ -1,11 +1,14 @@
 ## Editing:
 
+### Step 1:
+
 To use the Appium Inspector, start a new session in Appium, and then click the ``Start Inspector Session``. 
 
 ![Imgur](https://i.imgur.com/SHfAk1n.png)
 
 
 ![Imgur](https://i.imgur.com/C1wzLbK.png)
+
 
 There will be two options:
 ``` 
@@ -14,6 +17,8 @@ There will be two options:
 ```
 
 Automatic server runs the session in the localhost server, while in the Custom server, you are allowed to run it on another server.
+
+### Step 2:
 
 Under the ``Desired Capabilities`` area, a minimum of three values need to be inputted namely the following that will produce the json code below:
 ```json
@@ -26,4 +31,8 @@ Under the ``Desired Capabilities`` area, a minimum of three values need to be in
 
 ![Imgur](https://i.imgur.com/gjTzOlm.png)
 
-The three inputted values under the desired capabilities are: ``deviceName``, ``platformName``, and ``udid``. When done entering the inputs, you may now click the ``start session`` located at the bottom right.
+The three inputted values under the desired capabilities are: ``deviceName``, ``platformName``, and ``udid``.
+
+### Step 3:
+
+When done entering the inputs, you may now click the ``start session`` located at the bottom right.
