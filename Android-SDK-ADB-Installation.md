@@ -15,7 +15,7 @@ The Android SDK (software development kit) is a set of development tools used to
 
 ***
 
-## Windows
+## Windows:
 
 
 
@@ -85,7 +85,7 @@ Verify if the installation is successful by opening a new Command Prompt and typ
 
 ***
 
-## Ubuntu(Linux)
+## Ubuntu(Linux):
 
 ### Step 1:
 
