@@ -79,11 +79,15 @@ Go to ``About Phone``.
 
 ### Step 2:
 
-Tap the 
+Tap the ``Build Number`` **7** times.
+
+![Imgur](https://i.imgur.com/Cbn5f95.png)
 
 ### Step 3:
 
 Once Developer Options is enabled, tap on it and ``enable USB Debugging``. 
+
+![Imgur](https://i.imgur.com/YZsDEJf.png)
 
 ***
 
