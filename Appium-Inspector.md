@@ -1,3 +1,5 @@
+## Editing:
+
 To use the Appium Inspector, start a new session in Appium, and then click the ``Start Inspector Session``. 
 
 ![Imgur](https://i.imgur.com/SHfAk1n.png)
