@@ -1,10 +1,12 @@
-## Contents:
-* [Windows](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Android-SDK-ADB#android-sdk-adb-installation-in-windows)
-* [Ubuntu](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Android-SDK-ADB#android-sdk-adb-installation-in-ubuntu)
+#### To begin your installation of Java, select your Operating System(OS) below:  
+---
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+[<img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Windows_logo_-_2012.svg" alt="windows_logo" width=80px title="Windows" />](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Android-SDK-ADB/_edit#windows)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+[<img src="https://assets.ubuntu.com/v1/57a889f6-ubuntu-logo112.png" alt="ubuntu_logo" width=80px title="Ubuntu" />](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Android-SDK-ADB/_edit#ubuntulinux)
 
 ***
 
-## Android Sdk Adb Installation in Windows
+## Windows
 
 ### Setup/Installation of Android SDK  
 ==============
@@ -89,7 +91,7 @@ Verify if the installation is successful by opening a new Command Prompt and typ
 
 ***
 
-## Android Sdk Adb Installation in Ubuntu
+## Ubuntu(Linux)
 ## Installation:
 
 ### Step 1:
