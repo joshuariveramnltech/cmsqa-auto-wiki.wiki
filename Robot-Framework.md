@@ -19,4 +19,4 @@ Simply open a terminal/cmd and run the following command.
 ![Imgur](https://i.imgur.com/UvPN7qx.png)  
 
 
-You may prompted to update your current installation of pip, you can do so by typing the command given like the example above.
+You may be prompted to update your current installation of pip, you can do so by typing the command given like the example above.
