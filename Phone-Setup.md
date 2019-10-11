@@ -91,12 +91,16 @@ Get the ``device name``:
 
 ![Imgur](https://i.imgur.com/ArZpKLe.png)
 
+![Imgur](https://i.imgur.com/yLdl9UH.png)
+
 ### Ubuntu
 
 Get the ``appPackage`` and ``appActivity`` 
 ```python
   > adb shell dumpsys window windows|grep mCurrentFocus
 ```
+
+![Imgur](https://i.imgur.com/oPo9xRQ.png)
 
 ### Windows
 
@@ -119,6 +123,8 @@ Note: If the device android version is  4         - ``Appium`` as automation nam
 Else if 5 or above(our case)			  - ``uiautomator2`` automation name
 
 ![Imgur](https://i.imgur.com/rMccvAv.png)
+
+![Imgur](https://i.imgur.com/MqLzIbV.png)
 
 If you get:
 >   device unauthorized
