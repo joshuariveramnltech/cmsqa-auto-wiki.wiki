@@ -7,6 +7,10 @@ Once Developer Options is enabled, tap on it and ``enable USB Debugging``.
 
 ***
 
+## Commands
+
+#### Windows | Ubuntu 
+
 Select App to be debugged:
 
 It is useful for specifying what app you want to run the script in. Below are the commands and their use.
@@ -15,10 +19,21 @@ Get the ``device name``:
 ```python
   > adb devices
 ```
+
+#### Ubuntu
+![Imgur](https://i.imgur.com/ArZpKLe.png)
+
 Get the ``appPackage`` and ``appActivity`` 
 ```python
   > adb shell dumpsys window windows|grep mCurrentFocus
 ```
+
+#### Windows
+
+You may use the [Appium Inspector](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium-Inspector) to acquire the appPackage and appActivity.
+
+#### Windows | Ubuntu
+
 Get the ``platform number``:
 ```python
   > adb shell getprop ro.build.version.release
