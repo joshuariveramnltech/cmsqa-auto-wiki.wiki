@@ -1,3 +1,18 @@
+## Setup
+  * [Emulator](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Phone-Setup/_edit#emulator)
+  * [Real Device](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Phone-Setup/_edit#real-device)
+
+## Commands
+  * [Useful Commands](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Phone-Setup/_edit#commands-1)
+
+***
+## Emulator
+
+
+
+***
+## Real Device
+
 Enabling Developer Options on Android:
 ```python
   Go to settings >> About Device >> then tap the Build Number 7 times to enable Developer Options.
