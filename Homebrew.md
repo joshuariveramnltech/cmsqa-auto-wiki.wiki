@@ -6,6 +6,9 @@ To install [Homebrew](https://github.com/Linuxbrew/brew), paste this at the term
 ```
   $ sh -c "$(curl -fsSL https://raw.githubusercontent.com/Linuxbrew/install/master/install.sh)"
 ```
+
+![Imgur](https://i.imgur.com/Cs69XeN.png)
+
 Press ENTER to continue the download and installation of Homebrew. Then, follow the instructions after it mainly the following:
 
 Install the Linuxbrew dependencies:
