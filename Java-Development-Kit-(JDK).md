@@ -45,32 +45,40 @@ In the ``Systems Variables``(bottom one), select ``New`` and define the variable
 
 5. **Add JAVA_HOME to the path by clicking New...**
 
+![Imgur](https://i.imgur.com/TVjhqYN.png)
 
+6. **Type the texts below in the appropriate areas as seen in the image:
 ```
   JAVA_HOME
 
   C:\Program Files\Java\jdk1.8.0_45
 ```
 
+![Imgur](https://i.imgur.com/ifTJjKY.png)
+
 For the ``jdk1.8.0_45``, change it to the real location. Modify the value to reflect the real location.
 
-Next, look for the Path in the system variables then press the *Edit…* button. Add the ff:
+7. Next, look for the Path in the system variables then press the *Edit…* button. Add the ff:
 
 ```
   %JAVA_HOME%\bin
 ```
-Then add it again in the user variables:
-```
-  JAVA_HOME
-  %JAVA_HOME%\bin
-```
+
+![Imgur](https://i.imgur.com/BZnEZvB.png)
+
 Finally, go to ``Start`` and type ``cmd`` or press the ``Windows key``+``R`` and then type the commands below to the cmd to show Java information:
+
 ```python 
   > java -version
 ```
+
+![Imgur](https://i.imgur.com/mUI7d77.png)
+
 or 
 ```python 
   > javac
 ``` 
+
+![Imgur](https://i.imgur.com/eVsEwrt.png)
 
 Note: Restart the computer in order to make your system aware of these changes or restart the system once you are done with the complete Appium installation process.
