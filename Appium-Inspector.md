@@ -1,4 +1,10 @@
 To use the Appium Inspector, start a new session in Appium, and then click the ``Start Inspector Session``. 
+
+![Imgur](https://i.imgur.com/SHfAk1n.png)
+
+
+![Imgur](https://i.imgur.com/C1wzLbK.png)
+
 There will be two options:
 ``` 
   Automatic Server 
@@ -15,4 +21,7 @@ Under the ``Desired Capabilities`` area, a minimum of three values need to be in
     "udid": "emulator-5554" 
   }
 ```
+
+![Imgur](https://i.imgur.com/gjTzOlm.png)
+
 The three inputted values under the desired capabilities are: ``deviceName``, ``platformName``, and ``udid``. When done entering the inputs, you may now click the ``start session`` located at the bottom right.
