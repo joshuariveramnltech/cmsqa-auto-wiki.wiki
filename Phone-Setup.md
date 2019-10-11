@@ -48,6 +48,11 @@ Get the ``appPackage`` and ``appActivity``
 
 You may use the [Appium Inspector](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium-Inspector) to acquire the appPackage and appActivity.
 
+
+Go to ``Actions``, choose ``Device``, and then choose ``Android Activity`` then click ``Current Activity`` or ``Current Package`` depending on your need. A popup like the one seen in the image below will appear:
+
+![Imgur](https://i.imgur.com/gosa9zo.png)
+
 ### Windows | Ubuntu
 
 Get the ``platform number``:
