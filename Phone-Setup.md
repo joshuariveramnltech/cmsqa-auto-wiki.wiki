@@ -57,7 +57,7 @@ Once you click ``Finish``, the device will be created.
 
 ![Imgur](https://i.imgur.com/Z6cnFpw.png)
 
-### Step 5:
+### Step 6:
 
 You may now start your emulator device and use it:
 
