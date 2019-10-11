@@ -9,7 +9,7 @@ To check if Java is automatically set or not do:
 ```python
   > javac
 ```
-![](https://imgur.com/FIoSUx9)
+![Imgur](https://i.imgur.com/FIoSUx9.png)
 
 If the display is:
   >    ‘javac’ is not recognized as an internal or external command, operable program or batch file
@@ -17,13 +17,34 @@ If the display is:
 You need to set up the Java Environment Variable Path:
 
 ```python
-  Open ‘Control Panel’ >> ‘System or Security’ >>‘System’ or right click ‘MyComputer’ >> choose ‘Properties’
+  Open ‘Control Panel’ by typing in start Control Panel >> ‘System and Security’ >>‘System’ or right click ‘MyComputer’ >> choose ‘Properties’
 ```
 ```python
   >> Choose ‘Advanced System Settings’ >> Under the Advanced tab choose the ‘Environment Variables...’
 ```
+Follow the pictures below and click the highlighted areas:
+
+1. **Click Systems and Security once Control Panel has been opened.**
+![Imgur](https://i.imgur.com/YALZ2Lk.png)
+
+
+2. **Click System**
+
+![Imgur](https://i.imgur.com/ecTxsyo.png)
 
 In the ``Systems Variables``(bottom one), select ``New`` and define the variable name and the variable value as:
+
+
+3. **Click Advanced System Settings**
+
+![Imgur](https://i.imgur.com/LV11xNl.png)
+
+4. **Click Environment Variables**
+
+![Imgur](https://i.imgur.com/dC8LpOl.png)
+
+5. **Add JAVA_HOME to the path by clicking New...**
+
 
 ```
   JAVA_HOME
