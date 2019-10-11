@@ -1,5 +1,5 @@
 ## Contents:
-* [Windows](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Android-SDK-ADB/_edit#android-sdk-adb-installation-in-windows)
+* [Windows](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Android-SDK-ADB#android-sdk-adb-installation-in-windows)
 * [Ubuntu](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Android-SDK-ADB#android-sdk-adb-installation-in-ubuntu)
 
 ***
