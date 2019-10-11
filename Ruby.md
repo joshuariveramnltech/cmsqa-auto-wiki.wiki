@@ -24,7 +24,42 @@ Now install the node and npm by putting the commands below:
 Now update ``RubyGems`` and ``Bundler`` by using these commands:
 ```
   $ gem update --system
+```
+If told you do not have enough permission,type: ``sudo gem update --system``
+
+![Imgur](https://i.imgur.com/WAQOdm8.png)
+
+![Imgur](https://i.imgur.com/uSb76XE.png)
+
+```
   $ gem install --no-document bundler
+```
+If the following shows up, do ``sudo gem install --no-document bundler``
+
+![Imgur](https://i.imgur.com/Bp6ztKJ.png)
+
+If successful, this should be the result:
+
+![Imgur](https://i.imgur.com/bJNTh1j.png)
+
+
+```
   $ gem update
+```
+If the following shows up, do ``sudo gem update``:
+
+![Imgur](https://i.imgur.com/Xafe1p5.png)
+
+If successful, this should be the result:
+
+![Imgur](https://i.imgur.com/uwMtAEz.png)
+
+![Imgur](https://i.imgur.com/dsiAXRt.png)
+
+```
   $ gem cleanup
 ```
+If shown you have no permission, do ``sudo gem cleanup``:
+
+![Imgur](https://i.imgur.com/nMRgheO.png)
+
