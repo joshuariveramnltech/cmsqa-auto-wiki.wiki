@@ -2,9 +2,13 @@ Download the ``Android SDK Tools`` in the link below (``go to the bottom of the 
 
 https://developer.android.com/sdk/index.html#Other
 
+![Imgur](https://i.imgur.com/uDPE6Dg.png)
+
 Be sure to tick the terms and conditions when downloading. 
 
 https://www.toolsqa.com/mobile-automation/appium/install-android-sdk-adb-on-windows/
+
+![Imgur](https://i.imgur.com/zeOdNeG.png)
 
 ***
 
@@ -21,7 +25,11 @@ If you download Android Studio itself:
 
 You can customize it depending on whether you will be using a virtual device or an actual device (recommended since it is available). Once the ``android studio`` is downloaded, there will be a setting which will show a dropdown with ``SDK Manager``. Click it and it shall show in the SDK Platforms various versions for the android device operating system. 
 
+![Imgur](https://i.imgur.com/Uk2ZFA6.png)
+
 Download all the SDK components needed. In our case, ``21``(``Android 5.0`` or ``Lollipop``) until ``29``(``Android 10.0`` or ``Q``). 
+
+![Imgur](https://i.imgur.com/rVIZjJ1.png)
 
 Now, set up the path by(``fix according to your path``):
 ```
@@ -43,3 +51,5 @@ Go to the folder android-studio and open the terminal in the bin folder then typ
 ```
   $ ./studio.sh
 ```
+
+![Imgur](https://i.imgur.com/H9szLsC.png)
