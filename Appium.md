@@ -6,11 +6,16 @@
 
 ## Appium Installation in Windows
 
+## Installation:
+
+### Step 1:
 Download ``appium`` in the link below:
 
 https://github.com/appium/appium-desktop/releases/tag/v1.13.0
 
 ![Imgur](https://i.imgur.com/k4ajpOQ.png)
+
+### Step 2:
 
 Then install it as you would. 
 
@@ -25,6 +30,10 @@ Then install it as you would.
 ***
 
 ## Appium Installation in Ubuntu
+
+## Installation:
+
+### Step 1:
 Type the command below to install appium globally:
 ```
   $ npm install -g appium
@@ -32,12 +41,15 @@ Type the command below to install appium globally:
 
 ![Imgur](https://i.imgur.com/HIin8WO.png)
 
+### Step 2:
 In order to install the appium client in your project folder:
 ```
   $ npm install wd
 ```
 
 ![Imgur](https://i.imgur.com/fpbhprN.png)
+
+### Step 3:
 
 To test, type the command below:
 ```
