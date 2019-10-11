@@ -2,16 +2,21 @@ Type the command below to install appium globally:
 ```
   $ npm install -g appium
 ```
+
+![Imgur](https://i.imgur.com/HIin8WO.png)
+
 In order to install the appium client in your project folder:
 ```
   $ npm install wd
 ```
+
+![Imgur](https://i.imgur.com/fpbhprN.png)
+
 To test, type the command below:
 ```
   $ appium
 ```
+
 Should show a response of:
-```
-  [Appium] Welcome to Appium v1.14.0
-  [Appium] Appium REST http interface listener started on 0.0.0.0.:4723
-```
+
+![Imgur](https://i.imgur.com/gALWfYp.png)`
