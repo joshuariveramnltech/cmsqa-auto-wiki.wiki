@@ -37,15 +37,13 @@ In the ``Systems Variables``(bottom one), select ``New`` and define the variable
 
 3. **Click Advanced System Settings**
 
-![Imgur](https://i.imgur.com/LV11xNl.png)
+![Imgur](https://lh3.googleusercontent.com/_KNhU7CfuIsHtdgNQicW6fNo2j_5xK__-Q9FqVIB7kCo33ojogUN3hqHfgZSlAHm8vt6MJjuF2sxxWytxrj1Wlrx81RbP3sb9AWClcXjSui2zKguWo9RNdbi-FB7GF9YgkO77nih-YG1MsBJLwRiu5ZhS71xBljJt12iyFsiFr1eZsv9cp6tYczEMPj-UJ68rt-iEZEi35GSuJaUyXWIvp0lDurYeu1KkNkAXtjBZjuCp0XbUtdCxdXiFPR4pNDrUe-hixpTGxPpgGRrwmgIu4yagXgi9sMZhX9O9lEa_1ZILgG1ouFHIXLEXuqSlcGZ3K6xDjTRm9oNDwrGLkQmnO_Xx-LqmVgpZLCUvIGHW1GaKDVhlCf_fUwCLgqLr1UEuiRjpfsJm-C5EtcG2Nf7bNrbVeQ4XeQzqD__53VRUBgtmDavxT99ZsvQqlL-P6wUnB2Tvewc3F9XX-O_n9i7Y91Tp32HBv2hlszYbaluJZl7lUpDk3Kfw4uA0OmjZuB1Ygq-ecXwVGJNKyQnzJOZ4bkxVJ9PIIP50Gi3rgp9Ld_GZhjORhtnc3g88TaXF4mdDBH5Uje-43zl-yMXZWWw6O1qU1RkHVC5GUvhXzOQfI420Tc8edxTcbAJzwuIpEWZchufCjf_Nl9Q8G3OswH7w5ecDisjxAO-dr0gFcORwsE2H4yyaTlKabifaONosZbMEyxRvvf4JQ52dxs46AlEHFkOEwxxm9QY5vvFg_5Z6jC6dsk=w1531-h766-no)
 
 4. **Click Environment Variables**
 
 ![Imgur](https://i.imgur.com/dC8LpOl.png)
 
 5. **Add JAVA_HOME to the path by clicking New...**
-
-![Imgur](https://i.imgur.com/TVjhqYN.png)
 
 6. **Type the texts below in the appropriate areas as seen in the image:
 ```
@@ -64,7 +62,6 @@ For the ``jdk1.8.0_45``, change it to the real location. Modify the value to ref
   %JAVA_HOME%\bin
 ```
 
-![Imgur](https://i.imgur.com/BZnEZvB.png)
 
 Finally, go to ``Start`` and type ``cmd`` or press the ``Windows key``+``R`` and then type the commands below to the cmd to show Java information:
 
