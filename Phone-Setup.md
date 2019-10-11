@@ -8,6 +8,60 @@
 ***
 ## Emulator
 
+## Setup
+
+### Step 1:
+
+In Android Studio, click on ``Configure`` and then click ``AVD Manager``.
+
+![Imgur](https://i.imgur.com/ubLdUL6.png)
+
+A window, such as the one in the image below although yours will not have the same amount and types of devices, will appear.
+
+![Imgur](https://i.imgur.com/lnsIE6A.png)
+
+### Step 2:
+
+Click on ``Create Virtual Device``.
+
+![Imgur](https://i.imgur.com/c9x7OJ5.png)
+
+### Step 3:
+
+In the window that will appear, you may choose what kind of device you'd like to use, or you may use a new hardware according to your needs or import hardware profiles.
+
+![Imgur](https://i.imgur.com/L3oUu6h.png)
+
+#### New Hardware Profile
+
+![Imgur](https://i.imgur.com/koeTCgG.png)
+
+#### Import Hardware profile
+
+![Imgur](https://i.imgur.com/pBlUKaG.png)
+
+
+### Step 4:
+
+Once you've chosen your device, you will be directed to the ``System Image`` window where you may choose the OS the device will be using. Here you may download a specific OS according to what you need. To see more options, click on the ``x86 Images``
+
+![Imgur](https://i.imgur.com/0xo08uP.png)
+
+### Step 5:
+
+You may choose your device name and your orientation preference in the ``Android Virtual Device (AVD)``
+
+![Imgur](https://i.imgur.com/PFCSCSS.png)
+
+Once you click ``Finish``, the device will be created.
+
+![Imgur](https://i.imgur.com/Z6cnFpw.png)
+
+### Step 5:
+
+You may now start your emulator device and use it:
+
+![Imgur](https://i.imgur.com/l3hX9WD.png)
 
 
 ***
