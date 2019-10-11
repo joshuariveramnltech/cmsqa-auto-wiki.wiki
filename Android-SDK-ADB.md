@@ -1,8 +1,14 @@
+## Contents:
+* [Windows](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Android-SDK-ADB/_edit#android-sdk-adb-installation-in-windows)
+* [Ubuntu](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Android-SDK-ADB#android-sdk-adb-installation-in-ubuntu)
 
+***
 
-Setup/Installation of Android SDK  
+## Android Sdk Adb Installation in Windows
+
+### Setup/Installation of Android SDK  
 ==============
-## Introduction:
+### Introduction:
 The Android SDK (software development kit) is a set of development tools used to develop applications for Android platform. The Android SDK includes the following:
 * Required libraries
 * Debugger
