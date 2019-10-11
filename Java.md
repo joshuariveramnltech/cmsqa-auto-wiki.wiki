@@ -15,7 +15,7 @@ The **Java Development Kit** is an implementation of either one of the Java Plat
 
 #### Step 1:
 
-Download **JAVA 8** by clicking [here.](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.htmll)
+Download **JAVA 8** by clicking [here.](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
 #### Step 2:
 
