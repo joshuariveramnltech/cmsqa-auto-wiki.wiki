@@ -1,15 +1,3 @@
-#### To begin your installation of Java, select your Operating System(OS) below:  
----
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[<img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Windows_logo_-_2012.svg" alt="windows_logo" width=80px title="Windows" />](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Android-SDK-ADB/_edit#windows)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[<img src="https://assets.ubuntu.com/v1/57a889f6-ubuntu-logo112.png" alt="ubuntu_logo" width=80px title="Ubuntu" />](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Android-SDK-ADB/_edit#ubuntulinux)
-
-***
-
-## Windows
-
-### Setup/Installation of Android SDK  
-==============
 ### Introduction:
 The Android SDK (software development kit) is a set of development tools used to develop applications for Android platform. The Android SDK includes the following:
 * Required libraries
@@ -19,10 +7,22 @@ The Android SDK (software development kit) is a set of development tools used to
 * Sample source code
 * Tutorials for the Android OS  
 
+#### To begin your installation of Android SDK, select your Operating System(OS) below:  
+---
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+[<img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Windows_logo_-_2012.svg" alt="windows_logo" width=80px title="Windows" />](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Android-SDK-ADB/_edit#windows)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+[<img src="https://assets.ubuntu.com/v1/57a889f6-ubuntu-logo112.png" alt="ubuntu_logo" width=80px title="Ubuntu" />](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Android-SDK-ADB/_edit#ubuntulinux)
+
+***
+
+## Windows
+
+
+
 ### Pre-requisites:  
 > NOTE: Before doing this method make sure in your path, the __JAVA_HOME__ is before the ``system32`` since ``SDK Manager`` uses ``java`` which it ends up finding the one in the ``system32`` folder.
 
-## Installation:
+### Installation:
 Android SDK can be installed by downloading the latest release of [Android Studio](https://developer.android.com/studio) or downloading only the SDK itself. Both method will yield the same result. But the recommended way of installation is [this](#Installing-Android-Studio-IDE). Should by any chance you choose to install only the SDK Tools, you can refer to this [guide.](https://www.toolsqa.com/mobile-automation/appium/install-android-sdk-adb-on-windows/)
 
 
@@ -92,7 +92,6 @@ Verify if the installation is successful by opening a new Command Prompt and typ
 ***
 
 ## Ubuntu(Linux)
-## Installation:
 
 ### Step 1:
 
