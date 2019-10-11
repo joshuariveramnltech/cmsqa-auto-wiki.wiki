@@ -127,11 +127,13 @@ You can customize it depending on whether you will be using a virtual device or 
 ![Imgur](https://i.imgur.com/Uk2ZFA6.png)
 
 ### Step 3:
+
 Download all the SDK components needed. In our case, ``21``(``Android 5.0`` or ``Lollipop``) until ``29``(``Android 10.0`` or ``Q``). 
 
 ![Imgur](https://i.imgur.com/rVIZjJ1.png)
 
 ### Step 4:
+
 Now, set up the path by(``fix according to your path``):
 ```
   export ANDROID_HOME="/usr/lib/android-sdk-linux/"
