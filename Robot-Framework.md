@@ -1,19 +1,19 @@
-For the ``Robot Framework``:
+### Pre-requisites:  
+Make sure to install first the dependencies below.
+* **Python 3**  
+Download and install the latest stable release of Python by clicking [here](https://www.python.org/downloads/)  
 
-Be sure to have the latest ``python``. Download it from:
+![Imgur](https://i.imgur.com/J3IALa8.png)  
 
-https://www.python.org/downloads/windows/
+* **pip**  
+Since the release of Python 3.4, it comes in bundled with pip, to verify an existing installation, open a terminal/cmd and run  `pip --version`. It should return whatever the version of pip currently installed in your system. Should it be not installed, simply follow this [guide](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Web-Automation-Setup#step-2).
 
-![Imgur](https://i.imgur.com/J3IALa8.png)
-
-Add the path for the pip by adding the following in the Path in the user variables: 
-```
-  C:\Users\username\AppData\Local\Programs\Python\Python37\Scripts 
-```
-
-Then, run the command in command prompt:
-```python
-  > pip install robotframework 
+---
+### Installation Guide:
+With Python 3 and pip installed in your machine, you can now install robotframework.  
+Simply open a terminal/cmd and run the following command.
+```bash
+  pip install robotframework 
 ```
 
 ![Imgur](https://i.imgur.com/UvPN7qx.png)  
