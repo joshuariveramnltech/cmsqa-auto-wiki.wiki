@@ -71,6 +71,17 @@ Enabling Developer Options on Android:
 ```python
   Go to settings >> About Device >> then tap the Build Number 7 times to enable Developer Options.
 ```
+### Step 1:
+
+Go to ``About Phone``.
+
+![Imgur](https://i.imgur.com/8exTlMn.png)
+
+### Step 2:
+
+Tap the 
+
+### Step 3:
 
 Once Developer Options is enabled, tap on it and ``enable USB Debugging``. 
 
