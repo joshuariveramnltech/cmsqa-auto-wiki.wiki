@@ -9,6 +9,7 @@ To check if Java is automatically set or not do:
 ```python
   > javac
 ```
+![](https://imgur.com/FIoSUx9)
 
 If the display is:
   >    ‘javac’ is not recognized as an internal or external command, operable program or batch file
