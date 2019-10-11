@@ -1,6 +1,6 @@
 
 ### Windows Appium Installation Guide (Android)
- * [Java Development Kit (JDK)](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Java) 
+ * [Java](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Java) 
  * [Android SDK/ADB](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Android-SDK-ADB)
  * [NodeJs](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/NodeJs)
  * [Microsoft .Net Framework](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Microsoft-.Net-Framework)
