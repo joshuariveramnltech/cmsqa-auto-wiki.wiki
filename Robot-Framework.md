@@ -8,7 +8,7 @@ https://www.python.org/downloads/windows/
 
 Add the path for the pip by adding the following in the Path in the user variables: 
 ```
-  C:\Users\L\AppData\Local\Programs\Python\Python37\Scripts 
+  C:\Users\username\AppData\Local\Programs\Python\Python37\Scripts 
 ```
 
 Then, run the command in command prompt:
@@ -16,4 +16,7 @@ Then, run the command in command prompt:
   > pip install robotframework 
 ```
 
-![Imgur](https://i.imgur.com/UvPN7qx.png)
+![Imgur](https://i.imgur.com/UvPN7qx.png)  
+
+
+You may prompted to update your current installation of pip, you can do so by typing the command given like the example above.
