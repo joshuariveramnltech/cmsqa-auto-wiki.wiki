@@ -1,3 +1,10 @@
+# Windows Installation in Ubuntu
+
+
+***
+
+# Java Installation in Ubuntu
+
 Install Java in Ubuntu by using the command below in your terminal:
 ```
   $ sudo apt-get install openjdk-7-jdk
