@@ -19,6 +19,8 @@ Should display current version and diagnostic for necessary dependencies. (See `
 
 ### Step 3:
 
+#### Ios
+
 Command for checking dependencies for iOS:
 ```
   # appium-doctor --ios
@@ -27,6 +29,8 @@ Command for checking dependencies for iOS:
 ![Imgur](https://i.imgur.com/9Lxznum.png)
 
 ***
+
+#### Android
 
 Command for checking dependencies for Android:
 ```
