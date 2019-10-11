@@ -1,3 +1,14 @@
+## Contents:
+* [Windows](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Java#windows-installation-in-ubuntu)
+* [Ubuntu](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Java#java-installation-in-ubuntu)
+
+***
+
+## Appium Installation in Windows
+
+***
+
+## Appium Installation in Ubuntu
 Type the command below to install appium globally:
 ```
   $ npm install -g appium
