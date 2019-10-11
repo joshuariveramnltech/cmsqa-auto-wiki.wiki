@@ -6,11 +6,19 @@
 
 ## Java Installation in Windows
 
+## Installation:
+
+### Step 1:
+
 Download JAVA 8  from the link(``Make sure to choose Accept License Agreement``):
 
   https://www.oracle.com/technetwork/java/javase/downloads/jdk12-downloads-5295953.html
 
+### Step 2:
+
 Run the installer after downloading. 
+
+### Step 3:
 
 To check if Java is automatically set or not do:
 
@@ -21,6 +29,8 @@ To check if Java is automatically set or not do:
 
 If the display is:
   >    ‘javac’ is not recognized as an internal or external command, operable program or batch file
+
+### Step 4:
 
 You need to set up the Java Environment Variable Path:
 
@@ -70,7 +80,7 @@ For the ``jdk1.8.0_45``, change it to the real location. Modify the value to ref
   %JAVA_HOME%\bin
 ```
 
-
+### Step 5:
 Finally, go to ``Start`` and type ``cmd`` or press the ``Windows key``+``R`` and then type the commands below to the cmd to show Java information:
 
 ```python 
@@ -92,20 +102,28 @@ Note: Restart the computer in order to make your system aware of these changes o
 
 ## Java Installation in Ubuntu
 
-1. **Install Java in Ubuntu by using the command below in your terminal**:
+## Installation:
+
+### Step 1:
+
+Install Java in Ubuntu by using the command below in your terminal:
 ```
   $ sudo apt-get install openjdk-7-jdk
 ```
 ![Imgur](https://i.imgur.com/CvTArzQ.png)
 
-2. **Since Appium requires both the ``JAVA_HOME`` variable and Java in your path, you need to edit the ``~/.bashrc`` file by doing the following**:
+### Step 2:
+
+Since Appium requires both the ``JAVA_HOME`` variable and Java in your path, you need to edit the ``~/.bashrc`` file by doing the following:
 ```
   $ sudo nano ~/.bashrc
 ```
 
 ![Imgur](https://i.imgur.com/cCt2YLY.png)
 
-3. **Type your password when prompted. Type the path of the java folder in your computer inside the ``~/.bashrc`` file as seen below**:
+### Step 3:
+
+Type your password when prompted. Type the path of the java folder in your computer inside the ``~/.bashrc`` file as seen below:
 
 ```python
      export JAVA_HOME="/usr/lib/jvm/java-7-openjdk-amd64"
@@ -115,7 +133,9 @@ Note: Restart the computer in order to make your system aware of these changes o
   $ source .bashrc
 ```
 
-4. **In order to check the current version of Java that you have, copy the command below and you should get the current version as an output along with the OpenJDK Runtime Environment and the OpenJDK 64-Bit Server VM**:
+### Step 4
+
+In order to check the current version of Java that you have, copy the command below and you should get the current version as an output along with the OpenJDK Runtime Environment and the OpenJDK 64-Bit Server VM:
 
 ```
   $ java -version
