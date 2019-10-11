@@ -26,12 +26,6 @@ The Android SDK (software development kit) is a set of development tools used to
 Android SDK can be installed by downloading the latest release of [Android Studio](https://developer.android.com/studio) or downloading only the SDK itself. Both method will yield the same result. But the recommended way of installation is [this](#Installing-Android-Studio-IDE). Should by any chance you choose to install only the SDK Tools, you can refer to this [guide.](https://www.toolsqa.com/mobile-automation/appium/install-android-sdk-adb-on-windows/)
 
 
-
-https://developer.android.com/sdk/index.html#Other
-
-
-https://www.toolsqa.com/mobile-automation/appium/install-android-sdk-adb-on-windows/
-
 ***
 
 ### Installing Android Studio IDE:
