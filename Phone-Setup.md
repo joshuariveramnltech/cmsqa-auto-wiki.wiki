@@ -20,8 +20,9 @@ Get the ``device name``:
   > adb devices
 ```
 
-#### Ubuntu
 ![Imgur](https://i.imgur.com/ArZpKLe.png)
+
+#### Ubuntu
 
 Get the ``appPackage`` and ``appActivity`` 
 ```python
