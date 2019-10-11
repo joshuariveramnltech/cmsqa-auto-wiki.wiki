@@ -44,6 +44,8 @@ Get the ``platform number``:
 Note: If the device android version is  4         - ``Appium`` as automation name
 Else if 5 or above(our case)			  - ``uiautomator2`` automation name
 
+![Imgur](https://i.imgur.com/rMccvAv.png)
+
 If you get:
 >   device unauthorized
 
