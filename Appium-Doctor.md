@@ -2,39 +2,29 @@ For checking of files install Appium Doctor by typing in root terminal:
 ```
   # npm install -g appium-doctor
 ```
+
+![Imgur](https://i.imgur.com/ZPCSouc.png)
+
 To check:
 ```
   # appium-doctor
 ```
-Should display current version and diagnostic for necessary dependencies.
+Should display current version and diagnostic for necessary dependencies. (See ``appium-doctor --android`` display)
 
 Command for checking dependencies for iOS:
 ```
   # appium-doctor --ios
 ```
+
+![Imgur](https://i.imgur.com/9Lxznum.png)
+
+***
+
 Command for checking dependencies for Android:
 ```
   # appium-doctor --android
 ```
 
-***
+![Imgur](https://i.imgur.com/YZgnzUb.png)
 
-Typing appium-doctor --android will display its version and the necessary dependencies such as:
-   * Node.js binary
-   * Node version
-   * ANDROID_HOME path
-   * JAVA_HOME path
-   * adb
-   * android
-   * emulator
-   * Bin directory of $JAVA_HOME 
 
-And optional dependencies such as:
-   * opencv4nodejs
-   * ffmpeg
-   * mjpeg-consumer
-   * Bundletool.jar
-
-It will show whether those mentioned have been installed or manually set and instructions will be written below the ``### Manual Fixes Needed ###`` and the ``### Optional Manual Fixes ###`` that you can follow to download/install and set the path.
-
-***
