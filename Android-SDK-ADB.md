@@ -62,6 +62,10 @@ A pop-up window will appear. **Click Environment Variables**.
 
 Click ``New…`` in ``System Variables``. Create a new Environment Variable `ANDROID_HOME` and set its value to the path to your Android SDK Installation which could be found in `C:\Users\username\AppData\Local\Android\Sdk`.  
 
+![Imgur](https://i.imgur.com/TVjhqYN.png)
+
+![Imgur](https://i.imgur.com/oR83cyZ.png)
+
 After successfully adding the ANDROID_HOME to the system Variables, you can now add the Android SDK tools needed to your PATH.   
 Add the following values.
 
@@ -70,4 +74,8 @@ Add the following values.
   %ANDROID_HOME%\platform-tools
 ```
 
+![Imgur](https://i.imgur.com/hLX46c0.png)
+
 Verify if the installation is successful by opening a new Command Prompt and typing `adb`. 
+
+![Imgur](https://i.imgur.com/W636Idx.png)
