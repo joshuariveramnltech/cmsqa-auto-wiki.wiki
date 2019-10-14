@@ -29,7 +29,7 @@ Under the ``Desired Capabilities`` area, a minimum of three values need to be in
   }
 ```
 
-![Imgur](https://i.imgur.com/gjTzOlm.png)
+![Imgur](https://i.imgur.com/ndkxZ7V.png)
 
 The three inputted values under the desired capabilities are: ``deviceName``, ``platformName``, and ``udid``.
 
