@@ -39,7 +39,7 @@ Now update ``RubyGems`` and ``Bundler`` by using these commands:
 ```
   $ gem update --system
 ```
-If told you do not have enough permission,type: ``sudo gem update --system``
+If told you do not have enough permission, type: ``sudo gem update --system``
 
 ![Imgur](https://i.imgur.com/WAQOdm8.png)
 
