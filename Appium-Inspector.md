@@ -39,4 +39,3 @@ When done entering the inputs, you may now click the ``start session`` located a
 
 ***
 
-## Ubuntu
