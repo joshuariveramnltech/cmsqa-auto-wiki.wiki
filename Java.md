@@ -15,7 +15,7 @@ The **Java Development Kit** is an implementation of either one of the Java Plat
 
 #### Step 1:
 
-Download **JAVA 8** by clicking [here.](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+Download **JAVA 8** by clicking [here](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
 
 #### Step 2:
 
@@ -38,7 +38,7 @@ Proceed to the next step if the terminal returned something like:
 You need to set up the Java Environment Variable Path:
 
 ```python
-  Open ‘Control Panel’ by typing in start Control Panel >> ‘System and Security’ >>‘System’ or right click ‘MyComputer’ >> choose ‘Properties’
+  Open ‘Control Panel’ by tying in start Control Panel >> ‘System and Security’ >>‘System’ or right click ‘MyComputer’ >> choose ‘Properties’
 ```
 ```python
   >> Choose ‘Advanced System Settings’ >> Under the Advanced tab choose the ‘Environment Variables...’
@@ -112,6 +112,7 @@ Install Java in Ubuntu by using the command below in your terminal:
 ```
   $ sudo apt-get install openjdk-7-jdk
 ```
+
 ![Imgur](https://i.imgur.com/CvTArzQ.png)
 
 #### Step 2:
