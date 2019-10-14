@@ -6,6 +6,7 @@
  * [Microsoft .Net Framework](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Microsoft-.Net-Framework)
  * [Robot Framework](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Robot-Framework)
  * [Appium](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium)
+   * [Appium Doctor](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium-Doctor)
  * Element Inspection Tools:
     * [Appium Inspector](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium-Inspector)
  * Webdrivers
