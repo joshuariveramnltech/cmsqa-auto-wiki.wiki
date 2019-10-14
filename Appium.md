@@ -61,3 +61,37 @@ To test, type the command below:
 Should show a response of:
 
 ![Imgur](https://i.imgur.com/gALWfYp.png)`
+
+***
+
+### In order to be able to use Appium Inspector:
+
+### Step 1:
+
+In order to get an executable application in Ubuntu, go [here](https://github.com/appium/appium-desktop/releases/tag/v1.15.0-1) and download the file ``Appium-linux-1.15.0-1.AppImage``
+
+![Imgur](https://i.imgur.com/b2VdqyU.png)
+
+### Step 2:
+
+Open the terminal in the folder the file is downloaded in. Type the command below to make it executable:
+
+```
+  $ chmod a+x Appium-linux-1.15.0-1.AppImage
+```
+
+### Step 3:
+
+Run the file by typing the command below:
+
+```
+  $ ./Appium-linux-1.15.0-1.AppImage
+```
+
+The terminal should look something like this:
+
+![Imgur](https://i.imgur.com/Z358bxm.png)
+
+### Step 4:
+
+Follow the same steps 
