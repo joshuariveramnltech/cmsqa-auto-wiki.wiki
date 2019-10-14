@@ -6,8 +6,6 @@
 
 ***
 
-***
-
 ## Appium Installation in Windows
 
 ## Installation:
