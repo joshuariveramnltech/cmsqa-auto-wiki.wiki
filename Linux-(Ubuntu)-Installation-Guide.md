@@ -6,5 +6,6 @@
 * [Grunt-CLI](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Grunt-CLI)
 * [Appium](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium)
    * [Appium Doctor](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium-Doctor)
+   * [Appium Inspector](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium-Inspector)
 * [Android SDK ADB](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Android-SDK-ADB-Installation)
 
