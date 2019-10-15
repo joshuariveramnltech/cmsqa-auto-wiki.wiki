@@ -13,7 +13,7 @@ Since the release of Python 3.4, it comes in bundled with pip, to verify an exis
 With Python 3 and pip installed in your machine, you can now install robotframework.  
 Simply open a terminal/cmd and run the following command.
 ```bash
-  pip install robotframework 
+  pip3 install robotframework 
 ```
 
 ![Imgur](https://i.imgur.com/UvPN7qx.png)  
