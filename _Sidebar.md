@@ -19,6 +19,8 @@
 ***
 ### Advanced
 * Robotframework
+  * Creating Test Libraries
+  * Generating Keyword Documentation
 
 ### Company Test Libraries
 * [rf-captchalibrary](https://github.com/MainSystemDev/rf-captchalibrary)
