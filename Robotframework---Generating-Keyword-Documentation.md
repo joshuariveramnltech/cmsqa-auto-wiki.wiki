@@ -19,8 +19,8 @@ sample-library/
   │          └────__init__.py
   └────setup.py         
 ```
-
-The contents of `sample-library/src/MyLibrary/__init__.py`
+---
+**sample-library/src/MyLibrary/__init__.py**
 ```python
 
 from MyLibrary.keywords import libraryOne, libraryTwo
@@ -43,12 +43,13 @@ class MyLibrary(HybridCore):
         pass
 
 ```
-The contents of `sample-library/src/MyLibrary/keywords/__init__.py`
+---
+**sample-library/src/MyLibrary/keywords/__init__.py**
 ```python
 from .keywords import libraryOne, libraryTwo
 ```
-
-The contents of `sample-library/src/MyLibrary/keywords/keywords.py.`
+---
+**sample-library/src/MyLibrary/keywords/keywords.py.**
 ```python
 from robotlibcore import keyword
 
@@ -76,8 +77,9 @@ class libraryTwo(object):
         """
         This keyword has a tag implemented.
         """
+        pass
 ```
-
+---
 Given this Library is installed on your machine. You can now generate your keyword documentation by running:
 ```bash
 python -m robot.libdoc MyLibrary documentation.html
