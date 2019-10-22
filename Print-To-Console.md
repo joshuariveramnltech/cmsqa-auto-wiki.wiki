@@ -107,6 +107,29 @@ Another test of the output:
 
 ![Imgur](https://i.imgur.com/C0N35ox.png)
 
+Another way of running it(using Ubuntu) can be done by following the steps below:
+
+### Step 1:
+Open to the root folder of where your files are:
+
+![Imgur](https://i.imgur.com/qIJV7KD.png)
+
+### Step 2:
+
+Different from where the terminal was opened in Visual Studio Code, the folder where the terminal was opened here is the root folder: ``4wiki``. 
+
+![Imgur](https://i.imgur.com/qIJV7KD.png)
+
+### Step 3:
+
+Once the terminal is open, type the ``robot -d results Forwiki/wiki.robot`` in it. The change in this command compared to the other command you used in Visual Studio Code is the addition of the folder: ``Forwiki`` in the path to get to ``wiki.robot``. 
+
+![Imgur](https://i.imgur.com/fYaAQ6y.png)
+
+The same output as the one shown in Visual Studio Code will appear:
+
+![Imgur](https://i.imgur.com/u1OaUOk.png)
+
 
 
 
