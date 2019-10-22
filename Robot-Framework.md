@@ -1,4 +1,4 @@
-### Pre-requisites:  
+### Prerequisites:  
 Make sure to install first the dependencies below.
 * **Python 3**  
 Download and install the latest stable release of Python by clicking [here](https://www.python.org/downloads/)  
