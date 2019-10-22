@@ -58,6 +58,8 @@ This is the part where you may declare the variables that you are going to use:
 
 ![Imgur](https://i.imgur.com/CKXEaNS.png)
 
+
+
 #### Keywords
 ```robotframework
 *** Keywords ***
@@ -76,11 +78,33 @@ In this part, you may call existing keywords and use them according to what you 
 
 ![Imgur](https://i.imgur.com/hr2Kk8C.png)
 
+``Log To Console`` is a keyword from the ``Robot Framework``'s library:
+
+![Imgur](https://i.imgur.com/IMUkTEe.png)
+
+
+***
+
+To be able see the output of what you currently have, you will need to open the terminal in the root folder. It can be done by doing the steps below:
+
+### Step 1:
+
+Right click the folder and choose ``Open in Terminal``
+
+![Imgur](https://i.imgur.com/CFUV6h8.png)
+
+In the terminal, type ``robot -d results wiki.robot``. ``-d results`` creates a new folder called ``results`` that contains the following files: ``log.html``, ``output.xml``, and ``report.html``. Furthermore, screenshots taken during runtime will be stored in this folder as well. 
+
+![Imgur](https://i.imgur.com/BaYZdSv.png)
+
+Running the command will produce the following output:
+
+![Imgur](https://i.imgur.com/gaxKhZF.png)
+
+Another test of the output:
+
+![Imgur](https://i.imgur.com/C0N35ox.png)
 
 
 
-```robotframework
-*** Test Case ***
-Test
-    Log To Console                      This is a test.
-```
+
