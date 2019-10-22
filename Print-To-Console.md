@@ -19,19 +19,32 @@ In Robot Framework, there are four(4) sections namely:
 * Variable
 * Keywords
 * Test Case
-
+#### Settings
 ```robotframework
 *** Settings ***
 ```
+This is the part where you will indicate the ``Library`` you want to use or a file you want to ``Resource``. 
 
+![Imgur](https://i.imgur.com/ZleM0TL.png)
+
+In ``Resource``, if the file you want to resource is within the same folder the file you want it resourced in, the correct way of resourcing it is as shown above. However, if it is within a folder inside the same folder you are in, the image below is the correct approach(files: ``wiki.robot`` and ``forresource.robot`` are within the folder: ``forwiki``) :
+
+![Imgur](https://i.imgur.com/kM23n2y.png)
+
+If, however, the file you want to resource is outside of the folder you are in, the correct approach in resourcing it would be:
+
+![Imgur](https://i.imgur.com/Gaai05n.png)
+
+
+#### Variable
 ```robotframework
 *** Variable ***
 ```
-
+#### Keywords
 ```robotframework
 *** Keywords ***
 ```
-
+#### Test Case
 ```robotframework
 *** Test Case ***
 ```
