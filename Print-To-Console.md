@@ -21,6 +21,23 @@ In Robot Framework, there are four(4) sections namely:
 * Test Case
 
 ```robotframework
+*** Settings ***
+```
+
+```robotframework
+*** Variable ***
+```
+
+```robotframework
+*** Keywords ***
+```
+
+```robotframework
+*** Test Case ***
+```
+
+
+```robotframework
 *** Test Case ***
 Test
     Log To Console                      This is a test.
