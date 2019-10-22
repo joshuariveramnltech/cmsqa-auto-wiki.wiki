@@ -85,6 +85,8 @@ In this part, you may call existing keywords and use them according to what you 
 
 ***
 
+### Log To Console Keyword
+
 To be able see the output of what you currently have, you will need to open the terminal in the root folder. It can be done by doing the steps below:
 
 ### Step 1:
