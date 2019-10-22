@@ -15,10 +15,10 @@ Create a folder called ``Forwiki`` and create a new file called ``wiki.robot`` a
 ### Step 3:
 
 In Robot Framework, there are four(4) sections namely: 
-* Settings
-* Variable
-* Keywords
-* Test Case
+* [Settings](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Print-To-Console#settings)
+* [Variable](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Print-To-Console#variable)
+* [Keywords](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Print-To-Console#keywords)
+* [Test Case](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Print-To-Console#test-case)
 #### Settings
 ```robotframework
 *** Settings ***
