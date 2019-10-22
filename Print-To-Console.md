@@ -46,7 +46,7 @@ Swapping the place of the file to be resourced: ``forresource.robot`` and ``wiki
 
 ![Imgur](https://i.imgur.com/K2E7lEh.png)
 
-Combining the approaches mentioned above where you will need to get out of the folder you are within, and then you will need to get in another folder to get to the file you want to resource, we will do the approach shown in the image below:
+Combining the approaches mentioned above where you will need to get out of the folder you are within, and then you will need to get in another folder to get to the file you want to resource, you will need to do the approach shown in the image below:
 
 ![Imgur](https://i.imgur.com/5kos91k.png)
 
@@ -54,14 +54,29 @@ Combining the approaches mentioned above where you will need to get out of the f
 ```robotframework
 *** Variable ***
 ```
+This is the part where you may declare the variables that you are going to use:
+
+![Imgur](https://i.imgur.com/CKXEaNS.png)
+
 #### Keywords
 ```robotframework
 *** Keywords ***
 ```
+
+In this part, you may create a method with a specific function by combining a set of keywords that accomplishes a goal or purpose. The name of the keywords may be called in the Test Case area or by other keywords.
+
+![Imgur](https://i.imgur.com/KzzoIq7.png)
+
 #### Test Case
 ```robotframework
 *** Test Case ***
 ```
+
+In this part, you may call existing keywords and use them according to what you want to be tested or what action to ideally be performed is as shown in the image below:
+
+![Imgur](https://i.imgur.com/hr2Kk8C.png)
+
+
 
 
 ```robotframework
