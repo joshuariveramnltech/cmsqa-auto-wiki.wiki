@@ -28,7 +28,9 @@ This is the part where you will indicate the ``Library`` you want to use or a fi
 
 ![Imgur](https://i.imgur.com/ZleM0TL.png)
 
-In ``Resource``, if the file you want to resource is within the same folder the file you want it resourced in, the correct way of resourcing it is as shown above(files: ``wiki.robot`` and ``forresource.robot`` are within the folder: ``forwiki``). However, if it is within a folder inside the same folder you are in, the image below is the correct approach(file: ``wiki.robot`` is within the folder: ``forwiki``, and the file to be resourced: ``forresource.robot`` is within the folder: ``testfolder`` that is inside the folder ``forwiki``) :
+In ``Resource``, if the file you want to resource is within the same folder the file you want it resourced in, the correct way of resourcing it is as shown above(files: ``wiki.robot`` and ``forresource.robot`` are within the folder: ``forwiki``). 
+
+However, if it is within a folder inside the same folder you are in, the image below is the correct approach(file: ``wiki.robot`` is within the folder: ``forwiki``, and the file to be resourced: ``forresource.robot`` is within the folder: ``testfolder`` that is inside the folder ``forwiki``) :
 
 ![Imgur](https://i.imgur.com/kM23n2y.png)
 
