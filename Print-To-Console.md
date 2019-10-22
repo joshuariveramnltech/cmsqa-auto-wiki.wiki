@@ -19,6 +19,7 @@ In Robot Framework, there are four(4) sections namely:
 * [Variable](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Print-To-Console#variable)
 * [Keywords](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Print-To-Console#keywords)
 * [Test Case](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Print-To-Console#test-case)
+
 #### Settings
 ```robotframework
 *** Settings ***
@@ -31,7 +32,7 @@ In ``Resource``, if the file you want to resource is within the same folder the 
 
 ![Imgur](https://i.imgur.com/kM23n2y.png)
 
-If, however, the file you want to resource is outside of the folder you are in, the correct approach in resourcing it would be:
+If, however, the file you want to resource is outside of the folder you are in, the correct approach in resourcing it would be(file: ``wiki.robot`` is within the folder: ``innerfolder``, and the file to be resourced is: ``forresource.robot`` that is within the folder: ``testfolder``):
 
 ![Imgur](https://i.imgur.com/Gaai05n.png)
 
