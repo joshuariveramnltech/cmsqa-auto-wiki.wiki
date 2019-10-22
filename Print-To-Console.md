@@ -38,6 +38,17 @@ If, however, the file you want to resource is outside of the folder you are in, 
 
 ![Imgur](https://i.imgur.com/Gaai05n.png)
 
+As with what was done above, adding another folder where the file to be resourced: ``forresource.robot`` is within the folder: ``anotherfolder`` that is inside the folder:``innerfolder`` which is contained inside the folder: ``testfolder`` will just require you to add another ``../`` in your resource path as shown below:
+
+![Imgur](https://i.imgur.com/WEHrTU8.png)
+
+Swapping the place of the file to be resourced: ``forresource.robot`` and ``wiki.robot`` changes the file path to something that shows the list of folders you need to get into to get to the file to be resourced as shown in the image below:
+
+![Imgur](https://i.imgur.com/K2E7lEh.png)
+
+Combining the approaches mentioned above where you will need to get out of the folder you are within, and then you will need to get in another folder to get to the file you want to resource, we will do the approach shown in the image below:
+
+![Imgur](https://i.imgur.com/5kos91k.png)
 
 #### Variable
 ```robotframework
