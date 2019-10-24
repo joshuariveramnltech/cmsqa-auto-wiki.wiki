@@ -9,11 +9,11 @@ In this part, you will learn the basics of RobotFramework and how to use its com
 
 ---
 ## Project Setup
-### Step 1:
+#### Step 1:
 
 &nbsp;&nbsp;&nbsp; To begin, open your code editor.
 
-### Step 2:
+#### Step 2:
 
 * Create a new folder called ``SampleTestSuite``.
 * Create a new folder inside the `SampleTestSuite` folder named `unit_test` .
@@ -49,284 +49,78 @@ In Robot Framework, there are four(4) sections namely:
 # Implement your test cases here.
 ```
 
-### Settings
+### *** Settings ***
 ```robotframework
 *** Settings ***
+Library                                  SampleLibrary
+Resource                                 resource.robot
+Default Tags                             sample-test-tag
+Variables                                resource-variables.yaml
 ```
-This is the part where you will indicate the ``Library`` you want to use or a file you want to ``Resource``. 
+Settings is usually sits atop of your robot file. It contains all the settings you might have for your robot file like _*Library*_, _*Resource*_, _*Default Tags*_, _*Variables*_, etc.
 
-In ``Resource``, if the file you want to resource is within the same folder the file you want it resourced in, the correct way of resourcing it is as shown above(files: ``wiki.robot`` and ``forresource.robot`` are within the folder: ``forwiki``). 
-
+### *** Variables***
 ```robotframework
+*** Variables***
+${element}                              Hello World!
+```
+Variables contains all your variable declarations. Robot requires that a scalar variable be initiated by a **$** sign followed by an opening and closing curly braces **{}**. It is important to note that variable types are set implicitly, for example:
+```robotframework
+${var}                                 hello world!
+```
+in this example, robot implicitly recognizes the value set to ${var} as a string. What about type *int*?
+```robotframework
+${var}                                 2
+```
+in this example, var is recognized as a type **int**.
+Robot natively support other types of data, but in some cases, robot will require you import the builtin robot library **Collections** to perform operations on array data types such as dictionary or a lists.
+
+### *** Keywords***
+```robotframework
+*** Keywords***
+Print Hello World
+    Log To Console                     Hello World!
+```
+Keywords lets you create a custom keyword atop other existing keywords. 
+
+### *** Test Cases***
+```robotframework
+*** Test Cases***
+This test should print out Hello World
+    Print Hello World
+```
+Test Cases are what the robot runner looks for when executing your robot file. It is made up of keyword components that tests some feature and gives a **PASS** or **FAIL**.  
+With all of that out of the way, let us begin creating your robot test.  
+Open your **test.robot** file.  
+Copy the code below.
+```robotframework
+# Settings here.
 *** Settings ***
-Library          SeleniumLibrary
 
-Resource         forresource.robot
-```
+# Variable declarations here.
+*** Variables ***
 
-However, if it is within a folder inside the same folder you are in like the one shown above,  below is the correct approach(file: ``wiki.robot`` is within the folder: ``forwiki``, and the file to be resourced: ``forresource.robot`` is within the folder: ``testfolder`` that is inside the folder ``forwiki``) :
-
-
-```bash
-4wiki/
- └──forwiki/
-     ├──testfolder/
-     |   └──forresource.robot           
-     └──wiki.robot        
-```
-
-```robotframework
-*** Settings ***
-Library          SeleniumLibrary
-
-Resource         testfolder/forresource.robot
-```
-
-If, however, the file you want to resource is outside of the folder you are in, the correct approach in resourcing it would be(file: ``wiki.robot`` is within the folder: ``innerfolder``, and the file to be resourced is: ``forresource.robot`` that is within the folder: ``testfolder``):
-
-```bash
-4wiki/
- └──forwiki/
-     ├──testfolder/
-     |   └──innerfolder/
-     |       └──wiki.robot           
-     └──forresource.robot        
-```
-
-```robotframework
-*** Settings ***
-Library          SeleniumLibrary
-
-Resource         ../forresource.robot
-```
-
-Another variation similar to with what was done above, adding another folder where the file to be resourced: ``forresource.robot`` is within the folder: ``testfolder`` that has the folder:``innerfolder`` which contains the folder: ``anotherfolder`` will just require you to add another ``../`` in your resource path as shown below:
-
-```bash
-4wiki/
- └──forwiki/
-     ├──testfolder/
-     |   └──innerfolder/
-     |       └──anotherfolder/
-     |           └──wiki.robot           
-     └──forresource.robot        
-```
-
-```robotframework
-*** Settings ***
-Library          SeleniumLibrary
-
-Resource         ../../forresource.robot
-```
-
-Swapping the place of the file to be resourced: ``forresource.robot`` and ``wiki.robot`` changes the file path to something that shows the list of folders you need to get into to get to the file to be resourced as shown below:
-
-```bash
-4wiki/
- └──forwiki/
-     ├──testfolder/
-     |   └──innerfolder/
-     |       └──anotherfolder/
-     |           └──forresource.robot         
-     └──wiki.robot       
-```
-```robotframework
-*** Settings ***
-Library          SeleniumLibrary
-
-Resource         innerfolder/anotherfolder/forresource.robot
-```
-
-Combining the approaches mentioned above where you will need to get out of the folder you are within, and then you will need to get in another folder to get to the file you want to resource, you will need to do the approach shown below(``2innerfolder`` is added):
-```bash
-4wiki/
- └──forwiki/
-     └──testfolder/
-         └──innerfolder/
-             ├──2innerfolder/
-             |   └──forresource.robot  
-             └──anotherfolder/                
-                 └──wiki.robot       
-```
-
-```robotframework
-*** Settings ***
-Library          SeleniumLibrary
-
-Resource         ../2innerfolder/forresource.robot
-```
-
-#### Variable
-```robotframework
-*** Variable ***
-```
-This is the part where you may declare the variables that you are going to use:
-
-```robotframework
-*** Variable ***
-${message}         Hi
-${num}             4
-${element}         "css: .sidenav-sh .list-group-item:nth-child(1)"
-```
-
-#### Keywords
-```robotframework
+# Keywords here
 *** Keywords ***
+
+# Test Cases Here
+*** Test Cases ***
+This should print Hello World to the console.
+    Log To Console                                  Hello World!
 ```
-
-In this part, you may create a method with a specific function by combining a set of keywords that accomplishes a goal or purpose. The name of the keywords may be called in the Test Case area or by other keywords. Keywords can be found in libraries.
-
-```robotframework
-*** Keywords ***
-Show log
-    Log To Console    ${message}
-```
-
-#### Test Case
-```robotframework
-*** Test Case ***
-```
-
-In this part, you may call existing keywords and use them according to what you want to be tested or what action to ideally be performed is as shown in the image below:
-
-```robotframework
-*** Test Case ***
-Testing
-    Show log
-```
-
-``Log To Console`` is a keyword from the ``Robot Framework``'s library:
-
-![Imgur](https://i.imgur.com/IMUkTEe.png)
-
-
-***
-
-### Log To Console Keyword
-
-To be able see the output of what you currently have, you will need to open the terminal in the root folder. It can be done by doing the steps below:
-
-**Current code**:
-
-```robotframework
-*** Variable ***
-${message}            Hi
-
-*** Keywords ***
-Show log
-    Log To Console    ${message}
-
-*** Test Case ***
-Testing
-    Show log
-```
-
-
-### Step 1:
-
-Open the terminal, then type ``robot -d results wiki.robot``. ``-d results`` creates a new folder called ``results`` that contains the following files: ``log.html``, ``output.xml``, and ``report.html``. Furthermore, screenshots taken during run time will be stored in this folder as well. 
-
-Running the command will produce the following output:
-
+save your changes to the file. Now, you can run it. Open up a terminal, navigate to the directory containing the *test.robot* file and run the command below:
 ```bash
-==============================================================================
-Wiki                                                                          
-==============================================================================
-Testing                                                               Hi
-Testing                                                               | PASS |
-------------------------------------------------------------------------------
-Wiki                                                                  | PASS |
-1 critical test, 1 passed, 0 failed
-1 test total, 1 passed, 0 failed
-==============================================================================
-Output:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/output.xml
-Log:     /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/log.html
-Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
+robot test.robot
 ```
+If everything goes right, you should see the text "Hello World!" printed to your console.  
+You have now written a simple robot test. Feel good? Well whatever, lets continue.  
 
-Another test of the output:
+You might have noticed that after the test run, files have been created. This is robotframework's feature of auto-generating test reports. You can open and inspect it to view how the test is generated.  
 
+But doing that makes the directory cluttered and the output files is not contained. Normally we want to store the test results in a specified folder, Robot lets us do that without any third-party installation. To see what I am saying run the command below:
 ```bash
-==============================================================================
-Wiki                                                                          
-==============================================================================
-Testing                                                               This is a test.
-Testing                                                               | PASS |
-------------------------------------------------------------------------------
-Wiki                                                                  | PASS |
-1 critical test, 1 passed, 0 failed
-1 test total, 1 passed, 0 failed
-==============================================================================
-Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
-Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
-Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
+robot -d results test.robot
 ```
-
-***
-
-### TRY:
-
-1. Print to terminal the word, "Spiralworks"
-2. Print to terminal the current date and time.
-
-**Output should be:**
-```bash
-==============================================================================
-Wiki                                                                          
-==============================================================================
-Testing                                                               2019-10-24 14:54:23
-Testing                                                               | PASS |
-------------------------------------------------------------------------------
-Wiki                                                                  | PASS |
-1 critical test, 1 passed, 0 failed
-1 test total, 1 passed, 0 failed
-==============================================================================
-Output:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/output.xml
-Log:     /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/log.html
-Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
-```
-
-3. Add the numbers: ``33`` and ``7``, then display the answer to the terminal. The answer should not be hardcoded. 
-
-**Output should be:**
-```bash
-==============================================================================
-Wiki                                                                          
-==============================================================================
-Testing                                                               40
-Testing                                                               | PASS |
-------------------------------------------------------------------------------
-Wiki                                                                  | PASS |
-1 critical test, 1 passed, 0 failed
-1 test total, 1 passed, 0 failed
-==============================================================================
-Output:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/output.xml
-Log:     /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/log.html
-Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
-```
-
-4. Make two variables and then combine them in the output without creating another variable or using a separate keyword:
-
-     ${var1}     This is:
- 
-     ${var2}     Sparta.
-
-5. With the same two variables above, Log To console the same output but this time, using a new variable called ${ans} to store the combination of the two variables. 
-
-
-**Output for 4 & 5 should be:**
-```bash
-==============================================================================
-Wiki                                                                          
-==============================================================================
-Testing                                                               This is:Sparta.
-Testing                                                               | PASS |
-------------------------------------------------------------------------------
-Wiki                                                                  | PASS |
-1 critical test, 1 passed, 0 failed
-1 test total, 1 passed, 0 failed
-==============================================================================
-Output:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/output.xml
-Log:     /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/log.html
-Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
-```
+Now what?  
+Same thing happened this time, but the notable difference is that a folder named **results** is created and inside it are all the output files.  
+Ok, now we can output text messages in the console, you may ask, "What is the point of that?", well, nothing really, I just want to show you how to run a robot test. 
