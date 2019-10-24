@@ -29,6 +29,8 @@ In Robot Framework, there are four(4) sections namely:
 ```
 This is the part where you will indicate the ``Library`` you want to use or a file you want to ``Resource``. 
 
+In ``Resource``, if the file you want to resource is within the same folder the file you want it resourced in, the correct way of resourcing it is as shown above(files: ``wiki.robot`` and ``forresource.robot`` are within the folder: ``forwiki``). 
+
 ```robotframework
 *** Settings ***
 Library          SeleniumLibrary
@@ -36,7 +38,8 @@ Library          SeleniumLibrary
 Resource         forresource.robot
 ```
 
-In ``Resource``, if the file you want to resource is within the same folder the file you want it resourced in, the correct way of resourcing it is as shown above(files: ``wiki.robot`` and ``forresource.robot`` are within the folder: ``forwiki``). 
+However, if it is within a folder inside the same folder you are in like the one shown above,  below is the correct approach(file: ``wiki.robot`` is within the folder: ``forwiki``, and the file to be resourced: ``forresource.robot`` is within the folder: ``testfolder`` that is inside the folder ``forwiki``) :
+
 
 ```bash
 4wiki/
@@ -46,14 +49,14 @@ In ``Resource``, if the file you want to resource is within the same folder the 
      └──wiki.robot        
 ```
 
-However, if it is within a folder inside the same folder you are in like the one shown above,  below is the correct approach(file: ``wiki.robot`` is within the folder: ``forwiki``, and the file to be resourced: ``forresource.robot`` is within the folder: ``testfolder`` that is inside the folder ``forwiki``) :
-
 ```robotframework
 *** Settings ***
 Library          SeleniumLibrary
 
 Resource         testfolder/forresource.robot
 ```
+
+If, however, the file you want to resource is outside of the folder you are in, the correct approach in resourcing it would be(file: ``wiki.robot`` is within the folder: ``innerfolder``, and the file to be resourced is: ``forresource.robot`` that is within the folder: ``testfolder``):
 
 ```bash
 4wiki/
@@ -63,8 +66,6 @@ Resource         testfolder/forresource.robot
      |       └──wiki.robot           
      └──forresource.robot        
 ```
-
-If, however, the file you want to resource is outside of the folder you are in, the correct approach in resourcing it would be(file: ``wiki.robot`` is within the folder: ``innerfolder``, and the file to be resourced is: ``forresource.robot`` that is within the folder: ``testfolder``):
 
 ```robotframework
 *** Settings ***
