@@ -1,29 +1,55 @@
+## Introduction
 In this part, you will learn the basics of RobotFramework and how to use its commands which can be found in the [**Robot Framework Library**](https://robotframework.org/robotframework/latest/libraries/BuiltIn.html).
 
+### Prerequisites:
+* A Code editor
+> Preferred: Visual Studio Code. 
+* Python 3
+* Robotframework
+
+---
+## Project Setup
 ### Step 1:
 
-Open your chosen editor such as [Visual Studio Code](https://code.visualstudio.com) in order to create a ``.robot`` file.
+&nbsp;&nbsp;&nbsp; To begin, open your code editor.
 
 ### Step 2:
 
-Create a folder called ``Forwiki`` and create a new file called ``wiki.robot`` inside the new folder
+* Create a new folder called ``SampleTestSuite``.
+* Create a new folder inside the `SampleTestSuite` folder named `unit_test` .
+* Under `unit_test` create a file and name it `test.robot`.
 
 ```bash
-4wiki/
- └──forwiki/ 
-     ├──forresource.robot           
-     └──wiki.robot        
+SampleTestSuite/
+ └──unit_test/       
+     └──test.robot       
 ```
-
-### Step 3:
+---
+## Writing your first robotframework test.
 
 In Robot Framework, there are four(4) sections namely: 
-* [Settings/Setting](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Print-To-Console#settings)
-* [Variables/Variable](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Print-To-Console#variable)
-* [Keywords/Keyword](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Print-To-Console#keywords)
-* [Test Case/Test Cases](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Print-To-Console#test-case)
+* [Settings / Setting](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Print-To-Console#settings)
+```robotframework
+*** Settings ***
+# Settings here.
+```
+* [Variables / Variable](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Print-To-Console#variable)
+```robotframework
+*** Variables ***
+# Declare your variables here.
+```
+* [Keywords / Keyword](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Print-To-Console#keywords)
+```robotframework
+*** Keywords ***
+# Create your custom keywords here.
+```
+* [Test Case / Test Cases](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Print-To-Console#test-case)
+```robotframework
+*** Test Cases***
+# Implement your test cases here.
+```
 
-#### Settings
+### Settings
 ```robotframework
 *** Settings ***
 ```
