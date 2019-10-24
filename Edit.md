@@ -1,13 +1,3 @@
-```bash
-4wiki/
-  ├─forwiki/
-  │  └─MyLibrary/
-  |     ├─keywords/
-  |     |  ├─__init__.py
-  |     |  └─keywords.py
-  │     └─__init__.py
-  └─setup.py         
-```
 In this part, you will learn the basics of RobotFramework and how to use its commands which can be found in the [**Robot Framework Library**](https://robotframework.org/robotframework/latest/libraries/BuiltIn.html).
 
 ### Step 1:
@@ -102,7 +92,7 @@ Library          SeleniumLibrary
 Resource         ../../forresource.robot
 ```
 
-Swapping the place of the file to be resourced: ``forresource.robot`` and ``wiki.robot`` changes the file path to something that shows the list of folders you need to get into to get to the file to be resourced as shown in the image below:
+Swapping the place of the file to be resourced: ``forresource.robot`` and ``wiki.robot`` changes the file path to something that shows the list of folders you need to get into to get to the file to be resourced as shown below:
 
 ```bash
 4wiki/
@@ -113,14 +103,30 @@ Swapping the place of the file to be resourced: ``forresource.robot`` and ``wiki
      |           └──forresource.robot         
      └──wiki.robot       
 ```
-
-Combining the approaches mentioned above where you will need to get out of the folder you are within, and then you will need to get in another folder to get to the file you want to resource, you will need to do the approach shown below:
-
 ```robotframework
 *** Settings ***
 Library          SeleniumLibrary
 
 Resource         innerfolder/anotherfolder/forresource.robot
+```
+
+Combining the approaches mentioned above where you will need to get out of the folder you are within, and then you will need to get in another folder to get to the file you want to resource, you will need to do the approach shown below(``2innerfolder`` is added):
+```bash
+4wiki/
+ └──forwiki/
+     └──testfolder/
+         └──innerfolder/
+             ├──2innerfolder/
+             |   └──forresource.robot  
+             └──anotherfolder/                
+                 └──wiki.robot       
+```
+
+```robotframework
+*** Settings ***
+Library          SeleniumLibrary
+
+Resource         ../2innerfolder/forresource.robot
 ```
 
 #### Variable
