@@ -125,7 +125,6 @@ Show log
   END
 
 
-
 *** Test Case ***
 Testing
     Show log
