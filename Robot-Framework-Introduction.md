@@ -1,14 +1,10 @@
 ### Prerequisites:
 * [Robot Framework](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Robot-Framework)
     * [Python 3](https://www.python.org/downloads/)
-
-    **Windows**
-
-     * [Pip](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Web-Automation-Setup#step-2)
-
-    **Ubuntu**
-
-     * [Pip3](https://linuxize.com/post/how-to-install-pip-on-ubuntu-18.04/)
+    * [Pip](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Web-Automation-Setup#step-2)
+**NOTE:** Linux Systems Comes in with Python 2 pre-installed, so installing any version of Python 3 needs to be specified
+as `python3` so that the terminal can distinguish between the two existing python installation, the same thing applies with pip. Since there are 2 python, namely: __Python 2__ & __Python 3__, the pip to be used/installed should be specified,
+so following that concept, pip is for python 2 pip, and pip3 is for python3 pip.
 ***
 ### Introduction
 
