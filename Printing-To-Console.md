@@ -148,7 +148,7 @@ ${element}         "css: .sidenav-sh .list-group-item:nth-child(1)"
 *** Keywords ***
 ```
 
-In this part, you may create a method with a specific function by combining a set of keywords that accomplishes a goal or purpose. The name of the keywords may be called in the Test Case area or by other keywords.
+In this part, you may create a method with a specific function by combining a set of keywords that accomplishes a goal or purpose. The name of the keywords may be called in the Test Case area or by other keywords. Keywords can be found in libraries.
 
 ```robotframework
 *** Keywords ***
@@ -267,7 +267,7 @@ Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
  
      ${var2}     Sparta.
 
-5. With the same two variables above, Log To console the same output but this time, using a new variable called ${ans} to store the combination of the two variables. Feel free to use a keyword to combine them.
+5. With the same two variables above, Log To console the same output but this time, using a new variable called ${ans} to store the combination of the two variables. 
 
 
 **Output for 4 & 5 should be:**
