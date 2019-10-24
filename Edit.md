@@ -182,45 +182,40 @@ To be able see the output of what you currently have, you will need to open the 
 
 ### Step 1:
 
-Right click the folder and choose ``Open in Terminal``
-
-![Imgur](https://i.imgur.com/CFUV6h8.png)
-
-In the terminal, type ``robot -d results wiki.robot``. ``-d results`` creates a new folder called ``results`` that contains the following files: ``log.html``, ``output.xml``, and ``report.html``. Furthermore, screenshots taken during runtime will be stored in this folder as well. 
-
-![Imgur](https://i.imgur.com/BaYZdSv.png)
+Open the terminal, then type ``robot -d results wiki.robot``. ``-d results`` creates a new folder called ``results`` that contains the following files: ``log.html``, ``output.xml``, and ``report.html``. Furthermore, screenshots taken during run time will be stored in this folder as well. 
 
 Running the command will produce the following output:
 
-![Imgur](https://i.imgur.com/gaxKhZF.png)
+```bash
+==============================================================================
+Wiki                                                                          
+==============================================================================
+Testing                                                               Hi
+Testing                                                               | PASS |
+------------------------------------------------------------------------------
+Wiki                                                                  | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
+```
 
 Another test of the output:
 
-![Imgur](https://i.imgur.com/C0N35ox.png)
-
-Another way of running it(using Ubuntu) can be done by following the steps below:
-
-### Step 1:
-Open to the root folder of where your files are:
-
-![Imgur](https://i.imgur.com/qIJV7KD.png)
-
-### Step 2:
-
-Different from where the terminal was opened in Visual Studio Code, the folder where the terminal was opened here is the root folder: ``4wiki``. 
-
-![Imgur](https://i.imgur.com/qIJV7KD.png)
-
-### Step 3:
-
-Once the terminal is open, type the ``robot -d results Forwiki/wiki.robot`` in it. The change in this command compared to the other command you used in Visual Studio Code is the addition of the folder: ``Forwiki`` in the path to get to ``wiki.robot``. 
-
-![Imgur](https://i.imgur.com/fYaAQ6y.png)
-
-The same output as the one shown in Visual Studio Code will appear:
-
-![Imgur](https://i.imgur.com/u1OaUOk.png)
-
-
-
-
+```bash
+==============================================================================
+Wiki                                                                          
+==============================================================================
+Testing                                                               This is a test.
+Testing                                                               | PASS |
+------------------------------------------------------------------------------
+Wiki                                                                  | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
+```
