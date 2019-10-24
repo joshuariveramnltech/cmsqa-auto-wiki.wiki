@@ -71,7 +71,7 @@ If, however, the file you want to resource is outside of the folder you are in, 
 *** Settings ***
 Library          SeleniumLibrary
 
-Resource         .../forresource.robot
+Resource         ../forresource.robot
 ```
 
 Another variation similar to with what was done above, adding another folder where the file to be resourced: ``forresource.robot`` is within the folder: ``testfolder`` that has the folder:``innerfolder`` which contains the folder: ``anotherfolder`` will just require you to add another ``../`` in your resource path as shown below:
@@ -219,6 +219,8 @@ Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
 Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
 Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
 ```
+
+***
 
 ### TRY:
 
