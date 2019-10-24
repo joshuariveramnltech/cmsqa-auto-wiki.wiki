@@ -17,13 +17,11 @@ Open your chosen editor such as [Visual Studio Code](https://code.visualstudio.c
 
 ### Step 2:
 
-Create a folder called ``Forwiki`` and create a new file called ``wiki.robot``
+Create a folder called ``Forwiki`` and create a new file called ``wiki.robot`` inside the new folder
 
 ```bash
-4wiki
- └────forwiki 
-         |  
-         |          
+4wiki/
+ └────forwiki/            
          └────wiki.robot        
 ```
 
