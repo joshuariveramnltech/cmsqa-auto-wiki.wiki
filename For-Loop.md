@@ -121,7 +121,7 @@ Show log
   ...    ONE    ISA 
   ...   TWO     DALAWA
   ...   THREE   TATLO
-    Log To Console    "${eng}"'s Tagalog translation is "${tag}"
+    Log To Console    ${\n}"${eng}"'s Tagalog translation is "${tag}"
   END
 
 
@@ -135,8 +135,11 @@ Testing
 ==============================================================================
 Loop                                                                          
 ==============================================================================
-Testing                                                               "ONE"'s Tagalog translation is "ISA"
+Testing
+"ONE"'s Tagalog translation is "ISA"
+
 "TWO"'s Tagalog translation is "DALAWA"
+
 "THREE"'s Tagalog translation is "TATLO"
 Testing                                                               | PASS |
 ------------------------------------------------------------------------------
@@ -148,6 +151,7 @@ Output:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/output.xml
 Log:     /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/log.html
 Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
 ```
+**Note:** ``${\n}`` denotes a new line in your output.
 
 5. Nested Loops:
 
@@ -161,9 +165,9 @@ Show log
 Eval
   [Arguments]        ${varr}
   FOR    ${x}    IN RANGE  1     
-    Log To Console    The passed number is: ${varr}
+    Log To Console    ${\n} The passed number is: ${varr}
   END
-
+```
 
 
 *** Test Case ***
@@ -175,10 +179,14 @@ Testing
 ==============================================================================
 Loop                                                                          
 ==============================================================================
-Testing                                                               The passed number is: 1
-The passed number is: 2
-The passed number is: 3
-The passed number is: 4
+Testing                                                               
+ The passed number is: 1
+
+ The passed number is: 2
+
+ The passed number is: 3
+
+ The passed number is: 4
 Testing                                                               | PASS |
 ------------------------------------------------------------------------------
 Loop                                                                  | PASS |
