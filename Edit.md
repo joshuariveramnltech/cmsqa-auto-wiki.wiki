@@ -136,9 +136,12 @@ Resource         ../2innerfolder/forresource.robot
 ```
 This is the part where you may declare the variables that you are going to use:
 
-![Imgur](https://i.imgur.com/CKXEaNS.png)
-
-
+```robotframework
+*** Variable ***
+${message}         Hi
+${num}             4
+${element}         "css: .sidenav-sh .list-group-item:nth-child(1)"
+```
 
 #### Keywords
 ```robotframework
@@ -147,7 +150,11 @@ This is the part where you may declare the variables that you are going to use:
 
 In this part, you may create a method with a specific function by combining a set of keywords that accomplishes a goal or purpose. The name of the keywords may be called in the Test Case area or by other keywords.
 
-![Imgur](https://i.imgur.com/KzzoIq7.png)
+```robotframework
+*** Keywords ***
+Show log
+    Log To Console    ${message}
+```
 
 #### Test Case
 ```robotframework
@@ -156,7 +163,11 @@ In this part, you may create a method with a specific function by combining a se
 
 In this part, you may call existing keywords and use them according to what you want to be tested or what action to ideally be performed is as shown in the image below:
 
-![Imgur](https://i.imgur.com/hr2Kk8C.png)
+```robotframework
+*** Test Case ***
+Testing
+    Show log
+```
 
 ``Log To Console`` is a keyword from the ``Robot Framework``'s library:
 
