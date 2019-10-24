@@ -189,3 +189,4 @@ Output:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/output.xml
 Log:     /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/log.html
 Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
 ```
+**Note:** The ``[Argument]`` denotes a variable that can be passed to another keyword. In the example above, the keyword ``Eval`` has the code ``[Argument]    ${varr}`` which allows ``Show Log`` to throw a value to ``Eval`` for Eval to use within its loop.  
