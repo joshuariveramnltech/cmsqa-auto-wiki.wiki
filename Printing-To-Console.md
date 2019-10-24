@@ -219,3 +219,70 @@ Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
 Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
 Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
 ```
+
+### TRY:
+
+1. Print to terminal the word, "Spiralworks"
+2. Print to terminal the current date and time.
+
+**Output should be:**
+```bash
+==============================================================================
+Wiki                                                                          
+==============================================================================
+Testing                                                               2019-10-24 14:54:23
+Testing                                                               | PASS |
+------------------------------------------------------------------------------
+Wiki                                                                  | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
+```
+
+3. Add the numbers: ``33`` and ``7``, then display the answer to the terminal. The answer should not be hardcoded. 
+
+**Output should be:**
+```bash
+==============================================================================
+Wiki                                                                          
+==============================================================================
+Testing                                                               40
+Testing                                                               | PASS |
+------------------------------------------------------------------------------
+Wiki                                                                  | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
+```
+
+4. Make two variables and then combine them in the output without creating another variable or using a separate keyword:
+
+     ${var1}     This is:
+ 
+     ${var2}     Sparta.
+
+5. With the same two variables above, Log To console the same output but this time, using a new variable called ${ans} to store the combination of the two variables. Feel free to use a keyword to combine them.
+
+
+**Output for 4 & 5 should be:**
+```bash
+==============================================================================
+Wiki                                                                          
+==============================================================================
+Testing                                                               This is:Sparta.
+Testing                                                               | PASS |
+------------------------------------------------------------------------------
+Wiki                                                                  | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
+```
