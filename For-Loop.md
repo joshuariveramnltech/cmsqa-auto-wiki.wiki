@@ -8,7 +8,7 @@ END
 
 Some actual working loops can be seen below:
 
-**1.** Logs the word, 'Hi', in the console four times.
+1. Logs the word, 'Hi', in the console four times.
 
 ```robotframework
   FOR    ${var}    IN RANGE  1     5
