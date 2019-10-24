@@ -65,9 +65,24 @@ Library          SeleniumLibrary
 Resource         testfolder/forresource.robot
 ```
 
+```bash
+4wiki/
+ └──forwiki/
+     └──testfolder/
+         ├──testfolder/
+         |   └──innerfolder/
+         |       └──wiki.robot           
+         └──forresource.robot        
+```
+
 If, however, the file you want to resource is outside of the folder you are in, the correct approach in resourcing it would be(file: ``wiki.robot`` is within the folder: ``innerfolder``, and the file to be resourced is: ``forresource.robot`` that is within the folder: ``testfolder``):
 
-![Imgur](https://i.imgur.com/Gaai05n.png)
+```robotframework
+*** Settings ***
+Library          SeleniumLibrary
+
+Resource         .../forresource.robot
+```
 
 As with what was done above, adding another folder where the file to be resourced: ``forresource.robot`` is within the folder: ``anotherfolder`` that is inside the folder:``innerfolder`` which is contained inside the folder: ``testfolder`` will just require you to add another ``../`` in your resource path as shown below:
 
