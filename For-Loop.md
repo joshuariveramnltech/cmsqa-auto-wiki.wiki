@@ -325,7 +325,9 @@ Log:     /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/log.html
 Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
 ```
 
-5. Using three loops: one for the main loop, one for the english, and then one for the opposite, display an output of the words ``ONE, TWO, THREE`` (should be in uppercase in your code) with their mirrored version (can be hardcoded). Both mirrored and original version should be displayed in lowercase, no hardcoded output.
+5. Using three loops: one for the main loop, one for the english, and then one for the mirrored, display an output of the words ``ONE, TWO, THREE`` (should be in uppercase in your code) with their mirrored version (can be hardcoded).
+
+Both mirrored and original version should be displayed in lowercase, no hardcoded output.
 
 ***Output Expected:***
 
