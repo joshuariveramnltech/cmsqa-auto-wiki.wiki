@@ -325,4 +325,34 @@ Log:     /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/log.html
 Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
 ```
 
-5.
+5. Using three loops: one for the main loop, one for the english, and then one for the opposite, display an output of the words ``ONE, TWO, THREE`` (should be in uppercase in your code) with their mirrored version. Both mirrored and original version should be displayed in lowercase, no hardcoded output.
+
+***Output Expected:***
+
+```bash
+==============================================================================
+Loop                                                                          
+==============================================================================
+Testing                                                               
+ Eng: one
+
+ Opposite: eno
+
+ Eng: two
+
+ Opposite: owt
+
+ Eng: three
+
+ Opposite: eerht
+Testing                                                               | PASS |
+------------------------------------------------------------------------------
+Loop                                                                  | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
+```
+ 
