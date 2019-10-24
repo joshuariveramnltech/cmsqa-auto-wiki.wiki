@@ -8,7 +8,7 @@ END
 
 Some actual working loops can be seen below:
 
-1. Logs the word, 'Hi', in the console four times.
+1. This variation uses ``IN RANGE``. The code logs the word, 'Hi', in the terminal four times.
 
 ```robotframework
   FOR    ${var}    IN RANGE  1     5
@@ -36,3 +36,33 @@ Log:     /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/log.html
 Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
 ```
 
+2. Another variation is the use of ``IN`` as given in the template above.
+
+```robotframework
+*** Keywords ***
+Show log
+  FOR    ${var}    IN   cat     dog
+    Log To Console    ${var}
+  END
+
+
+*** Test Case ***
+Testing
+    Show log
+```
+
+```bash
+Wiki                                                                          
+==============================================================================
+Testing                                                               cat
+dog
+Testing                                                               | PASS |
+------------------------------------------------------------------------------
+Wiki                                                                  | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
+```
