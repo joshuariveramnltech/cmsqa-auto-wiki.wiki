@@ -1,14 +1,13 @@
 ```bash
-sample-library/
-  ├────src/
-  │     └───MyLibrary/
-  |          ├────keywords/
-  |          |     ├────__init__.py
-  |          |     ├────keywords.py
-  │          └────__init__.py
-  └────setup.py         
+4wiki/
+  ├─forwiki/
+  │  └─MyLibrary/
+  |     ├─keywords/
+  |     |  ├─__init__.py
+  |     |  └─keywords.py
+  │     └─__init__.py
+  └─setup.py         
 ```
-
 In this part, you will learn the basics of RobotFramework and how to use its commands which can be found in the [**Robot Framework Library**](https://robotframework.org/robotframework/latest/libraries/BuiltIn.html).
 
 ### Step 1:
@@ -21,8 +20,9 @@ Create a folder called ``Forwiki`` and create a new file called ``wiki.robot`` i
 
 ```bash
 4wiki/
- └────forwiki/            
-         └────wiki.robot        
+ └──forwiki/ 
+     ├──forresource.robot           
+     └──wiki.robot        
 ```
 
 ### Step 3:
@@ -39,13 +39,31 @@ In Robot Framework, there are four(4) sections namely:
 ```
 This is the part where you will indicate the ``Library`` you want to use or a file you want to ``Resource``. 
 
-![Imgur](https://i.imgur.com/ZleM0TL.png)
+```robotframework
+*** Settings ***
+Library          SeleniumLibrary
+
+Resource         forresource.robot
+```
 
 In ``Resource``, if the file you want to resource is within the same folder the file you want it resourced in, the correct way of resourcing it is as shown above(files: ``wiki.robot`` and ``forresource.robot`` are within the folder: ``forwiki``). 
 
-However, if it is within a folder inside the same folder you are in, the image below is the correct approach(file: ``wiki.robot`` is within the folder: ``forwiki``, and the file to be resourced: ``forresource.robot`` is within the folder: ``testfolder`` that is inside the folder ``forwiki``) :
+```bash
+4wiki/
+ └──forwiki/
+     ├──testfolder/
+     |   └──forresource.robot           
+     └──wiki.robot        
+```
 
-![Imgur](https://i.imgur.com/kM23n2y.png)
+However, if it is within a folder inside the same folder you are in like the one shown above,  below is the correct approach(file: ``wiki.robot`` is within the folder: ``forwiki``, and the file to be resourced: ``forresource.robot`` is within the folder: ``testfolder`` that is inside the folder ``forwiki``) :
+
+```robotframework
+*** Settings ***
+Library          SeleniumLibrary
+
+Resource         testfolder/forresource.robot
+```
 
 If, however, the file you want to resource is outside of the folder you are in, the correct approach in resourcing it would be(file: ``wiki.robot`` is within the folder: ``innerfolder``, and the file to be resourced is: ``forresource.robot`` that is within the folder: ``testfolder``):
 
