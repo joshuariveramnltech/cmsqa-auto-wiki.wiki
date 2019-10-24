@@ -265,7 +265,7 @@ Log:     /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/log.html
 Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
 ```
 
-3. Using a nested loop, display the number of iterations and the sum of the iteration added to a number more than the current iteration.
+3. Using a nested loop, display: the number of iterations, and the sum by adding the iteration and another value where one is added to the current iteration.
 
 **Output expected:**
 
@@ -292,5 +292,37 @@ Log:     /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/log.html
 Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
 ```
 
-4.
+4. Using a nested loop, display the whole list twice.
+
+**Output Expected:**
+
+```bash
+==============================================================================
+Loop                                                                          
+==============================================================================
+Testing                                                               
+ Display
+
+ this
+
+ output.
+- - - - - -
+
+ Display
+
+ this
+
+ output.
+- - - - - -
+Testing                                                               | PASS |
+------------------------------------------------------------------------------
+Loop                                                                  | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
+```
+
 5.
