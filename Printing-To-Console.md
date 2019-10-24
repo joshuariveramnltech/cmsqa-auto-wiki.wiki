@@ -180,6 +180,22 @@ Testing
 
 To be able see the output of what you currently have, you will need to open the terminal in the root folder. It can be done by doing the steps below:
 
+**Current code**:
+
+```robotframework
+*** Variable ***
+${message}         Hi
+
+*** Keywords ***
+Show log
+    Log To Console    ${message}
+
+*** Test Case ***
+Testing
+    Show log
+```
+
+
 ### Step 1:
 
 Open the terminal, then type ``robot -d results wiki.robot``. ``-d results`` creates a new folder called ``results`` that contains the following files: ``log.html``, ``output.xml``, and ``report.html``. Furthermore, screenshots taken during run time will be stored in this folder as well. 
