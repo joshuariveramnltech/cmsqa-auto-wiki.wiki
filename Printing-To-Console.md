@@ -184,7 +184,7 @@ To be able see the output of what you currently have, you will need to open the 
 
 ```robotframework
 *** Variable ***
-${message}         Hi
+${message}            Hi
 
 *** Keywords ***
 Show log
