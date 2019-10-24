@@ -198,3 +198,99 @@ Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
 ```
 
 **Note:** The ``[Argument]`` denotes a variable that can be passed to another keyword. In the example above, the keyword ``Eval`` has the code ``[Argument]    ${varr}`` which allows ``Show Log`` to throw a value to ``Eval`` for Eval to use within its loop.  
+
+
+***
+
+### TRY:
+
+1. Log to console the contents of a list called @{letters} that contains a to e.
+
+**Output expected:**
+```bash
+==============================================================================
+Loop                                                                          
+==============================================================================
+Testing                                                               
+ a
+
+ b
+
+ c
+
+ d
+
+ e
+Testing                                                               | PASS |
+------------------------------------------------------------------------------
+Loop                                                                  | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
+```
+
+2. Log to console the contents of a list called @{letters} that contains a to e, but this time in a matrix format:
+
+**Output expected:**
+```bash
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
+cmsojtqa01@spiral:~/Desktop/4wiki/Forwiki$ robot -d results loop.robot
+==============================================================================
+Loop                                                                          
+==============================================================================
+Testing                                                               
+['a', 'b', 'c', 'd', 'e']
+
+['a', 'b', 'c', 'd', 'e']
+
+['a', 'b', 'c', 'd', 'e']
+
+['a', 'b', 'c', 'd', 'e']
+
+['a', 'b', 'c', 'd', 'e']
+Testing                                                               | PASS |
+------------------------------------------------------------------------------
+Loop                                                                  | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
+```
+
+3. Using a nested loop, display the number of iterations and the sum of the iteration added to a number more than the current iteration.
+
+**Output expected:**
+
+```bash
+==============================================================================
+Wiki                                                                          
+==============================================================================
+Testing                                                               
+ 1: 3
+
+ 2: 5
+
+ 3: 7
+
+ 4: 9
+Testing                                                               | PASS |
+------------------------------------------------------------------------------
+Wiki                                                                  | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
+```
+
+4.
+5.
