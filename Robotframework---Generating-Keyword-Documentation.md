@@ -15,7 +15,7 @@ sample-library/
   │     └───MyLibrary/
   |          ├────keywords/
   |          |     ├────__init__.py
-  |          |     ├────keywords.py
+  |          |     └─────keywords.py
   │          └────__init__.py
   └────setup.py         
 ```
