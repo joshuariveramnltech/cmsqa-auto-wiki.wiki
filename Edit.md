@@ -68,11 +68,10 @@ Resource         testfolder/forresource.robot
 ```bash
 4wiki/
  └──forwiki/
-     └──testfolder/
-         ├──testfolder/
-         |   └──innerfolder/
-         |       └──wiki.robot           
-         └──forresource.robot        
+     ├──testfolder/
+     |   └──innerfolder/
+     |       └──wiki.robot           
+     └──forresource.robot        
 ```
 
 If, however, the file you want to resource is outside of the folder you are in, the correct approach in resourcing it would be(file: ``wiki.robot`` is within the folder: ``innerfolder``, and the file to be resourced is: ``forresource.robot`` that is within the folder: ``testfolder``):
@@ -84,17 +83,45 @@ Library          SeleniumLibrary
 Resource         .../forresource.robot
 ```
 
-As with what was done above, adding another folder where the file to be resourced: ``forresource.robot`` is within the folder: ``anotherfolder`` that is inside the folder:``innerfolder`` which is contained inside the folder: ``testfolder`` will just require you to add another ``../`` in your resource path as shown below:
+Another variation similar to with what was done above, adding another folder where the file to be resourced: ``forresource.robot`` is within the folder: ``testfolder`` that has the folder:``innerfolder`` which contains the folder: ``anotherfolder`` will just require you to add another ``../`` in your resource path as shown below:
 
-![Imgur](https://i.imgur.com/WEHrTU8.png)
+```bash
+4wiki/
+ └──forwiki/
+     ├──testfolder/
+     |   └──innerfolder/
+     |       └──anotherfolder/
+     |           └──wiki.robot           
+     └──forresource.robot        
+```
+
+```robotframework
+*** Settings ***
+Library          SeleniumLibrary
+
+Resource         ../../forresource.robot
+```
 
 Swapping the place of the file to be resourced: ``forresource.robot`` and ``wiki.robot`` changes the file path to something that shows the list of folders you need to get into to get to the file to be resourced as shown in the image below:
 
-![Imgur](https://i.imgur.com/K2E7lEh.png)
+```bash
+4wiki/
+ └──forwiki/
+     ├──testfolder/
+     |   └──innerfolder/
+     |       └──anotherfolder/
+     |           └──forresource.robot         
+     └──wiki.robot       
+```
 
-Combining the approaches mentioned above where you will need to get out of the folder you are within, and then you will need to get in another folder to get to the file you want to resource, you will need to do the approach shown in the image below:
+Combining the approaches mentioned above where you will need to get out of the folder you are within, and then you will need to get in another folder to get to the file you want to resource, you will need to do the approach shown below:
 
-![Imgur](https://i.imgur.com/5kos91k.png)
+```robotframework
+*** Settings ***
+Library          SeleniumLibrary
+
+Resource         innerfolder/anotherfolder/forresource.robot
+```
 
 #### Variable
 ```robotframework
