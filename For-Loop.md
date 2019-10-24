@@ -70,9 +70,6 @@ Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
 3. Displaying the contents of a list ``@{variable}``
 
 ```robotframework
-
-*** Settings ***
-
 *** Variable ***
 @{list1}         This
 ...              is
@@ -103,6 +100,85 @@ is
 a
 Test
 Run
+Testing                                                               | PASS |
+------------------------------------------------------------------------------
+Loop                                                                  | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
+```
+
+4. Using ``IN ENUMERATE`` inside a loop:
+
+```robotframework
+
+*** Keywords ***
+Show log
+  FOR    ${var}   ${eng}  ${tag}   IN ENUMERATE
+  ...    ONE    ISA 
+  ...   TWO     DALAWA
+  ...   THREE   TATLO
+    Log To Console    "${eng}"'s Tagalog translation is "${tag}"
+  END
+
+
+
+*** Test Case ***
+Testing
+    Show log
+```
+
+```bash
+==============================================================================
+Loop                                                                          
+==============================================================================
+Testing                                                               "ONE"'s Tagalog translation is "ISA"
+"TWO"'s Tagalog translation is "DALAWA"
+"THREE"'s Tagalog translation is "TATLO"
+Testing                                                               | PASS |
+------------------------------------------------------------------------------
+Loop                                                                  | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
+```
+
+5. Nested Loops:
+
+```robotframework
+*** Keywords ***
+Show log
+  FOR    ${var}    IN RANGE  1     5
+    Eval    ${var}
+  END
+
+Eval
+  [Arguments]        ${varr}
+  FOR    ${x}    IN RANGE  1     
+    Log To Console    The passed number is: ${varr}
+  END
+
+
+
+*** Test Case ***
+Testing
+    Show log
+```
+
+```bash
+==============================================================================
+Loop                                                                          
+==============================================================================
+Testing                                                               The passed number is: 1
+The passed number is: 2
+The passed number is: 3
+The passed number is: 4
 Testing                                                               | PASS |
 ------------------------------------------------------------------------------
 Loop                                                                  | PASS |
