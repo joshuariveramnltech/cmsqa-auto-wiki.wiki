@@ -57,7 +57,7 @@ Resource                                 resource.robot
 Default Tags                             sample-test-tag
 Variables                                resource-variables.yaml
 ```
-Settings is usually sits atop of your robot file. It contains all the settings you might have for your robot file like _*Library*_, _*Resource*_, _*Default Tags*_, _*Variables*_, etc.
+Settings usually sits atop of your robot file. It contains all the settings you might have for your robot file like _*Library*_, _*Resource*_, _*Default Tags*_, _*Variables*_, etc.
 
 ### *** Variables***
 ```robotframework
