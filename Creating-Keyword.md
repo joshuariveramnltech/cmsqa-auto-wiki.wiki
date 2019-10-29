@@ -13,12 +13,12 @@ Test Case Name
 ``` 
 
 ### Settings in the Keyword Table
-* [Documentation]()
-* [Tags]()
-* [Arguments]()
-* [Return]()
-* [Teardown]()
-* [Timeout]()
+* [Documentation](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#documentation)
+* [Tags](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#tags)
+* [Arguments](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#arguments)
+* [Return](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#return)
+* [Teardown](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#teardown)
+* [Timeout](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#timeout)
 
 ***
 
