@@ -7,7 +7,9 @@
 ---
 ## KEYWORDS
 
-A keyword has an identical syntax with a test case such that the user keyword names are in the first column like in a test case, and the keywords used within it are either from keywords in test libraries or other user keywords created. To have a clearer idea:
+As mentioned in [keywords](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Printing-To-Console#-keywords), keywords allow you to create a custom keyword using existing keywords from the [Builtin Library](https://robotframework.org/robotframework/latest/libraries/BuiltIn.html#Convert%20To%20Integer) or the other libraries depending on the task needed to be executed.
+
+A keyword has an identical syntax with a test case such that the user keyword names are in the first column like in a test case and the keywords used within it are either from keywords in test libraries or other user keywords created. To have a clearer idea:
 
 ```robotframework
 *** Keywords ***                   
