@@ -12,6 +12,65 @@ Test Case Name
     keyword
 ``` 
 
+Let's try creating a keyword. For this, our goal is to convert a value into binary, bytes, string, and then into integer. To do this, check out the code below:
+
+```robotframework
+*** Variable ***
+${value}                    20
+
+*** Keywords ***
+#convert  82 70 
+
+Conversion Keyword
+    Log To Console          ${\n}This is the original value: ${value}
+
+    ${value}=               Convert To Binary               10
+    Log To Console          ${\n}This is the binary: ${value}
+
+    ${value}=               Convert To Bytes                ff 00 07      
+    Log To Console          ${\n}This is the bytes: ${value}
+
+    Convert To String       ${value}          
+    Log To Console          ${\n}This is the string: ${value}
+
+    ${value}=               Convert To Integer              FF AA               16
+    Log To Console          ${\n}This is the interger: ${value}
+
+
+*** Test Case ***
+Display
+    Conversion Keyword
+```
+
+**OUTPUT**
+
+```bash
+==============================================================================
+Key                                                                           
+==============================================================================
+Display                                                               
+This is the original value: 20
+
+This is the binary: 1010
+
+This is the bytes: ff 00 07
+
+This is the string: ff 00 07
+
+This is the interger: 65450
+Display                                                               | PASS |
+------------------------------------------------------------------------------
+Key                                                                   | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
+```
+
+***
+
 ### Settings in the Keyword Table
 * [Documentation](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#documentation)
 * [Tags](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#tags)
