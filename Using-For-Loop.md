@@ -9,7 +9,8 @@
 * [FOR-IN](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Using-For-Loop#for-in)
 * [FOR-IN-RANGE](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Using-For-Loop#for-in-range)
 * [FOR-IN-ENUMERATE](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Using-For-Loop#for-in)
-*
+* [FOR-IN-ZIP](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Using-For-Loop#for-in-zip)
+* [NESTED LOOP]()
 
 A basic ``For Loop`` in the Robot Framework can be implemented using the format:
 
@@ -170,7 +171,57 @@ Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
 
 **Note:** ``${\n}`` denotes a new line in your output.
 
-5. Nested Loops:
+
+
+### FOR-IN-ZIP
+
+5. ``FOR-IN-ZIP`` allows you to go through several lists without manually having to code to go through each one individually.
+
+```robotframework
+*** Settings ***
+
+*** Variable ***
+@{NUM}         ${1}    ${2}   ${3}
+@{LETTER}      a       b      c
+
+*** Keywords ***
+For-in-Zip
+    FOR     ${num}      ${letter}       IN ZIP      ${NUM}      ${LETTER}
+        Log To Console                  ${\n}The letter is ${letter} and the number is ${num}.
+    END
+
+
+*** Test Case ***
+Testing
+  For-in-Zip
+```
+
+**OUTPUT**
+
+```bash
+robot -d results Forwiki/Conloop.robot
+==============================================================================
+Conloop                                                                       
+==============================================================================
+Testing                                                               
+The letter is a and the number is 1.
+
+The letter is b and the number is 2.
+
+The letter is c and the number is 3.
+Testing                                                               | PASS |
+------------------------------------------------------------------------------
+Conloop                                                               | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
+```
+### NESTED LOOP
+
+6. Nested Loops:
 
 ```robotframework
 *** Keywords ***
@@ -215,52 +266,6 @@ Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
 
 **Note:** The ``[Argument]`` denotes a variable that can be passed to another keyword. In the example above, the keyword ``Eval`` has the code ``[Argument]    ${varr}`` which allows ``Show Log`` to throw a value to ``Eval`` for Eval to use within its loop.  
 
-### FOR-IN-ZIP
-
-6. ``FOR-IN-ZIP`` allows you to go through several lists without manually having to code to go through each one individually.
-
-```robotframework
-*** Settings ***
-
-*** Variable ***
-@{NUM}         ${1}    ${2}   ${3}
-@{LETTER}      a       b      c
-
-*** Keywords ***
-For-in-Zip
-    FOR     ${num}      ${letter}       IN ZIP      ${NUM}      ${LETTER}
-        Log To Console                  ${\n}The letter is ${letter} and the number is ${num}.
-    END
-
-
-*** Test Case ***
-Testing
-  For-in-Zip
-```
-
-**OUTPUT**
-
-```robotframework
-robot -d results Forwiki/Conloop.robot
-==============================================================================
-Conloop                                                                       
-==============================================================================
-Testing                                                               
-The letter is a and the number is 1.
-
-The letter is b and the number is 2.
-
-The letter is c and the number is 3.
-Testing                                                               | PASS |
-------------------------------------------------------------------------------
-Conloop                                                               | PASS |
-1 critical test, 1 passed, 0 failed
-1 test total, 1 passed, 0 failed
-==============================================================================
-Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
-Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
-Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
-```
 
 ***
 
