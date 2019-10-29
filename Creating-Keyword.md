@@ -13,10 +13,18 @@ Test Case Name
 ``` 
 
 ### Settings in the Keyword Table
+* [Documentation]()
+* [Tags]()
+* [Arguments]()
+* [Return]()
+* [Teardown]()
+* [Timeout]()
+
+***
 
 Same with ``Test Cases``, user keywords have similar settings namely the following:
 
-* [Documentation]
+### [Documentation]
 
 ```robotframework
 *** Keywords ***                   
@@ -24,7 +32,7 @@ Keyword Name
     keyword          
 ``` 
 
-* [Tags]
+### [Tags]
 
 ```robotframework
 *** Keywords ***                   
@@ -32,7 +40,7 @@ Keyword Name
     keyword          
 ``` 
 
-* [Arguments]
+### [Arguments]
 
 ```robotframework
 *** Keywords ***                   
@@ -40,7 +48,7 @@ Keyword Name
     keyword          
 ``` 
 
-* [Return]
+### [Return]
 
 
 ```robotframework
@@ -49,7 +57,7 @@ Keyword Name
     keyword          
 ``` 
 
-* [Teardown]
+### [Teardown]
 
 ```robotframework
 *** Keywords ***                   
@@ -57,7 +65,7 @@ Keyword Name
     keyword          
 ``` 
 
-* [Timeout]
+### [Timeout]
 
 ```robotframework
 *** Keywords ***                   
