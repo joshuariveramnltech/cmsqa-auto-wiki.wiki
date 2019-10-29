@@ -20,36 +20,9 @@ END
 ```
 
 Some actual working loops can be seen below:
-### FOR-IN-RANGE
-1. This variation uses ``IN RANGE``. The code logs the word, 'Hello World', in the terminal four times.
 
-```robotframework
-  FOR    ${var}    IN RANGE  1     5
-    Log To Console    Hello World
-  END
-```
-
-**Output**
-```bash
-==============================================================================
-Wiki                                                                          
-==============================================================================
-Testing                                                               Hello World
-Hello World
-Hello World
-Hello World
-Testing                                                               | PASS |
-------------------------------------------------------------------------------
-Wiki                                                                  | PASS |
-1 critical test, 1 passed, 0 failed
-1 test total, 1 passed, 0 failed
-==============================================================================
-Output:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/output.xml
-Log:     /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/log.html
-Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
-```
 ### FOR-IN
-2. Another variation is the use of ``IN`` as given in the template above.
+1. Another variation is the use of ``IN`` as given in the template above.
 
 ```robotframework
 *** Keywords ***
@@ -80,7 +53,7 @@ Log:     /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/log.html
 Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
 ```
 
-3. Displaying the contents of a list ``@{variable}``
+2. Displaying the contents of a list ``@{variable}``
 
 ```robotframework
 *** Variable ***
@@ -123,6 +96,36 @@ Output:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/output.xml
 Log:     /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/log.html
 Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
 ```
+
+### FOR-IN-RANGE
+3. This variation uses ``IN RANGE``. The code logs the word, 'Hello World', in the terminal four times.
+
+```robotframework
+  FOR    ${var}    IN RANGE  1     5
+    Log To Console    Hello World
+  END
+```
+
+**Output**
+```bash
+==============================================================================
+Wiki                                                                          
+==============================================================================
+Testing                                                               Hello World
+Hello World
+Hello World
+Hello World
+Testing                                                               | PASS |
+------------------------------------------------------------------------------
+Wiki                                                                  | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
+```
+
 ### FOR-IN-ENUMERATE
 
 4. Using ``IN ENUMERATE`` inside a loop:
