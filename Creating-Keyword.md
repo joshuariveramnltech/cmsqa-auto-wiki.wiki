@@ -12,7 +12,7 @@ Test Case Name
     keyword
 ``` 
 
-Let's try creating a keyword. For this, our goal is to convert a value into binary, bytes, string, and then into integer. To do this, check out the code below:
+Let's try creating a keyword. For this, our goal is to convert a value into binary, bytes, string, and then into integer. Take a look at the code below:
 
 ```robotframework
 *** Variable ***
