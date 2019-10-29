@@ -19,7 +19,7 @@ Let's try creating a keyword. For this, our goal is to convert a value into bina
 ${value}                    20
 
 *** Keywords ***
-#convert  82 70 
+#convert  20
 
 Conversion Keyword
     Log To Console          ${\n}This is the original value: ${value}
