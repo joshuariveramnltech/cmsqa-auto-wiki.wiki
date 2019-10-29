@@ -1,3 +1,12 @@
+### Prerequisites:
+* A Code editor
+> Preferred: Visual Studio Code. 
+* Python 3
+* Robotframework
+
+---
+## KEYWORDS
+
 A keyword has an identical syntax with a test case such that the user keyword names are in the first column like in a test case, and the keywords used within it are either from keywords in test libraries or other user keywords created. To have a clearer idea:
 
 ```robotframework
