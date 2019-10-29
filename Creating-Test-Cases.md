@@ -4,7 +4,7 @@
 ${value}                    20
 
 *** Keywords ***
-#convert  200 
+#convert  20
 
 
 *** Test Case ***
