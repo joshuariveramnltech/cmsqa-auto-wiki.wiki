@@ -6,6 +6,7 @@
 
 ---
 ## Kinds of For Loop
+* [FOR-IN](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Using-For-Loop#for-in)
 * [FOR-IN-RANGE](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Using-For-Loop#for-in-range)
 * [FOR-IN-ENUMERATE](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Using-For-Loop#for-in)
 *
