@@ -6,6 +6,9 @@
 
 ---
 ## Kinds of For Loop
+* [FOR-IN-RANGE](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Using-For-Loop#for-in-range)
+* [FOR-IN-ENUMERATE](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Using-For-Loop#for-in)
+*
 
 A basic ``For Loop`` in the Robot Framework can be implemented using the format:
 
