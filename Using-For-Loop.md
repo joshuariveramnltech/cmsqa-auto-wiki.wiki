@@ -10,7 +10,7 @@
 * [FOR-IN-RANGE](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Using-For-Loop#for-in-range)
 * [FOR-IN-ENUMERATE](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Using-For-Loop#for-in)
 * [FOR-IN-ZIP](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Using-For-Loop#for-in-zip)
-* [NESTED LOOP]()
+* [NESTED LOOP](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Using-For-Loop#nested-loop)
 
 A basic ``For Loop`` in the Robot Framework can be implemented using the format:
 
@@ -23,7 +23,7 @@ END
 Some actual working loops can be seen below:
 
 ### FOR-IN
-1. Another variation is the use of ``IN`` as given in the template above.
+1. ``FOR-IN`` is the first example that lets you go through the contents of the given variables or contents of a list.
 
 ```robotframework
 *** Keywords ***
@@ -99,7 +99,7 @@ Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
 ```
 
 ### FOR-IN-RANGE
-3. This variation uses ``IN RANGE``. The code logs the word, 'Hello World', in the terminal four times.
+3. ``FOR-IN-RANGE``, the code runs according to the range given.
 
 ```robotframework
   FOR    ${var}    IN RANGE  1     5
@@ -126,10 +126,39 @@ Output:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/output.xml
 Log:     /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/log.html
 Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
 ```
+4.  You can leave the maximum limit as blank if you are unsure how many loops it will take to finish the task at hand.
+
+```robotframework
+*** Keywords ***
+InRange
+    FOR     ${x}        IN RANGE        1       
+        Log To Console      ${x}
+    END
+
+*** Test Case ***
+Testing
+  InRange
+```
+
+```bash
+==============================================================================
+Conloop                                                                       
+==============================================================================
+Testing                                                               0
+Testing                                                               | PASS |
+------------------------------------------------------------------------------
+Conloop                                                               | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
+```
 
 ### FOR-IN-ENUMERATE
 
-4. Using ``IN ENUMERATE`` inside a loop:
+5. Using ``IN ENUMERATE`` inside a loop:
 
 ```robotframework
 
@@ -175,7 +204,7 @@ Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
 
 ### FOR-IN-ZIP
 
-5. ``FOR-IN-ZIP`` allows you to go through several lists without manually having to code to go through each one individually.
+6. ``FOR-IN-ZIP`` allows you to go through several lists without manually having to code to go through each one individually.
 
 ```robotframework
 *** Settings ***
@@ -221,7 +250,7 @@ Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
 ```
 ### NESTED LOOP
 
-6. Nested Loops:
+7. Nested Loops:
 
 ```robotframework
 *** Keywords ***
