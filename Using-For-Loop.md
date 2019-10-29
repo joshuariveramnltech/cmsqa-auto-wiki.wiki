@@ -5,12 +5,14 @@
 * Robotframework
 
 ---
-## Kinds of For Loop
+## For Loop
 * [FOR-IN](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Using-For-Loop#for-in)
 * [FOR-IN-RANGE](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Using-For-Loop#for-in-range)
 * [FOR-IN-ENUMERATE](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Using-For-Loop#for-in)
 * [FOR-IN-ZIP](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Using-For-Loop#for-in-zip)
 * [NESTED LOOP](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Using-For-Loop#nested-loop)
+* [EXITING FOR LOOP]()
+* [CONTINUING FOR LOOP]()
 
 A basic ``For Loop`` in the Robot Framework can be implemented using the format:
 
