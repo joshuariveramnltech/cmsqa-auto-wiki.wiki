@@ -21,7 +21,7 @@ Conversion Keyword
     Log To Console          ${\n}This is the string: ${value}
 
     ${value}=               Convert To Integer              FF AA               16
-    Log To Console          ${\n}This is the interger: ${value}
+    Log To Console          ${\n}This is the integer: ${value}
 ```
 
 **OUTPUT**
@@ -39,7 +39,7 @@ This is the bytes: ff 00 07
 ..
 This is the string: ff 00 07
 ..
-This is the interger: 65450
+This is the integer: 65450
 Conversion Keyword                                                    | PASS |
 ------------------------------------------------------------------------------
 Key                                                                   | PASS |
