@@ -1,3 +1,12 @@
+### Prerequisites:
+* A Code editor
+> Preferred: Visual Studio Code. 
+* Python 3
+* Robotframework
+
+---
+## Using For Loop
+
 A basic ``For Loop`` in the Robot Framework can be implemented using the basic format:
 
 ```robotframework
@@ -8,11 +17,11 @@ END
 
 Some actual working loops can be seen below:
 
-1. This variation uses ``IN RANGE``. The code logs the word, 'Hi', in the terminal four times.
+1. This variation uses ``IN RANGE``. The code logs the word, 'Hello World', in the terminal four times.
 
 ```robotframework
   FOR    ${var}    IN RANGE  1     5
-    Log To Console    Hi
+    Log To Console    Hello World
   END
 ```
 
@@ -21,10 +30,10 @@ Some actual working loops can be seen below:
 ==============================================================================
 Wiki                                                                          
 ==============================================================================
-Testing                                                               Hi
-Hi
-Hi
-Hi
+Testing                                                               Hello World
+Hello World
+Hello World
+Hello World
 Testing                                                               | PASS |
 ------------------------------------------------------------------------------
 Wiki                                                                  | PASS |
@@ -117,11 +126,11 @@ Report:  /home/cmsojtqa01/Desktop/4wiki/Forwiki/results/report.html
 
 *** Keywords ***
 Show log
-  FOR    ${var}   ${eng}  ${tag}   IN ENUMERATE
-  ...    ONE    ISA 
-  ...   TWO     DALAWA
-  ...   THREE   TATLO
-    Log To Console    ${\n}"${eng}"'s Tagalog translation is "${tag}"
+  FOR    ${var}   ${upp}  ${low}   IN ENUMERATE
+  ...   FOO     foo 
+  ...   BAR     bar
+  ...   BAZ     baz
+    Log To Console    ${\n}"${upp}"'s lowercase version is "${low}"
   END
 
 
@@ -135,11 +144,11 @@ Testing
 Loop                                                                          
 ==============================================================================
 Testing
-"ONE"'s Tagalog translation is "ISA"
+"FOO"'s lowercase version is "foo"
 
-"TWO"'s Tagalog translation is "DALAWA"
+"BAR"'s lowercase version is "bar"
 
-"THREE"'s Tagalog translation is "TATLO"
+"BAZ"'s lowercase version is "baz"
 Testing                                                               | PASS |
 ------------------------------------------------------------------------------
 Loop                                                                  | PASS |
