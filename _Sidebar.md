@@ -1,6 +1,9 @@
 ### Automation Setup Guide
 * **Mobile**
   * [Appium](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium)
+    * [Appium Desktop Client](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium-Desktop-Client)
+    * [Appium Doctor](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium-Doctor)
+    * [Appium Inspector](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium-Inspector)
   * [PWA](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Web-Automation-Setup)
   * [Hybrid](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Web-Automation-Setup)
 
