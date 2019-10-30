@@ -19,9 +19,13 @@
 
 ### References
 * Tutorials
-  * I - [Robotframework](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Robot-Framework-Introduction)
-  * II - [SeleniumLibrary]()
-  * III - [Git]()
+  * **I**-[Robotframework](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Robot-Framework-Introduction)
+    * [Printing to Console](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Printing-To-Console)
+    * [For Loop](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Using-For-Loop)
+    * [Keywords](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword)
+    * [Test Cases](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases)
+  * **II**-[SeleniumLibrary]()
+  * **III**-[Git]()
 * [Windows](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Windows-Installation-Guide)
 * [Linux (Ubuntu)](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Linux-(Ubuntu)-Installation-Guide)
 * [Phone Setup](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Phone-Setup)
