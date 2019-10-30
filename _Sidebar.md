@@ -13,7 +13,7 @@
 
 * **Web**
   * [Selenium](https://www.seleniumhq.org/)
-  * [Desktop Browser](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Web-Automation-Setup)                                    
+  * [Setup](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Web-Automation-Setup)                                    
 
 ---
 
