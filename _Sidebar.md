@@ -1,11 +1,11 @@
 ### Automation Setup Guide
 * **Mobile**
   * [Android SDK](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Android-SDK-ADB-Installation)
-  * [Appium](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium)
-    * [Appium Desktop Client](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium-Desktop-Client)
+  * **Appium**
     * [Appium Doctor](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium-Doctor)
     * [Appium Inspector](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium-Inspector)
     * [NodeJS](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/NodeJs)
+    * [Setup](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium)
   * [PWA](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Web-Automation-Setup)
   * [Hybrid](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Hybrid-Automation-Setup)
   * [Device Setup](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Phone-Setup)
