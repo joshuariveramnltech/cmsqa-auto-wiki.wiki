@@ -7,12 +7,12 @@
     * [Appium Inspector](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium-Inspector)
     * [NodeJS](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/NodeJs)
   * [PWA](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Web-Automation-Setup)
-  * [Hybrid](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Web-Automation-Setup)
+  * [Hybrid](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Hybrid-Automation-Setup)
   * [Device Setup](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Phone-Setup)
   * [Ruby](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Ruby)
 
 * **Web**
-  * [Selenium](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Web-Automation-Setup)
+  * [Selenium](https://www.seleniumhq.org/)
   * [Desktop Browser](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Web-Automation-Setup)                                    
 
 ---
@@ -24,14 +24,14 @@
     * [For Loop](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Using-For-Loop)
     * [Keywords](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword)
     * [Test Cases](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases)
-  * **II**-[SeleniumLibrary]()
-  * **III**-[Git]()
+  * **II**-[SeleniumLibrary](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html)
+  * **III**-[Git](https://git-scm.com/docs)
 * [Windows](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Windows-Installation-Guide)
 * [Linux (Ubuntu)](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Linux-(Ubuntu)-Installation-Guide)
 * [Phone Setup](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Phone-Setup)
 * [Web](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Web-Automation-Setup)
-* [Mobile]()
-* [Hybrid]()
+* [Mobile](http://appium.io/docs/en/about-appium/intro/)
+* [Hybrid](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Hybrid-Automation-Setup)
 
 ***
 ### Advanced
