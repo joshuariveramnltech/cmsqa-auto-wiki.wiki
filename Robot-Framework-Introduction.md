@@ -1,4 +1,6 @@
-### Prerequisites:
+<center><img src="https://avatars2.githubusercontent.com/u/574284?s=200&v=4" /></center>
+
+## Prerequisites:
 * [Robot Framework](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Robot-Framework)
     * [Python 3](https://www.python.org/downloads/)
     * [Pip](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Web-Automation-Setup#step-2)  
@@ -8,9 +10,7 @@
 as `python3` so that the terminal can distinguish between the two existing python installation, the same thing applies with pip. Since there are 2 python, namely: __Python 2__ & __Python 3__, the pip to be used/installed should be specified,
 so following that concept, pip is for python 2's pip, and pip3 is for python 3's pip.
 ***
-### Introduction
-
-![Robot Framework](https://pbs.twimg.com/card_img/1184966870161674240/j6UhwCD8?format=png&name=144x144_2)
+## Introduction
 
 **Robot Framework** is a generic open source *automation framework for acceptance testing*, *acceptance test driven development (ATDD)*, and *robotic process automation (RPA)*. It has easy-to-use tabular test data syntax and it utilizes the keyword-driven testing approach. Its testing capabilities can be extended by test libraries implemented either with Python or Java, and users can create new higher-level keywords from existing ones using the same syntax that is used for creating test cases.
 
