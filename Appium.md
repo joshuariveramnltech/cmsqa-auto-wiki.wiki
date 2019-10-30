@@ -58,7 +58,7 @@ To test, type the command below:
   $ appium
 ```
 
-Should show a response of:
+The command should get a response of:
 
 ![Imgur](https://i.imgur.com/gALWfYp.png)`
 
