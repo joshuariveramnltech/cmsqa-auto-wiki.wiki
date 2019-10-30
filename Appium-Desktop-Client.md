@@ -1,10 +1,10 @@
-Download ``appium`` in the link below:
-
-https://github.com/appium/appium-desktop/releases/tag/v1.13.0
+### Step 1:
+* Download the latest release of ``appium`` [here](https://github.com/appium/appium-desktop/releases).
 
 ![Imgur](https://i.imgur.com/k4ajpOQ.png)
 
-Then install it as you would. 
+### Step 2: 
+* Then install it as you would. 
 
 ![Imgur](https://i.imgur.com/WIHNhMt.png)
 
