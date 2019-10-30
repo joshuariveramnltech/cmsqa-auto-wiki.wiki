@@ -18,6 +18,9 @@
 ---
 
 ### References
+* [Hybrid](http://appium.io/docs/en/writing-running-appium/web/hybrid/)
+* [Linux (Ubuntu)](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Linux-(Ubuntu)-Installation-Guide)
+* [Mobile](http://appium.io/docs/en/about-appium/intro/)
 * Tutorials
   * **I**-[Robotframework](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Robot-Framework-Introduction)
     * [Printing to Console](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Printing-To-Console)
@@ -26,17 +29,15 @@
     * [Test Cases](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases)
   * **II**-[SeleniumLibrary](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html)
   * **III**-[Git](https://git-scm.com/docs)
-* [Windows](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Windows-Installation-Guide)
-* [Linux (Ubuntu)](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Linux-(Ubuntu)-Installation-Guide)
 * [Web](https://www.seleniumhq.org/docs/)
-* [Mobile](http://appium.io/docs/en/about-appium/intro/)
-* [Hybrid](http://appium.io/docs/en/writing-running-appium/web/hybrid/)
+* [Windows](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Windows-Installation-Guide)
 
 ***
 ### Advanced
 * [Creating Robot Framework Test Libraries](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki)
 * [Generating Robot Framework Library Keyword Documentation](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Robotframework---Generating-Keyword-Documentation)
 * [Test Server](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Test-Server)
+* [.gitlab-ci.yml configuration](https://docs.gitlab.com/ee/ci/yaml/)
 
 ---
 
