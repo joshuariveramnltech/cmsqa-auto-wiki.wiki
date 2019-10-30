@@ -30,7 +30,7 @@
 * [Linux (Ubuntu)](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Linux-(Ubuntu)-Installation-Guide)
 * [Web](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Web-Automation-Setup)
 * [Mobile](http://appium.io/docs/en/about-appium/intro/)
-* [Hybrid](https://www.telerik.com/blogs/what-is-a-hybrid-mobile-app-)
+* [Hybrid](http://appium.io/docs/en/writing-running-appium/web/hybrid/)
 
 ***
 ### Advanced
