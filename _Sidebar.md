@@ -28,7 +28,7 @@
   * **III**-[Git](https://git-scm.com/docs)
 * [Windows](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Windows-Installation-Guide)
 * [Linux (Ubuntu)](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Linux-(Ubuntu)-Installation-Guide)
-* [Web](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Web-Automation-Setup)
+* [Web](https://www.seleniumhq.org/docs/)
 * [Mobile](http://appium.io/docs/en/about-appium/intro/)
 * [Hybrid](http://appium.io/docs/en/writing-running-appium/web/hybrid/)
 
