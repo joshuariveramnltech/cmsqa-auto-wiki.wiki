@@ -28,7 +28,6 @@
   * **III**-[Git](https://git-scm.com/docs)
 * [Windows](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Windows-Installation-Guide)
 * [Linux (Ubuntu)](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Linux-(Ubuntu)-Installation-Guide)
-* [Phone Setup](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Phone-Setup)
 * [Web](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Web-Automation-Setup)
 * [Mobile](http://appium.io/docs/en/about-appium/intro/)
 * [Hybrid](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Hybrid-Automation-Setup)
