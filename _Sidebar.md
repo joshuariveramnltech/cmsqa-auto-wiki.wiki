@@ -37,7 +37,7 @@
 * [Creating Robot Framework Test Libraries](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki)
 * [Generating Robot Framework Library Keyword Documentation](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Robotframework---Generating-Keyword-Documentation)
 * [Test Server](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Test-Server)
-* [.gitlab-ci.yml configuration](https://docs.gitlab.com/ee/ci/yaml/)
+* <a href="https://docs.gitlab.com/ee/ci/yaml/" target="blank">.gitlab-ci.yml configuration</a>
 
 ---
 
