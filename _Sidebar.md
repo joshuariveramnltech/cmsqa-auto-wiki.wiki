@@ -6,7 +6,7 @@
     * [Appium Inspector](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium-Inspector)
     * [NodeJS](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/NodeJs)
     * [Setup](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium-Setup)
-  * [Device Setup](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Phone-Setup)
+  * [Device Setup](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Device-Setup)
   * [Hybrid](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Hybrid-Automation-Setup)
   * [PWA](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Progressive-Web-App)
   * [Ruby](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Ruby)
