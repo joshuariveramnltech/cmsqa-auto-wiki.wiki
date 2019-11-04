@@ -168,7 +168,7 @@ Test cases can also have their own settings. Setting names are always in the sec
 ### Settings in the Test Case Table
 * [Documentation](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#documentation)
 * [Tags](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#tags)
-    * [Include/Exclude]()
+    * [Include/Exclude](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases#includeexclude)
 * [Arguments](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#arguments)
 * [Return](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#return)
 * [Teardown](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#teardown)
@@ -233,9 +233,103 @@ Keyword Name
 Applying it to actual codes:
 
 ```robotframework
+*** Test Case ***
+Keyword Example 1
+    [Tags]                  hello
+    Log To Console          ${\n}Hello
+
+Keyword Example 2
+    [Tags]                  world
+    Log To Console          ${\n}World
 ```
 
 ### Include/Exclude
+
+It is possible to include and exclude test cases by ``tag`` names using the following commands:
+*  --include (-i)
+*  --exclude (-e)
+
+```robotframework
+*** Test Case ***
+Keyword Example 1
+    [Tags]                  hello
+    Log To Console          ${\n}Hello
+
+Keyword Example 2
+    [Tags]                  world
+    Log To Console          ${\n}World
+
+Keyword Example 3
+    [Tags]                  display
+    Log To Console          ${\n}Display in log
+```
+
+Examples using the code above for displaying hello and world:
+
+``robot -d results -e hello Forwiki/wikiii/key.robot``
+
+**Output:**
+
+```bash
+==============================================================================
+Key                                                                           
+==============================================================================
+Keyword Example 2                                                     
+World
+Keyword Example 2                                                     | PASS |
+------------------------------------------------------------------------------
+Key                                                                   | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
+```
+
+``robot -d results -i hello Forwiki/wikiii/key.robot``
+
+```bash
+==============================================================================
+Key                                                                           
+==============================================================================
+Keyword Example 1                                                     
+Hello
+Keyword Example 1                                                     | PASS |
+------------------------------------------------------------------------------
+Key                                                                   | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
+```
+
+A default result if the ``-i`` or ``-e`` is not included is:
+
+`` robot -d results -i world -i display -e hello Forwiki/wikiii/key.robot``
+
+```bash
+==============================================================================
+Key                                                                           
+==============================================================================
+Keyword Example 2                                                     
+World
+Keyword Example 2                                                     | PASS |
+------------------------------------------------------------------------------
+Keyword Example 3                                                     
+Display in log
+Keyword Example 3                                                     | PASS |
+------------------------------------------------------------------------------
+Key                                                                   | PASS |
+2 critical tests, 2 passed, 0 failed
+2 tests total, 2 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
+```
 
 ### [Arguments]
 
