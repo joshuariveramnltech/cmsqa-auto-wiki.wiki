@@ -5,7 +5,7 @@
 
 ## Setup
   * [Emulator](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Phone-Setup#emulator)
-  * [Real Device](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Phone-Setup#real-device)
+  * [Actual Device](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Phone-Setup#real-device)
 
 ## Commands
   * [Useful Commands](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Phone-Setup#commands-1)
@@ -70,7 +70,7 @@ You may now start your emulator device and use it:
 
 
 ***
-## Real Device
+## Actual Device
 
 Enabling Developer Options on Android:
 
