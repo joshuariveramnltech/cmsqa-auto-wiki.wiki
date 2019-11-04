@@ -1,3 +1,8 @@
+## Introduction:
+**Appium Doctor** can be used to check whether all the prerequisites/dependencies/installations required for installing Appium are met. Hence, before installing Appium, Appium Doctor is first installed to check whether the prerequisites or other configurations are set properly.
+
+***
+
 ## Installation:
 
 ### Step 1:
