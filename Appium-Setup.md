@@ -11,9 +11,7 @@
 ## Installation:
 
 ### Step 1:
-Download ``appium`` in the link below:
-
-https://github.com/appium/appium-desktop/releases/tag/v1.13.0
+Download ``appium`` [here](https://github.com/appium/appium-desktop/releases/tag/v1.13.0).
 
 ![Imgur](https://i.imgur.com/k4ajpOQ.png)
 
@@ -94,4 +92,4 @@ The terminal should look something like this:
 
 ### Step 4:
 
-Follow the same steps 
+Follow the steps in [Appium Inspector](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium-Inspecto) to use it. 
