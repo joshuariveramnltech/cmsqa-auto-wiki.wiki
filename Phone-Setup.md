@@ -101,6 +101,9 @@ Once ``Developer Options`` is enabled, tap on it and ``enable USB Debugging``.
 * [Get the ``Platform Number``](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Phone-Setup#windows--ubuntu-1)
 
 
+***
+
+
 ### Windows | Ubuntu 
 
 Select App to be debugged:
