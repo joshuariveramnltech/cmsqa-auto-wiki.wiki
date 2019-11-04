@@ -1,7 +1,7 @@
 ## Introduction:  
 **Homebrew** is a free and open-source software package management system that simplifies the installation of software on Apple's macOS operating system and [Linux](https://en.wikipedia.org/wiki/Linux). The name is intended to suggest the idea of building software on the Mac depending on the user's taste. Originally written by Max Howell, the package manager has gained popularity in the Ruby on Rails community and earned praise for its extensibility. Homebrew has been recommended for its ease of use as well as its integration into the command line. Homebrew is a non-profit project member of the Software [Freedom Conservancy](https://en.wikipedia.org/wiki/Software_Freedom_Conservancy), and is run entirely by unpaid volunteers.
 
-Homebrew is written in the [Ruby programming language](https://en.wikipedia.org/wiki/Ruby_(programming_language)) and it installs the stuff you need that Apple (or your Linux system) didn’t. Homebrew installs packages to their own directory and then symlinks their files into ``/usr/local``. For more information, check the [Homebrew Documentation here](https://docs.brew.sh/Manpage).
+Homebrew is written in the [Ruby programming language](https://en.wikipedia.org/wiki/Ruby_(programming_language)) and it installs the stuff you need that Apple (or your Linux system) didn’t. Homebrew installs packages to their own directory and then symlinks their files into ``/usr/local``. For more information, check the [Homebrew Documentation here](https://docs.brew.sh/Homebrew-on-Linux).
 
 ***
 
