@@ -1,3 +1,9 @@
+### Introduction:
+
+**Appium Inspector** is a combination of the Appium server itself and the inspector which is designed to help you discover all the visible elements of your app while developing your test scripts. In general, it is used to identify and understand the element hierarchy, to find the name, description, value, and other attributes of the element/objects, and to record manual actions with the app. 
+
+***
+
 ### Pre-requisite:  
 * [Appium](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium-Setup)
 
