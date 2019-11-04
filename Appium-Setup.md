@@ -1,4 +1,5 @@
 ### To begin your installation of Appium, select your Operating System(OS) below:  
+> **Note:** ``Windows Appium`` already comes with the built-in Appium Inspector unlike Ubuntu. Ubuntu users need to install the ``Appium Inspector`` separately.
 ---
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 [<img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Windows_logo_-_2012.svg" alt="windows_logo" width=80px title="Windows" />](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium#appium-installation-in-windows)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -58,7 +59,8 @@ To test, type the command below:
 
 The command should get a response of:
 
-![Imgur](https://i.imgur.com/gALWfYp.png)`
+![Imgur](https://i.imgur.com/gALWfYp.png)
+
 
 ***
 
