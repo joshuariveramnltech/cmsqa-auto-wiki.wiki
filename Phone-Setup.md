@@ -12,7 +12,7 @@
 
 ### Step 1:
 
-In Android Studio, click on ``Configure`` and then click ``AVD Manager``.
+In Android Studio, click on ``Configure``, and then click ``AVD Manager``.
 
 ![Imgur](https://i.imgur.com/ubLdUL6.png)
 
@@ -28,7 +28,7 @@ Click on ``Create Virtual Device``.
 
 ### Step 3:
 
-In the window that will appear, you may choose what kind of device you'd like to use, or you may use a new hardware according to your needs or import hardware profiles.
+In the window that will appear, you may: choose what kind of device you'd like to use, or use a new hardware according to your needs, or import hardware profiles.
 
 ![Imgur](https://i.imgur.com/L3oUu6h.png)
 
@@ -43,7 +43,7 @@ In the window that will appear, you may choose what kind of device you'd like to
 
 ### Step 4:
 
-Once you've chosen your device, you will be directed to the ``System Image`` window where you may choose the OS the device will be using. Here you may download a specific OS according to what you need. To see more options, click on the ``x86 Images``
+Once you've chosen your device, you will be directed to the ``System Image`` window where you may choose the OS the device will be using. Here you may download a specific OS according to what you need. To see more options, click on the ``x86 Images``.
 
 ![Imgur](https://i.imgur.com/0xo08uP.png)
 
@@ -68,9 +68,11 @@ You may now start your emulator device and use it:
 ## Real Device
 
 Enabling Developer Options on Android:
+
 ```python
   Go to settings >> About Device >> then tap the Build Number 7 times to enable Developer Options.
 ```
+
 ### Step 1:
 
 Go to ``About Phone``.
@@ -85,7 +87,7 @@ Tap the ``Build Number`` **7** times.
 
 ### Step 3:
 
-Once Developer Options is enabled, tap on it and ``enable USB Debugging``. 
+Once ``Developer Options`` is enabled, tap on it and ``enable USB Debugging``. 
 
 ![Imgur](https://i.imgur.com/YZsDEJf.png)
 
@@ -97,9 +99,10 @@ Once Developer Options is enabled, tap on it and ``enable USB Debugging``.
 
 Select App to be debugged:
 
-It is useful for specifying what app you want to run the script in. Below are the commands and their use.
+It is useful for specifying what app you want to run the script in. Below are the commands and their uses:
 
 Get the ``device name``:
+
 ```python
   > adb devices
 ```
@@ -111,6 +114,7 @@ Get the ``device name``:
 ### Ubuntu
 
 Get the ``appPackage`` and ``appActivity`` 
+
 ```python
   > adb shell dumpsys window windows|grep mCurrentFocus
 ```
@@ -144,4 +148,4 @@ Else if 5 or above(our case)			  - ``uiautomator2`` automation name
 If you get:
 >   device unauthorized
 
-Unplug the device and go to ``developer options``, then, revoke all usb debugging authorization. Plug the usb again and choose allow.
+Unplug the device and go to ``developer options``, then, revoke all USB debugging authorization. Plug the USB again and choose allow.
