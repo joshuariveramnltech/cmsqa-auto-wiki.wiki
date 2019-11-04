@@ -1,4 +1,7 @@
-## Editing:
+### Pre-requisite:  
+* [Appium](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium-Setup)
+
+***
 
 ### Step 1:
 
