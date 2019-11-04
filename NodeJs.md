@@ -2,8 +2,7 @@
 
 ### Step 1:
 
-Go to the link below to download Windows Installer for ``NodeJs``:
-  https://nodejs.org/en/download/ 
+Click [this link](https://nodejs.org/en/download/ ) to download Windows Installer for ``NodeJs``.
 
 ![Imgur](https://i.imgur.com/9nVF55y.png)
 
