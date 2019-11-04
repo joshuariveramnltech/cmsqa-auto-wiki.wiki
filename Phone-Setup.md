@@ -8,6 +8,11 @@
 ***
 ## Emulator
 
+### Pre-requisite:  
+* [Android SDK](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Android-SDK-ADB-Installation)
+
+***
+
 ## Setup
 
 ### Step 1:
