@@ -87,8 +87,8 @@ The same thing can also be achieved if we substitute the code in the [test case 
 **Note:** Remember to include a test case when you run your keywords as seen in the example above and as mentioned in the previous paragraph since leaving it blank or removing the ``*** Test Cases ***`` all together will produce an error:
 
 ```bash
-robot -d results Forwiki/wikishits/key.robot
-[ ERROR ] Parsing 'Forwiki/wikii/key.robot' failed: File has no tests or tasks.
+robot -d results Forwiki/wikiii/key.robot
+[ ERROR ] Parsing 'Forwiki/wikiii/key.robot' failed: File has no tests or tasks.
 
 Try --help for usage information.
 ```
