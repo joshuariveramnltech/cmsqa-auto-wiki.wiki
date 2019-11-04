@@ -5,13 +5,30 @@
 * Robotframework
 
 ### Content:
-* [Test Cases]()
-* [Settings in the Test Case Table]()
+* [Test Cases](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases#test-cases)
+* [Settings in the Test Case Table](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases#introduction)
 
 ***
 
 ## TEST CASES
 
+**Test Cases** as mentioned in [Keyword](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword), both share an identical structure in which both can be written as follows:
+
+```robotframework
+*** Keywords ***                   
+Keyword Name             
+    keyword
+```
+
+```robotframework          
+*** Test Cases ***
+Test Case Name
+    keyword
+```
+
+Test Cases are constructed in test case tables from the available keywords. Keywords can be imported from [test libraries or resource files](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Printing-To-Console#-settings-) or created from the Keyword area.
+
+Below is similar to the code from [Keyword](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword) area with changes wherein the code in ``Conversion Keyword``, along with the name, is moved to be in the ```*** Test Case ***``` area leaving the ```*** Keywords ***``` area empty aside from a single line comment. Notice how it still produces the same output:
 
 ```robotframework
 *** Variable ***
@@ -65,6 +82,83 @@ Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
 Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
 ```
 
+Another simpler example:
+
+```robotframework
+*** Test Case ***
+Keyword Example 1
+    [Tags]                  hello
+    Log To Console          ${\n}Hello
+
+Keyword Example 2
+    [Tags]                  world
+    Log To Console          ${\n}World
+```
+**Output:**
+
+```bash
+==============================================================================
+Key                                                                           
+==============================================================================
+Keyword Example 1                                                     
+Hello
+Keyword Example 1                                                     | PASS |
+------------------------------------------------------------------------------
+Keyword Example 2                                                     
+World
+Keyword Example 2                                                     | PASS |
+------------------------------------------------------------------------------
+Key                                                                   | PASS |
+2 critical tests, 2 passed, 0 failed
+2 tests total, 2 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
+```
+
+Additionally, the test case may be formatted wherein the keyword names within ```*** Keywords ***`` can be listed to run the keywords without specifying which to run in the command line:
+
+```robotframework
+*** Keywords ***
+Keyword Example 1
+    [Tags]                  hello
+    Log To Console          ${\n}Hello
+
+Keyword Example 2
+    [Tags]                  world
+    Log To Console          ${\n}World
+
+*** Test Case ***
+Display 
+    Keyword Example 1
+    Keyword Example 2
+```
+
+**Output:**
+
+```bash
+==============================================================================
+Key                                                                           
+==============================================================================
+Display                                                               
+Hello
+.
+World
+Display                                                               | PASS |
+------------------------------------------------------------------------------
+Key                                                                   | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
+```
+
+
+***
+
 ## Introduction:
 
 Test cases can also have their own settings. Setting names are always in the second column, where keywords normally are, and their values are in the subsequent columns. Setting names have square brackets around them to distinguish them from keywords
@@ -74,6 +168,7 @@ Test cases can also have their own settings. Setting names are always in the sec
 ### Settings in the Test Case Table
 * [Documentation](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#documentation)
 * [Tags](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#tags)
+    * [Include/Exclude]()
 * [Arguments](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#arguments)
 * [Return](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#return)
 * [Teardown](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#teardown)
