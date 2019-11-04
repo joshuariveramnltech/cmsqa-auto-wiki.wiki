@@ -19,7 +19,7 @@ The Android SDK (software development kit) is a set of development tools used to
 
 
 
-### Pre-requisites:  
+### Pre-requisite:  
 > NOTE: Before doing this method make sure in your path, the __JAVA_HOME__ is before the ``system32`` since ``SDK Manager`` uses ``java`` which it ends up finding the one in the ``system32`` folder.
 
 ### Installation:
