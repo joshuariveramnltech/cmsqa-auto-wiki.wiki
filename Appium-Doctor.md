@@ -9,7 +9,7 @@ For checking of files install Appium Doctor by typing in ``cmd (Windows)``/``roo
 
 #### Windows
 
-Note: Typing ``Appium-doctor`` checks whether it is already installed or not. If similar output is shown as the what is in the image above the installation of Appium Doctor, then type the command written in step 1.
+Note: Typing ``Appium-doctor`` checks whether it is already installed or not. If similar output is shown as the what is in the image above the installation of Appium Doctor, then type the command written in [step 1](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium-Doctor#step-1).
 
 ![Imgur](https://i.imgur.com/NaOEbnK.png)
 
