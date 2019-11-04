@@ -1,3 +1,17 @@
+### Prerequisites:
+* A Code editor
+> Preferred: Visual Studio Code. 
+* Python 3
+* Robotframework
+
+### Content:
+* [Test Cases]()
+* [Settings in the Test Case Table]()
+
+***
+
+## TEST CASES
+
 
 ```robotframework
 *** Variable ***
@@ -50,3 +64,111 @@ Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
 Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
 Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
 ```
+
+## Introduction:
+
+Test cases can also have their own settings. Setting names are always in the second column, where keywords normally are, and their values are in the subsequent columns. Setting names have square brackets around them to distinguish them from keywords
+
+***
+
+### Settings in the Test Case Table
+* [Documentation](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#documentation)
+* [Tags](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#tags)
+* [Arguments](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#arguments)
+* [Return](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#return)
+* [Teardown](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#teardown)
+* [Timeout](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#timeout)
+
+***
+
+### [Documentation]
+
+**[Documentation]** is used for specifying a test case documentation in which if the keyword name is not enough to describe the function of a keyword, the documentation may contain a more detailed explanation.
+
+```robotframework
+*** Keywords ***                   
+Keyword Name
+    [Documentation]
+    keyword          
+``` 
+
+Applying it to actual codes:
+
+```robotframework
+*** Keywords ***
+Keyword Example
+    [Documentation]         This is a keyword for printing "Hello World!"
+    Log To Console          Hello World!
+
+*** Test Case ***
+Display
+    Keyword Example
+```
+
+**Note:** To allow multiple lines, use ellipsis ``...`` as shown below:
+
+```robotframework
+*** Keywords ***
+Keyword Example
+    [Documentation]         This is a keyword for
+    ...                     printing "Hello World!"
+    Log To Console          Hello World!
+
+*** Test Case ***
+Display
+    Keyword Example
+```
+
+
+### [Tags]
+
+**[Tags]** is used for tagging test cases. ``Tags`` are free text and they can be used at least for the following purpose:
+* Tags are shown in test reports, logs, and in the test data so tags provide metadata to test cases.
+* Statistics about test cases (total, passed, failed are automatically collected based on tags).
+* With tags, you can [include or exclude](https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#by-tag-names) test cases to be executed.
+* With tags, you can specify which test cases are considered [critical](https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#setting-criticality). 
+
+```robotframework
+*** Keywords ***                   
+Keyword Name   
+    [Tags]      
+    keyword          
+``` 
+
+Applying it to actual codes:
+
+```robotframework
+
+
+### [Arguments]
+
+```robotframework
+*** Keywords ***                   
+Keyword Name             
+    keyword          
+``` 
+
+### [Return]
+
+
+```robotframework
+*** Keywords ***                   
+Keyword Name             
+    keyword          
+``` 
+
+### [Teardown]
+
+```robotframework
+*** Keywords ***                   
+Keyword Name             
+    keyword          
+``` 
+
+### [Timeout]
+
+```robotframework
+*** Keywords ***                   
+Keyword Name             
+    keyword          
+``` 
