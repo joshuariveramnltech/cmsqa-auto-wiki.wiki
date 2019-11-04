@@ -1,3 +1,8 @@
+### Pre-requisite:  
+* [Android SDK](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Android-SDK-ADB-Installation)
+
+***
+
 ## Setup
   * [Emulator](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Phone-Setup#emulator)
   * [Real Device](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Phone-Setup#real-device)
@@ -7,11 +12,6 @@
 
 ***
 ## Emulator
-
-### Pre-requisite:  
-* [Android SDK](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Android-SDK-ADB-Installation)
-
-***
 
 ## Setup
 
