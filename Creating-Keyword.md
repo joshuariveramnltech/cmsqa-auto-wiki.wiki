@@ -82,68 +82,13 @@ Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
 Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
 ```
 
-The same thing can also be achieved if we substitute the code in the [test case area](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases):
+The same thing can also be achieved if we substitute the code in the [test case area](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases). However, the main difference is a test case without a keyword area will still work, but a keyword without a test case area will not work.
 
+**Note:** Remember to include a test case when you run your keywords as seen in the example above and as mentioned in the previous paragraph since leaving it blank or removing the ``*** Test Cases ***`` all together will produce an error:
 
-***
+```bash
+robot -d results Forwiki/wikishits/key.robot
+[ ERROR ] Parsing 'Forwiki/wikii/key.robot' failed: File has no tests or tasks.
 
-### Settings in the Keyword Table
-* [Documentation](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#documentation)
-* [Tags](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#tags)
-* [Arguments](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#arguments)
-* [Return](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#return)
-* [Teardown](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#teardown)
-* [Timeout](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#timeout)
-
-***
-
-Same with ``Test Cases``, user keywords have similar settings namely the following:
-
-### [Documentation]
-
-```robotframework
-*** Keywords ***                   
-Keyword Name             
-    keyword          
-``` 
-
-### [Tags]
-
-```robotframework
-*** Keywords ***                   
-Keyword Name             
-    keyword          
-``` 
-
-### [Arguments]
-
-```robotframework
-*** Keywords ***                   
-Keyword Name             
-    keyword          
-``` 
-
-### [Return]
-
-
-```robotframework
-*** Keywords ***                   
-Keyword Name             
-    keyword          
-``` 
-
-### [Teardown]
-
-```robotframework
-*** Keywords ***                   
-Keyword Name             
-    keyword          
-``` 
-
-### [Timeout]
-
-```robotframework
-*** Keywords ***                   
-Keyword Name             
-    keyword          
-``` 
+Try --help for usage information.
+```
