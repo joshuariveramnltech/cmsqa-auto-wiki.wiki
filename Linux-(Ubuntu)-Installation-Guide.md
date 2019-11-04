@@ -1,7 +1,7 @@
 ### Linux (Ubuntu) Appium Installation Guide (Android)
 
 ***
-Follow the steps and install the following:
+Follow the steps and install the following in order to be able to use Appium:
 
 * [Java](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Java)
 * NodeJs/NPM
