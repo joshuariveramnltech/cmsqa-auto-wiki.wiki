@@ -5,7 +5,7 @@
 ***
 
 ### Pre-requisite:  
-* [Appium](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium-Setup)
+* [Appium SetUp](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium-Setup)
 
 ***
 
