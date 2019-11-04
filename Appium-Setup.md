@@ -62,7 +62,7 @@ The command should get a response of:
 
 ***
 
-### In order to be able to use Appium Inspector:
+### In order to be able to use Appium Inspector in Ubuntu:
 
 ### Step 1:
 
