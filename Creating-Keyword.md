@@ -435,12 +435,96 @@ Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
 
 ### [Return]
 
+**[Return]** is used for specifying user keyword return values. Check the syntax below:
 
 ```robotframework
 *** Keywords ***                   
-Keyword Name             
-    keyword          
+Keyword Name
+    [Return]        foo    bar    zap             
 ``` 
+
+**Note:** ``foo``,``bar``, and ``zap`` are common placeholder values used in giving examples.
+
+Below is a simple example of the use of the [Return] setting:
+
+```robotframework
+*** Keywords ***
+Return Keyword Test 1
+    [Return]            foo
+
+Return Keyword Test 2
+    ${a}=               Return Keyword Test 1
+    Log To Console      ${\n}${\n}${a}${\n}
+
+
+*** Test Cases ***
+Return Test
+    Return Keyword Test 2
+
+```
+
+**Output:**
+
+```bash
+==============================================================================
+Key                                                                           
+==============================================================================
+Return Test                                                           
+
+foo
+
+Return Test                                                           | PASS |
+------------------------------------------------------------------------------
+Key                                                                   | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
+```
+
+Below is another example when returning a list:
+
+```robotframework 
+*** Keywords ***
+Return Keyword Test 1
+    @{list1}=           Create List         foo         bar         zap
+    [Return]            @{list1}
+
+Return Keyword Test 2
+    ${a}=               Return Keyword Test 1
+    FOR     ${item}  IN     ${a}
+        Log To Console      ${\n}${item}
+    END
+
+*** Test Cases ***
+Return Test
+    Return Keyword Test 2
+```
+
+**Output:**
+
+```bash
+==============================================================================
+Key                                                                           
+==============================================================================
+Return Test                                                           
+['foo', 'bar', 'zap']
+Return Test                                                           | PASS |
+------------------------------------------------------------------------------
+Key                                                                   | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
+```
+
+### Using Special Keywords
+*  ``Return From Keyword`` returns from the enclosing user keyword. This keyword can be used to return from a user keyword with PASS status without executing fully and can also return values similarly as with the ``[Return]`` setting. More details on how to use [here](https://robotframework.org/robotframework/latest/libraries/BuiltIn.html#Return%20From%20Keyword).
+*  ``Return From Keyword If`` returns from the enclosing keyword if condition is true and is a wrapper for ``Return From Keyword`` to return based on the given condition. More details on how to use [here](https://robotframework.org/robotframework/latest/libraries/BuiltIn.html#Return%20From%20Keyword).
 
 ### [Teardown]
 
