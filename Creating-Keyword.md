@@ -105,10 +105,10 @@ Test cases can also have their own settings. Setting names are always in the sec
 
 ***
 
-### Settings in the Test Case Table
+### Settings in the Keyword Table
 * [Documentation](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#documentation)
 * [Tags](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#tags)
-    * [Include/Exclude](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases#includeexclude)
+    * [Include/Exclude](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#includeexclude)
 * [Arguments](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#arguments)
 * [Return](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#return)
 * [Teardown](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#teardown)
@@ -118,7 +118,7 @@ Test cases can also have their own settings. Setting names are always in the sec
 
 ### [Documentation]
 
-**[Documentation]** is used for specifying a test case documentation in which if the keyword name is not enough to describe the function of a keyword, the documentation may contain a more detailed explanation.
+**[Documentation]** is used for specifying a keyword documentation in which if the keyword name is not enough to describe the function of a keyword, the documentation may contain a more detailed explanation.
 
 ```robotframework
 *** Keywords ***                   
@@ -157,7 +157,7 @@ Display
 
 ### [Tags]
 
-**[Tags]** is used for tagging test cases. ``Tags`` are free text and they can be used at least for the following purpose:
+**[Tags]** is used for tagging keywords. ``Tags`` are free text and they can be used at least for the following purpose:
 * Tags are shown in test reports, logs, and in the test data so tags provide metadata to test cases.
 * Statistics about test cases (total, passed, failed are automatically collected based on tags).
 * With tags, you can [include or exclude](https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#by-tag-names) test cases to be executed.
