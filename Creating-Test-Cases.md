@@ -350,6 +350,8 @@ Keyword Example 3
     Log To Console          ${\n}Display in log
 ```
 
+**Output:**
+
 ```bash
 ==============================================================================
 Key                                                                           
@@ -374,6 +376,9 @@ Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
 ### [Arguments]
 
 **[Arguments]** is used in keywords that need to take some arguments. Below is the syntax:
+* [One Argument With Default Value]()
+* [Two Arguments with Defaults]()
+* [Default Based On Earlier Argument]()
 
 ```robotframework
 *** Keywords ***                   
@@ -382,7 +387,111 @@ Keyword Name
     keyword             ${variable}
 ``` 
 
-Applying it, the code below shows two keywords: one passing the variables, and then the other receiving the variables and using them.
+Applying it, the codes below shows two keywords: one passing the variable/s (Argument Example 1 ), and then the other receiving the variable/s and using them(Argument Taker).
+
+### One Argument With Default Value
+
+```robotframework
+*** Keywords ***
+Argument Taker
+    [Arguments]             ${var1}
+    Log To Console          ${\n}${var1}
+
+*** Test Case ***
+Argument Example 1
+    Argument Taker         3
+```
+**Output:**
+
+```bash
+==============================================================================
+Key                                                                           
+==============================================================================
+Argument Example 1                                                    
+3
+Argument Example 1                                                    | PASS |
+------------------------------------------------------------------------------
+Key                                                                   | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
+```
+
+### Two Arguments With Defaults
+
+```robotframework
+*** Keywords ***
+Argument Taker
+    [Arguments]             ${var1}             ${var2}
+    Log To Console          ${\n}${var1}
+    Log To Console          ${\n}${var2}
+
+*** Test Case ***
+Argument Example 1
+    Argument Taker         3                   2
+```
+
+**Output:**
+
+```bash
+==============================================================================
+Key                                                                           
+==============================================================================
+Argument Example 1                                                    
+3
+
+2
+Argument Example 1                                                    | PASS |
+------------------------------------------------------------------------------
+Key                                                                   | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
+```
+
+### Default Based On Earlier Argument
+
+```robotframework
+*** Keywords ***
+Argument Taker
+    [Arguments]             ${var1}             ${var2}=${var1}         ${var3}=${var1} and ${var2}
+    Should Be Equal         ${var1}             ${var2}
+    Log To Console          ${\n}${var1}        ${\n}${var2}
+
+    Should Be Equal         ${var3}             ${var1} and ${var2}
+    Log To Console          ${\n}${var3}        ${\n}${var1} and ${var2}
+
+*** Test Case ***
+Argument Example 1
+    Argument Taker            3
+```
+
+**Output:**
+
+```bash
+==============================================================================
+Key                                                                           
+==============================================================================
+Argument Example 1                                                    
+3
+
+3 and 3
+Argument Example 1                                                    | PASS |
+------------------------------------------------------------------------------
+Key                                                                   | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
+```
 
 ### [Return]
 
