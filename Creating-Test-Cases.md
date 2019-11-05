@@ -331,13 +331,58 @@ Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
 Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
 ```
 
+Furthermore, there can be multiple tags for a keyword. See ``Keyword Example 2``:
+
+``robot -d results -i cms Forwiki/wikiii/key.robot``
+
+```robotframework
+*** Test Case ***
+Keyword Example 1
+    [Tags]                  hello
+    Log To Console          ${\n}Hello
+
+Keyword Example 2
+    [Tags]                  world           cms
+    Log To Console          ${\n}World
+
+Keyword Example 3
+    [Tags]                  display
+    Log To Console          ${\n}Display in log
+```
+
+```bash
+==============================================================================
+Key                                                                           
+==============================================================================
+Keyword Example 2                                                     
+World
+Keyword Example 2                                                     | PASS |
+------------------------------------------------------------------------------
+Key                                                                   | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
+```
+
+**Note:** **Reserved Tags** are certain tags that have a predefined meaning for Robot Framework itself so using them for other purposes can have unexpected results. All special tags Robot Framework has and will have in the future have the ``robot:`` prefix. To avoid problems, users should not use any tag with this prefixes unless actually activating the special functionality. Listed below are the only special tag as of the moment of writing:
+* ``robot:exit`` 
+* ``robot:no-dry-run``
+
 ### [Arguments]
+
+**[Arguments]** is used in keywords that need to take some arguments. Below is the syntax:
 
 ```robotframework
 *** Keywords ***                   
-Keyword Name             
-    keyword          
+Keyword Name
+    [Arguments]         ${variable}             
+    keyword             ${variable}
 ``` 
+
+Applying it, the code below shows two keywords: one passing the variables, and then the other receiving the variables and using them.
 
 ### [Return]
 
