@@ -4,11 +4,11 @@
 ***
 
 ## Setup
-  * [Emulator](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Phone-Setup#emulator)
-  * [Actual Device](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Phone-Setup#real-device)
+  * [Emulator](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Device-Setup#emulator)
+  * [Actual Device](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Device-Setup#actual-device)
 
 ## Commands
-  * [Useful Commands](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Phone-Setup#commands-1)
+  * [Useful Commands](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Device-Setup#commands-1)
 
 ***
 ## Emulator
