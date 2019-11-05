@@ -166,53 +166,18 @@ Test cases can also have their own settings. Setting names are always in the sec
 ***
 
 ### Settings in the Test Case Table
-* [Documentation](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#documentation)
-* [Tags](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#tags)
-    * [Include/Exclude](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases#includeexclude)
-* [Arguments](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#arguments)
-* [Return](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#return)
-* [Teardown](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#teardown)
-* [Timeout](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#timeout)
+* [Documentation]()
+* [Tags]()
+    * [Include/Exclude]()
+* [Setup]()
+* [Teardown]()
+* [Template]()
+* [Timeout]()
 
 ***
 
 ### [Documentation]
 
-**[Documentation]** is used for specifying a test case documentation in which if the keyword name is not enough to describe the function of a keyword, the documentation may contain a more detailed explanation.
-
-```robotframework
-*** Keywords ***                   
-Keyword Name
-    [Documentation]
-    keyword          
-``` 
-
-Applying it to actual codes:
-
-```robotframework
-*** Keywords ***
-Keyword Example
-    [Documentation]         This is a keyword for printing "Hello World!"
-    Log To Console          Hello World!
-
-*** Test Case ***
-Display
-    Keyword Example
-```
-
-**Note:** To allow multiple lines, use ellipsis ``...`` as shown below:
-
-```robotframework
-*** Keywords ***
-Keyword Example
-    [Documentation]         This is a keyword for
-    ...                     printing "Hello World!"
-    Log To Console          Hello World!
-
-*** Test Case ***
-Display
-    Keyword Example
-```
 
 
 ### [Tags]
@@ -223,25 +188,6 @@ Display
 * With tags, you can [include or exclude](https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#by-tag-names) test cases to be executed.
 * With tags, you can specify which test cases are considered [critical](https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#setting-criticality). 
 
-```robotframework
-*** Keywords ***                   
-Keyword Name   
-    [Tags]      
-    keyword          
-``` 
-
-Applying it to actual codes:
-
-```robotframework
-*** Test Case ***
-Keyword Example 1
-    [Tags]                  hello
-    Log To Console          ${\n}Hello
-
-Keyword Example 2
-    [Tags]                  world
-    Log To Console          ${\n}World
-```
 
 ### Include/Exclude
 
@@ -373,134 +319,8 @@ Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
 * ``robot:exit`` 
 * ``robot:no-dry-run``
 
-### [Arguments]
+### [Setup]
 
-**[Arguments]** is used in keywords that need to take some arguments. Below is the syntax:
-* [One Argument With Default Value](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases#one-argument-with-default-value)
-* [Two Arguments with Defaults](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases#two-arguments-with-defaults)
-* [Default Based On Earlier Argument](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases#default-based-on-earlier-argument)
-
-```robotframework
-*** Keywords ***                   
-Keyword Name
-    [Arguments]         ${variable}             
-    keyword             ${variable}
-``` 
-
-Applying it, the codes below shows two keywords: one passing the variable/s (Argument Example 1 ), and then the other receiving the variable/s and using them(Argument Taker).
-
-### One Argument With Default Value
-
-```robotframework
-*** Keywords ***
-Argument Taker
-    [Arguments]             ${var1}
-    Log To Console          ${\n}${var1}
-
-*** Test Case ***
-Argument Example 1
-    Argument Taker         3
-```
-**Output:**
-
-```bash
-==============================================================================
-Key                                                                           
-==============================================================================
-Argument Example 1                                                    
-3
-Argument Example 1                                                    | PASS |
-------------------------------------------------------------------------------
-Key                                                                   | PASS |
-1 critical test, 1 passed, 0 failed
-1 test total, 1 passed, 0 failed
-==============================================================================
-Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
-Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
-Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
-```
-
-### Two Arguments With Defaults
-
-```robotframework
-*** Keywords ***
-Argument Taker
-    [Arguments]             ${var1}             ${var2}
-    Log To Console          ${\n}${var1}
-    Log To Console          ${\n}${var2}
-
-*** Test Case ***
-Argument Example 1
-    Argument Taker         3                   2
-```
-
-**Output:**
-
-```bash
-==============================================================================
-Key                                                                           
-==============================================================================
-Argument Example 1                                                    
-3
-
-2
-Argument Example 1                                                    | PASS |
-------------------------------------------------------------------------------
-Key                                                                   | PASS |
-1 critical test, 1 passed, 0 failed
-1 test total, 1 passed, 0 failed
-==============================================================================
-Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
-Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
-Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
-```
-
-### Default Based On Earlier Argument
-
-```robotframework
-*** Keywords ***
-Argument Taker
-    [Arguments]             ${var1}             ${var2}=${var1}         ${var3}=${var1} and ${var2}
-    Should Be Equal         ${var1}             ${var2}
-    Log To Console          ${\n}${var1}        ${\n}${var2}
-
-    Should Be Equal         ${var3}             ${var1} and ${var2}
-    Log To Console          ${\n}${var3}        ${\n}${var1} and ${var2}
-
-*** Test Case ***
-Argument Example 1
-    Argument Taker            3
-```
-
-**Output:**
-
-```bash
-==============================================================================
-Key                                                                           
-==============================================================================
-Argument Example 1                                                    
-3
-
-3 and 3
-Argument Example 1                                                    | PASS |
-------------------------------------------------------------------------------
-Key                                                                   | PASS |
-1 critical test, 1 passed, 0 failed
-1 test total, 1 passed, 0 failed
-==============================================================================
-Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
-Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
-Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
-```
-
-### [Return]
-
-
-```robotframework
-*** Keywords ***                   
-Keyword Name             
-    keyword          
-``` 
 
 ### [Teardown]
 
@@ -509,6 +329,9 @@ Keyword Name
 Keyword Name             
     keyword          
 ``` 
+
+### [Template]
+
 
 ### [Timeout]
 
