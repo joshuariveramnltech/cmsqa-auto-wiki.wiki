@@ -252,6 +252,8 @@ Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
 
 7. Nested Loops:
 
+Robot Framework does not support nested loops so a workaround implementation to achieve the same approach can be seen below:
+
 ```robotframework
 *** Keywords ***
 Show log
