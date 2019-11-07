@@ -545,6 +545,8 @@ Keyword Name
 ``` 
 
 Below are some examples:
+* [Keyword has the teardown declared within itself.]()
+* [Keyword has the teardown declared outside of itself and is used as a variable.]()
 
 ### Keyword has the teardown declared within itself.
 
@@ -652,8 +654,31 @@ Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
 
 ### [Timeout]
 
+**[Timeout]** in the settings table for the keywords area is identical to the syntax used with the [test case timeouts](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases#timeout). It will take two arguments: one for the time, and then another for the error message, although if no custom message is provided then the default error message ``Keyword timeout <time> exceeded`` will be used if the timeout occurs. Below are the possible syntax:
+
 ```robotframework
 *** Keywords ***                   
-Keyword Name             
+Keyword Name 
+    [Timeout]    Time argument    
     keyword          
 ``` 
+
+or
+
+```robotframework
+*** Keywords ***                   
+Keyword Name 
+    [Timeout]     Time Argument      Error Message Argument    
+    keyword          
+``` 
+
+Below are a few examples:
+* [Only Time Argument is provided as text.]()
+* [Only Time Argument is provided as variable.]()
+* [Both Time Argument and Error Message Argument are provided as text.]()
+* [Both Time Argument and Error Message Argument are provided as variables.]()
+
+### Only Time Argument is provided as text.
+### Only Time Argument is provided as variable.
+### Both Time Argument and Error Message Argument are provided as text.
+### Both Time Argument and Error Message Argument are provided as variables.
