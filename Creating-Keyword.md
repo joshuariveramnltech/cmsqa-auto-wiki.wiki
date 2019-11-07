@@ -108,7 +108,6 @@ Test cases can also have their own settings. Setting names are always in the sec
 ### Settings in the Keyword Table
 * [Documentation](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#documentation)
 * [Tags](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#tags)
-    * [Include/Exclude](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#includeexclude)
 * [Arguments](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#arguments)
 * [Return](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#return)
 * [Teardown](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#teardown)
@@ -157,12 +156,7 @@ Display
 
 ### [Tags]
 
-**[Tags]** is used for tagging keywords. ``Tags`` are free text and they can be used at least for the following purpose:
-* Tags are shown in test reports, logs, and in the test data so tags provide metadata to test cases.
-* Statistics about test cases (total, passed, failed are automatically collected based on tags).
-* With tags, you can [include or exclude](https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#by-tag-names) test cases to be executed.
-* With tags, you can specify which test cases are considered [critical](https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#setting-criticality). 
-
+**[Tags]** is used for tagging keywords which is helpful in choosing which to run. More details can be read in [Test Cases' tags](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases#tags).
 ```robotframework
 *** Keywords ***                   
 Keyword Name   
@@ -173,7 +167,7 @@ Keyword Name
 Applying it to actual codes:
 
 ```robotframework
-*** Test Case ***
+*** Keywords ***
 Keyword Example 1
     [Tags]                  hello
     Log To Console          ${\n}Hello
@@ -183,135 +177,18 @@ Keyword Example 2
     Log To Console          ${\n}World
 ```
 
-### Include/Exclude
-
-It is possible to include and exclude test cases by ``tag`` names using the following commands:
-*  --include (-i)
-*  --exclude (-e)
-
 ```robotframework
-*** Test Case ***
-Keyword Example 1
-    [Tags]                  hello
-    Log To Console          ${\n}Hello
 
-Keyword Example 2
-    [Tags]                  world
-    Log To Console          ${\n}World
+*** Keywords ***
+Tags Keyword 1
+    [Tags]              tags1
+    Log To Console      Tags Keyword 1 is run .
 
-Keyword Example 3
-    [Tags]                  display
-    Log To Console          ${\n}Display in log
+Tags Keyword 2
+    [Tags]              tags2
+    Log To Console      Tags Keyword 2 is run .
+  
 ```
-
-Examples using the code above for displaying hello and world:
-
-``robot -d results -e hello Forwiki/wikiii/key.robot``
-
-**Output:**
-
-```bash
-==============================================================================
-Key                                                                           
-==============================================================================
-Keyword Example 2                                                     
-World
-Keyword Example 2                                                     | PASS |
-------------------------------------------------------------------------------
-Key                                                                   | PASS |
-1 critical test, 1 passed, 0 failed
-1 test total, 1 passed, 0 failed
-==============================================================================
-Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
-Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
-Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
-```
-
-``robot -d results -i hello Forwiki/wikiii/key.robot``
-
-```bash
-==============================================================================
-Key                                                                           
-==============================================================================
-Keyword Example 1                                                     
-Hello
-Keyword Example 1                                                     | PASS |
-------------------------------------------------------------------------------
-Key                                                                   | PASS |
-1 critical test, 1 passed, 0 failed
-1 test total, 1 passed, 0 failed
-==============================================================================
-Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
-Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
-Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
-```
-
-A default result if the ``-i`` or ``-e`` is not included is:
-
-`` robot -d results -i world -i display -e hello Forwiki/wikiii/key.robot``
-
-```bash
-==============================================================================
-Key                                                                           
-==============================================================================
-Keyword Example 2                                                     
-World
-Keyword Example 2                                                     | PASS |
-------------------------------------------------------------------------------
-Keyword Example 3                                                     
-Display in log
-Keyword Example 3                                                     | PASS |
-------------------------------------------------------------------------------
-Key                                                                   | PASS |
-2 critical tests, 2 passed, 0 failed
-2 tests total, 2 passed, 0 failed
-==============================================================================
-Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
-Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
-Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
-```
-
-Furthermore, there can be multiple tags for a keyword. See ``Keyword Example 2``:
-
-``robot -d results -i cms Forwiki/wikiii/key.robot``
-
-```robotframework
-*** Test Case ***
-Keyword Example 1
-    [Tags]                  hello
-    Log To Console          ${\n}Hello
-
-Keyword Example 2
-    [Tags]                  world           cms
-    Log To Console          ${\n}World
-
-Keyword Example 3
-    [Tags]                  display
-    Log To Console          ${\n}Display in log
-```
-
-**Output:**
-
-```bash
-==============================================================================
-Key                                                                           
-==============================================================================
-Keyword Example 2                                                     
-World
-Keyword Example 2                                                     | PASS |
-------------------------------------------------------------------------------
-Key                                                                   | PASS |
-1 critical test, 1 passed, 0 failed
-1 test total, 1 passed, 0 failed
-==============================================================================
-Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
-Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
-Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
-```
-
-**Note:** **Reserved Tags** are certain tags that have a predefined meaning for Robot Framework itself so using them for other purposes can have unexpected results. All special tags Robot Framework has and will have in the future have the ``robot:`` prefix. To avoid problems, users should not use any tag with this prefixes unless actually activating the special functionality. Listed below are the only special tag as of the moment of writing:
-* ``robot:exit`` 
-* ``robot:no-dry-run``
 
 ### [Arguments]
 
