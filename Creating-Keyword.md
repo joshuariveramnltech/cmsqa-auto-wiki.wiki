@@ -316,9 +316,9 @@ Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
 ### [Arguments]
 
 **[Arguments]** is used in keywords that need to take some arguments. Below is the syntax:
-* [One Argument With Default Value](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases#one-argument-with-default-value)
-* [Two Arguments with Defaults](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases#two-arguments-with-defaults)
-* [Default Based On Earlier Argument](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases#default-based-on-earlier-argument)
+* [One Argument With Default Value](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#one-argument-with-default-value)
+* [Two Arguments with Defaults](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#two-arguments-with-defaults)
+* [Default Based On Earlier Argument](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#default-based-on-earlier-argument)
 
 ```robotframework
 *** Keywords ***                   
