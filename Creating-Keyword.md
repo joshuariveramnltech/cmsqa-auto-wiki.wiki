@@ -528,11 +528,127 @@ Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
 
 ### [Teardown]
 
+**[Teardown]** in keywords works pretty much the same way as a [test case teardown](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases#teardown). Furthermore, the teardown is always a single keyword(user keyword or not) and the name of the keyword to be executed as a teardown can also be a variable. It gets executed when the keyword fails and all steps of the teardown are executed even if one of them fails. However, the failure in the keyword teardown will fail the test case and subsequent steps in the tests are not run. Below are the possible syntax:
+
 ```robotframework
 *** Keywords ***                   
 Keyword Name             
-    keyword          
+    [Teardown]          keyword         argument
 ``` 
+
+or
+
+```robotframework
+*** Keywords ***                   
+Keyword Name             
+    [Teardown]          ${TEARDOWN}
+``` 
+
+Below are some examples:
+
+### Keyword has the teardown declared within itself.
+
+```robotframework
+*** Variables ***
+@{list}     Hello       World       !
+
+
+*** Keywords ***
+Teardown Keyword Test3
+    [Documentation]         This keyword has the teardown written directly
+    ...                     in the same keyword.
+    [Teardown]              Log To Console      ${\n}Teardown in Keyword Test3 is run.${\n}
+    FOR     ${index}    IN      @{list}
+        Log To Console      ${\n}${index}
+    END
+
+
+*** Test Cases ***
+Teardown Test
+    Teardown Keyword Test 3
+    
+```
+
+**Output**:
+
+```bash
+==============================================================================
+Key                                                                           
+==============================================================================
+Teardown Test                                                         
+Hello
+
+World
+
+!
+
+Teardown in Keyword Test3 is run.
+
+Teardown Test                                                         | PASS |
+------------------------------------------------------------------------------
+Key                                                                   | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
+```
+
+### Keyword has the teardown declared outside of itself and is used as a variable.
+
+```robotframework
+*** Variables ***
+@{list}     Hello       World       !
+
+
+*** Keywords ***
+Teardown Keyword Test 1
+    [Documentation]         This keyword is to be used as a teardown.
+    Log To Console          ${\n}${\n}Keyword teardown for teardown Keyword test 2 is run.${\n}
+
+Teardown Keyword Test 2
+    [Documentation]         This keyword sets the other keyword as a variable and uses it.
+    ${a}=                   Teardown Keyword Test 1
+    FOR     ${index}    IN      @{list}
+        Log To Console      ${\n}${index}
+    END
+    [Teardown]              ${a}
+
+
+*** Test Cases ***
+Teardown Test
+    Teardown Keyword Test 2
+
+```
+
+**Output:**
+
+```bash
+==============================================================================
+Key                                                                           
+==============================================================================
+Teardown Test                                                         
+
+Keyword teardown for teardown Keyword test 2 is run.
+
+
+Hello
+
+World
+
+!
+Teardown Test                                                         | PASS |
+------------------------------------------------------------------------------
+Key                                                                   | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
+```
+
 
 ### [Timeout]
 
