@@ -183,8 +183,9 @@ Test cases can also have their own settings. Setting names are always in the sec
 
 *** Test Cases ***
 Documentation Test Case 1
-    [Documentation]                This keyword shows how documentation can be used for the test cases.
-     Log To Console                ${\n} Documentation Test Case 1 Run Complete.
+    [Documentation]               This keyword shows how documentation
+    ...                           can be used for the test cases.
+    Log To Console                ${\n} Documentation Test Case 1 Run Complete.
 
 ```
 
