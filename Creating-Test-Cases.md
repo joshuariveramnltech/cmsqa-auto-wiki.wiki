@@ -166,23 +166,51 @@ Test cases can also have their own settings. Setting names are always in the sec
 ***
 
 ### Settings in the Test Case Table
-* [Documentation]()
-* [Tags]()
-    * [Include/Exclude]()
-* [Setup]()
-* [Teardown]()
-* [Template]()
-* [Timeout]()
+* [Documentation](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases#documentation)
+* [Tags](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases#tags)
+    * [Include/Exclude](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases#includeexclude)
+* [Setup](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases#setup)
+* [Teardown](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases#teardown)
+* [Template](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases#template)
+* [Timeout](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases#timeout)
 
 ***
 
 ### [Documentation]
+ **[Documentation]** is exactly similar to how it is use in the [Keywords Area](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#documentation), just it is within a test case to further provide definition of what the test case does in case the test case name is not enough to fully tell its purpose or function. 
 
+```robotframework
+
+*** Test Cases ***
+Documentation Test Case 1
+    [Documentation]                This keyword shows how documentation can be used for the test cases.
+     Log To Console                ${\n} Documentation Test Case 1 Run Complete.
+
+```
+
+**Output**:
+
+```bash
+==============================================================================
+Key                                                                           
+==============================================================================
+Documentation Test Case 1 :: This keyword shows how documentation ... 
+ Documentation Test Case 1 Run Complete.
+Documentation Test Case 1 :: This keyword shows how documentation ... | PASS |
+------------------------------------------------------------------------------
+Key                                                                   | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
+```
 
 
 ### [Tags]
 
-**[Tags]** is used for tagging test cases. ``Tags`` are free text and they can be used at least for the following purpose:
+**[Tags]**, as discussed in [Keywords](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#tags) is used for tagging test cases. ``Tags`` are free text and they can be used at least for the following purpose:
 * Tags are shown in test reports, logs, and in the test data so tags provide metadata to test cases.
 * Statistics about test cases (total, passed, failed are automatically collected based on tags).
 * With tags, you can [include or exclude](https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#by-tag-names) test cases to be executed.
@@ -321,8 +349,17 @@ Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
 
 ### [Setup]
 
+**[Setup]** (also known as ``Test Setup``) is something that is executed first before a test case, which is the opposite of the [``[Teardown]``](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases#teardown). It is, like the teardown, always a single keyword although there are other approaches when multiple keywords need to be used, and it is useful when certain actions need to be done and uniform for every run of every test case such as opening the browser as one example. Below is the syntax:
+
+```robotframework
+
+```
+
+
 
 ### [Teardown]
+
+**[Teardown]** (also known as ``Test Teardown``) is executed when a test case fails so it can be used for clean-up activities regardless if the test passes or fails such as, for example, closing the application. Furthermore, all the keywords in teardown are executed even if one of them fails.
 
 ```robotframework
 *** Keywords ***                   
