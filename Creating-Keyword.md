@@ -545,8 +545,8 @@ Keyword Name
 ``` 
 
 Below are some examples:
-* [Keyword has the teardown declared within itself.]()
-* [Keyword has the teardown declared outside of itself and is used as a variable.]()
+* [Keyword has the teardown declared within itself.](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#keyword-has-the-teardown-declared-within-itself)
+* [Keyword has the teardown declared outside of itself and is used as a variable.](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#keyword-has-the-teardown-declared-outside-of-itself-and-is-used-as-a-variable)
 
 ### Keyword has the teardown declared within itself.
 
@@ -654,7 +654,7 @@ Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
 
 ### [Timeout]
 
-**[Timeout]** in the settings table for the keywords area is identical to the syntax used with the [test case timeouts](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases#timeout). It will take two arguments: one for the time, and then another for the error message, although if no custom message is provided then the default error message ``Keyword timeout <time> exceeded`` will be used if the timeout occurs. Below are the possible syntax:
+**[Timeout]** in the settings table for the keywords area is identical to the syntax used with the [test case timeouts](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases#timeout). As of Robot Framework 3.0.1, custom timeout messages are deprecated. Below is the syntax for [Timeout]:
 
 ```robotframework
 *** Keywords ***                   
@@ -663,22 +663,127 @@ Keyword Name
     keyword          
 ``` 
 
-or
-
-```robotframework
-*** Keywords ***                   
-Keyword Name 
-    [Timeout]     Time Argument      Error Message Argument    
-    keyword          
-``` 
-
 Below are a few examples:
-* [Only Time Argument is provided as text.]()
-* [Only Time Argument is provided as variable.]()
-* [Both Time Argument and Error Message Argument are provided as text.]()
-* [Both Time Argument and Error Message Argument are provided as variables.]()
+* [Only Time Argument is provided as text.](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#only-time-argument-is-provided-as-text)
+* [Only Time Argument is provided as variable.](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Keyword#only-time-argument-is-provided-as-variable)
 
 ### Only Time Argument is provided as text.
+
+```robotframework
+*** Keywords ***
+Timeout Keyword Test3
+    [Documentation]         This keyword has the Timeout written directly
+    ...                     in the same keyword.
+    [Timeout]               30 seconds
+    Log To Console          ${\n}The timeout specified within the keyword is 30 seconds.
+
+*** Test Cases ***
+Timeout Test
+    Timeout Keyword Test 3
+
+```
+
+**Output:**
+
+```bash
+==============================================================================
+Key                                                                           
+==============================================================================
+Timeout Test                                                          
+The timeout specified within the keyword is 30 seconds.
+Timeout Test                                                          | PASS |
+------------------------------------------------------------------------------
+Key                                                                   | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
+```
+
+
 ### Only Time Argument is provided as variable.
-### Both Time Argument and Error Message Argument are provided as text.
-### Both Time Argument and Error Message Argument are provided as variables.
+
+```robotframework
+*** Keywords ***
+Timeout Keyword Test 1
+    [Documentation]         This keyword is to be used as a Timeout.
+    [Arguments]             ${timeout}
+    [Timeout]               ${timeout}
+    Log To Console          ${\n}${\n}Timeout is ${timeout}${\n}
+
+
+Timeout Keyword Test 2
+    [Documentation]         This keyword sets the other keyword as a variable and uses it.
+    Timeout Keyword Test 1  5 seconds  
+ 
+
+
+*** Test Cases ***
+Timeout Test
+    Timeout Keyword Test 2
+
+```
+
+**Output:**
+
+```bash
+==============================================================================
+Key                                                                           
+==============================================================================
+Timeout Test                                                          
+
+Timeout is 5 seconds
+
+Timeout Test                                                          | PASS |
+------------------------------------------------------------------------------
+Key                                                                   | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
+```
+
+Another example:
+
+```robotframework
+*** Variables ***
+${timeout}                 1 minute 10 seconds
+
+*** Keywords ***
+Timeout Keyword Test3
+    [Documentation]         This keyword has the Timeout written directly
+    ...                     in the same keyword.
+    [Timeout]               ${timeout}
+
+    Log To Console          ${\n}${\n}Timeout is ${timeout}${\n}
+
+*** Test Cases ***
+Timeout Test
+    Timeout Keyword Test 3
+
+```
+
+**Output:**
+
+```bash
+==============================================================================
+Key                                                                           
+==============================================================================
+Timeout Test                                                          
+
+Timeout is 1 minute 10 seconds
+
+Timeout Test                                                          | PASS |
+------------------------------------------------------------------------------
+Key                                                                   | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/cmsojtqa01/Desktop/4wiki/results/output.xml
+Log:     /home/cmsojtqa01/Desktop/4wiki/results/log.html
+Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
+```
