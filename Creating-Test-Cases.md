@@ -353,20 +353,142 @@ Report:  /home/cmsojtqa01/Desktop/4wiki/results/report.html
 **[Setup]** (also known as ``Test Setup``) is something that is executed first before a test case, which is the opposite of the [``[Teardown]``](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases#teardown). It is, like the teardown, always a single keyword although there are other approaches when multiple keywords need to be used, and it is useful when certain actions need to be done and uniform for every run of every test case such as opening the browser as one example. Below is the syntax:
 
 ```robotframework
+*** Settings ***
+Test Setup          Keyword
+```
+
+Below is an example of a working code that opens the Google Chrome browser and searches certain strings. The code uses the keywords from the [``Selenium Library``](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html) with specific keywords such as: [``Open Browser``](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html#Open%20Browser) and [``Press Keys``](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html#Press%20Keys) are used. Also, it works similarly to [``Suite Setup``](https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#suite-setup-and-teardown) except Suite Setup is for a suite.
+
+
+> **Note:** Remember to install the Selenium Library by going to your ``terminal`` and typing ``pip3 install robotframework-seleniumlibrary`` in order to be able to use the keywords from the library.
+
+```robotframework
+*** Settings ***
+Library                             SeleniumLibrary
+
+Test Setup                          Open Browser
+...                                 http://www.google.com
+...                                 Chrome        
+
+
+*** Variable ***
+#css selector of the elements
+${googlebar}                        css= .gLFyf
+
+
+*** Keywords ***
+Type and Search
+  [Documentation]                   Accepts an argument to search in google.
+  [Arguments]                       ${search}
+  Page Should Contain Element       ${googlebar}
+  Input Text                        ${googlebar}            ${search}
+  Press Keys                        none                    RETURN
+
+
+*** Test Case ***
+Search Robot Framework In Google
+  [Documentation]                   Passes the 'Robot Framework' string as argument.
+  [Tags]                            search-robot
+  Type and Search                   Robot Framework
+
+Search Selenium Library In Google
+  [Documentation]                   Passes the 'Selenium Library' string as argument.
+  [Tags]                            search-selenium
+  Type and Search                   Selenium Library
 
 ```
 
+**Output:**
+
+```bash
+==============================================================================
+Wiki                                                                          
+==============================================================================
+Search Robot Framework In Google :: Passes the 'Robot Framework' s... | PASS |
+------------------------------------------------------------------------------
+Search Selenium Library In Google :: Passes the 'Selenium Library'... | PASS |
+------------------------------------------------------------------------------
+Wiki                                                                  | PASS |
+2 critical tests, 2 passed, 0 failed
+2 tests total, 2 passed, 0 failed
+==============================================================================
+Output:  /home/lean/Desktop/4wiki/results/output.xml
+Log:     /home/lean/Desktop/4wiki/results/log.html
+Report:  /home/lean/Desktop/4wiki/results/report.html
+```
+
+Notice how when you run the code, although the ``Open Browser`` keyword is written in the ``*** Settings ***`` area as the keyword after the ``Test Setup`` and not within the keyword ``Type and Search``, the Open Browser is run after every test case. Furthermore, regardless if the test case passes or fails, it will not affect the following test case to be run.
 
 
 ### [Teardown]
 
-**[Teardown]** (also known as ``Test Teardown``) is executed when a test case fails so it can be used for clean-up activities regardless if the test passes or fails such as, for example, closing the application. Furthermore, all the keywords in teardown are executed even if one of them fails.
+**[Teardown]** (also known as ``Test Teardown``) is executed when a test case fails so it can be used for clean-up activities regardless if the test passes or fails such as, for example, closing the application. Furthermore, all the keywords in teardown are executed even if one of them fails. Also, it works similarly to [``Suite Teardown``](https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#suite-setup-and-teardown) except Suite Teardown is for a suite.
 
 ```robotframework
-*** Keywords ***                   
-Keyword Name             
-    keyword          
-``` 
+*** Settings ***
+Test Teardown          Keyword
+```
+
+In this area, we will be using the previous code shown in [Test Setup](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases#setup) but with the additional Selenium Library keyword [``Close Browser``](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html#Close%20Browser) after ``Test Teardown`` in order to close the browsers after a test case is run. 
+
+```robotframework
+*** Settings ***
+Library                             SeleniumLibrary
+
+Test Setup                          Open Browser
+...                                 http://www.google.com
+...                                 Chrome 
+
+Test Teardown                       Close Browser
+
+
+*** Variable ***
+#css selector of the elements
+${googlebar}                        css= .gLFyf
+
+
+*** Keywords ***
+Type and Search
+  [Documentation]                   Accepts an argument to search in google.
+  [Arguments]                       ${search}
+  Page Should Contain Element       ${googlebar}
+  Input Text                        ${googlebar}            ${search}
+  Press Keys                        none                    RETURN
+
+
+*** Test Case ***
+Search Robot Framework In Google
+  [Documentation]                   Passes the 'Robot Framework' string as argument.
+  [Tags]                            search-robot
+  Type and Search                   Robot Framework
+
+Search Selenium Library In Google
+  [Documentation]                   Passes the 'Selenium Library' string as argument.
+  [Tags]                            search-selenium
+  Type and Search                   Selenium Library
+
+```
+
+**Output:**
+
+```bash
+==============================================================================
+Wiki                                                                          
+==============================================================================
+Search Robot Framework In Google :: Passes the 'Robot Framework' s... | PASS |
+------------------------------------------------------------------------------
+Search Selenium Library In Google :: Passes the 'Selenium Library'... | PASS |
+------------------------------------------------------------------------------
+Wiki                                                                  | PASS |
+2 critical tests, 2 passed, 0 failed
+2 tests total, 2 passed, 0 failed
+==============================================================================
+Output:  /home/lean/Desktop/4wiki/results/output.xml
+Log:     /home/lean/Desktop/4wiki/results/log.html
+Report:  /home/lean/Desktop/4wiki/results/report.html
+```
+
+Now in this one, as stated previously, the ``Test Teardown`` will close the opened browser after every test case. 
 
 ### [Template]
 
