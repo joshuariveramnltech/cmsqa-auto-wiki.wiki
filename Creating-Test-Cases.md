@@ -690,8 +690,8 @@ Test Case Name
 ``` 
 
 Below are some examples for each of them:
-* [Test Timeout]()
-* [[Timeout]]()
+* [Test Timeout](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases#test-timeout)
+* [[Timeout]](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases#timeout-1)
 
 ### Test TImeout
 
