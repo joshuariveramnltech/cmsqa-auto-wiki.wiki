@@ -372,7 +372,7 @@ Test Setup                          Open Browser
 
 
 *** Variable ***
-#css selector of the elements
+#css selector of the element
 ${googlebar}                        css= .gLFyf
 
 
@@ -443,7 +443,7 @@ Test Teardown                       Close Browser
 
 
 *** Variable ***
-#css selector of the elements
+#css selector of the element
 ${googlebar}                        css= .gLFyf
 
 
@@ -492,6 +492,187 @@ Now in this one, as stated previously, the ``Test Teardown`` will close the open
 
 ### [Template]
 
+**[Template]** converts a normal keyword-driven test cases into data-driven tests. A ``keyword-driven`` test case is constructed from keywords and their possible arguments. In using the template, instead of repeating the same keyword multiple times per test case, it is possible to use it only once per test or once per file. Template arguments can accept both normal positional and named arguments, as well as arguments embedded to the keyword name.  However, it is not possible to define a template using variable. Below is the syntax:
+
+```robotframework
+*** Test Case ***
+Test case name
+    [Template]       keyword name
+    Argument
+```
+
+Below are examples where the same code used in Test Setup and Test Teardown is used, but with changes made to fit the syntax per category:
+* [Templates per Test Case]()
+* [Template using several arguments for one keyword]()
+* [Template used with For Loop]()
+
+### Template per Test Case
+
+```robotframework
+*** Settings ***
+Library                             SeleniumLibrary
+
+Test Setup                          Open Browser
+...                                 http://www.google.com
+...                                 Chrome 
+
+Test Teardown                       Close Browser
+
+
+*** Variable ***
+#css selector of the element
+${googlebar}                        css= .gLFyf
+
+
+*** Keywords ***
+Type and Search
+  [Documentation]                   Accepts an argument to search in google.
+  [Arguments]                       ${search}
+  Page Should Contain Element       ${googlebar}
+  Input Text                        ${googlebar}            ${search}
+  Press Keys                        none                    RETURN
+
+
+*** Test Case ***
+Search Robot Framework In Google
+  [Documentation]                   Passes the 'Robot Framework' string as argument.
+  [Template]                        Type and Search
+  Robot Framework
+
+Search Selenium Library In Google
+  [Documentation]                   Passes the 'Selenium Library' string as argument.
+  [Template]                        Type and Search
+  Selenium Library
+
+```
+
+**Output:**
+
+```bash
+==============================================================================
+Wiki                                                                          
+==============================================================================
+Search Robot Framework In Google :: Passes the 'Robot Framework' s... | PASS |
+------------------------------------------------------------------------------
+Search Selenium Library In Google :: Passes the 'Selenium Library'... | PASS |
+------------------------------------------------------------------------------
+Wiki                                                                  | PASS |
+2 critical tests, 2 passed, 0 failed
+2 tests total, 2 passed, 0 failed
+==============================================================================
+Output:  /home/lean/Desktop/4wiki/results/output.xml
+Log:     /home/lean/Desktop/4wiki/results/log.html
+Report:  /home/lean/Desktop/4wiki/results/report.html
+```
+
+It still functions how it is supposed to function as shown in the previous examples, just in this one the syntax used is for the template setting.
+
+### Template using several arguments for one keyword
+
+```robotframework
+*** Settings ***
+Library                             SeleniumLibrary
+
+Test Setup                          Open Browser
+...                                 http://www.google.com
+...                                 Chrome 
+
+Test Teardown                       Close Browser
+
+
+*** Variable ***
+#css selector of the element
+${googlebar}                        css= .gLFyf
+
+
+*** Keywords ***
+Passes the ${search} string as argument.
+  [Documentation]                   Accepts an argument to search in google.
+  # [Arguments]                       ${search}
+  Page Should Contain Element       ${googlebar}
+  Input Text                        ${googlebar}            ${search}
+  Press Keys                        none                    RETURN
+
+
+*** Test Case ***
+Template With Embedded Arguments
+  [Template]                        Passes the ${search} string as argument.
+  Robot Framework
+  Selenium Library
+
+```
+
+**Output**:
+
+```bash
+==============================================================================
+Wiki                                                                          
+==============================================================================
+Template With Embedded Arguments                                      | PASS |
+------------------------------------------------------------------------------
+Wiki                                                                  | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/lean/Desktop/4wiki/results/output.xml
+Log:     /home/lean/Desktop/4wiki/results/log.html
+Report:  /home/lean/Desktop/4wiki/results/report.html
+```
+
+In this one, two arguments: ``Robot Framework`` and ``Selenium Library`` were passed in a single test case. [Arguments] is omitted from the original code and the name of the keyword in the area ``*** Keywords ***`` is changed to something that accepts a variable. This reduces the amount of test case needed from 2 to just 1 to search both strings.
+
+### Template used with For Loop
+
+```robotframework
+*** Settings ***
+Library                             SeleniumLibrary
+
+Test Setup                          Open Browser
+...                                 http://www.google.com
+...                                 Chrome 
+
+Test Teardown                       Close Browser
+
+
+*** Variable ***
+#css selector of the element
+${googlebar}                        css= .gLFyf
+
+@{strings}                          Robot Framework         Selenium Library             
+
+*** Keywords ***
+Passes the ${search} string as argument.
+  [Documentation]                   Accepts an argument to search in google.
+  Page Should Contain Element       ${googlebar}
+  Input Text                        ${googlebar}            ${search}
+  Press Keys                        none                    RETURN
+
+
+*** Test Case ***
+Template and For Loops
+  [Template]                        Passes the ${search} string as argument.
+  FOR   ${item}   IN    @{strings}
+    ${item}
+  END
+
+```
+
+```bash
+==============================================================================
+Wiki                                                                          
+==============================================================================
+Template and For                                                      | PASS |
+------------------------------------------------------------------------------
+Wiki                                                                  | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/lean/Desktop/4wiki/results/output.xml
+Log:     /home/lean/Desktop/4wiki/results/log.html
+Report:  /home/lean/Desktop/4wiki/results/report.html
+```
+
+This approach is useful assuming there is a huge amount of strings we need to make the keyword search which reduces the need to specify everything again and again within the codes and it can just easily be edited in the variables itself.
 
 ### [Timeout]
 
