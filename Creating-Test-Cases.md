@@ -502,9 +502,9 @@ Test case name
 ```
 
 Below are examples where the same code used in Test Setup and Test Teardown is used, but with changes made to fit the syntax per category:
-* [Templates per Test Case]()
-* [Template using several arguments for one keyword]()
-* [Template used with For Loop]()
+* [Templates per Test Case](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases#template-per-test-case)
+* [Template using several arguments for one keyword](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases#template-using-several-arguments-for-one-keyword)
+* [Template used with For Loop](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Creating-Test-Cases#template-used-with-for-loop)
 
 ### Template per Test Case
 
@@ -587,8 +587,6 @@ ${googlebar}                        css= .gLFyf
 
 *** Keywords ***
 Passes the ${search} string as argument.
-  [Documentation]                   Accepts an argument to search in google.
-  # [Arguments]                       ${search}
   Page Should Contain Element       ${googlebar}
   Input Text                        ${googlebar}            ${search}
   Press Keys                        none                    RETURN
@@ -642,7 +640,6 @@ ${googlebar}                        css= .gLFyf
 
 *** Keywords ***
 Passes the ${search} string as argument.
-  [Documentation]                   Accepts an argument to search in google.
   Page Should Contain Element       ${googlebar}
   Input Text                        ${googlebar}            ${search}
   Press Keys                        none                    RETURN
@@ -674,10 +671,187 @@ Report:  /home/lean/Desktop/4wiki/results/report.html
 
 This approach is useful assuming there is a huge amount of strings we need to make the keyword search which reduces the need to specify everything again and again within the codes and it can just easily be edited in the variables itself.
 
+
+### [Timeout]
+
+**[Timeout]** sets the default timeout value for a test case or all test cases as there are two ways to write a timeout: ``Test Timeout`` which sets the value for all test cases, and ``[Timeout]`` which sets the value for that test case only. Below are the two syntax:
+
+```robotframework
+*** Settings ***
+Test Timeout        2 minutes
+```
+
+or
+
+```robotframework
+*** Test Case ***                   
+Test Case Name  
+    [Timeout]      Argument        
+``` 
+
+Below are some examples for each of them:
+* [Test Timeout]()
+* [[Timeout]]()
+
+### Test TImeout
+
+```robotframework
+*** Settings ***
+Library                             SeleniumLibrary
+
+Test Setup                          Open Browser
+...                                 http://www.google.com
+...                                 Chrome 
+
+Test Teardown                       Close Browser
+
+Test Timeout                        30 seconds
+
+*** Variable ***
+#css selector of the element
+${googlebar}                        css= .gLFyf
+
+@{strings}                          Robot Framework         Selenium Library         Appium             
+
+*** Keywords ***
+Passes the ${search} string as argument.
+  Page Should Contain Element       ${googlebar}
+  Input Text                        ${googlebar}            ${search}
+  Press Keys                        none                    RETURN
+
+
+*** Test Case ***
+Template and For Loops
+  [Template]                        Passes the ${search} string as argument.
+  FOR   ${item}   IN    @{strings}
+    ${item}
+  END
+
+```
+
+**Output:**
+
+```bash
+==============================================================================
+Wiki                                                                          
+==============================================================================
+Template and For Loops                                                | PASS |
+------------------------------------------------------------------------------
+Wiki                                                                  | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/lean/Desktop/4wiki/results/output.xml
+Log:     /home/lean/Desktop/4wiki/results/log.html
+Report:  /home/lean/Desktop/4wiki/results/report.html
+```
+
+If, say, the test somehow fails due to the timeout this is how things will be displayed(editing the code used where switching the timeout from 30 seconds to just 5 seconds to trigger an error and make the test fail):
+
+```bash
+==============================================================================
+Wiki                                                                          
+==============================================================================
+Template and For Loops                                                | PASS |
+------------------------------------------------------------------------------
+Wiki                                                                  | PASS |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+Output:  /home/lean/Desktop/4wiki/results/output.xml
+Log:     /home/lean/Desktop/4wiki/results/log.html
+Report:  /home/lean/Desktop/4wiki/results/report.html
+``` 
+
 ### [Timeout]
 
 ```robotframework
-*** Keywords ***                   
-Keyword Name             
-    keyword          
-``` 
+*** Settings ***
+Library                             SeleniumLibrary
+
+Test Setup                          Open Browser
+...                                 http://www.google.com
+...                                 Chrome 
+
+Test Teardown                       Close Browser
+
+*** Variable ***
+#css selector of the element
+${googlebar}                        css= .gLFyf
+${merriambar}                       css= #s-term
+
+@{googlesearch}                     Robot Framework         Selenium Library             
+
+@{definitionsearch}                 Framework definition    Library definition
+
+*** Keywords ***
+Passes the ${search} string as argument.
+  Page Should Contain Element       ${googlebar}
+  Input Text                        ${googlebar}            ${search}
+  Press Keys                        none                    RETURN
+
+Passes the ${word} to be searched with definition
+  Page Should Contain Element       ${googlebar}
+  Input Text                        ${googlebar}            ${word}
+  Press Keys                        none                    RETURN
+
+
+*** Test Case ***
+Template and For Loops for Google
+  [Template]                        Passes the ${search} string as argument.
+  [Timeout]                         30 seconds
+  FOR   ${item}   IN    @{googlesearch}
+    ${item}
+  END
+
+Template and For Loops for the Definition of words
+  [Template]                        Passes the ${word} to be searched with definition
+  [Timeout]                         30 seconds
+  FOR   ${item}   IN    @{definitionsearch}
+    ${item}
+  END
+
+```
+
+**Output:**
+
+```bash
+==============================================================================
+Wiki                                                                          
+==============================================================================
+Template and For Loops for Google                                     | PASS |
+------------------------------------------------------------------------------
+Template and For Loops for the Definition of words                    | PASS |
+------------------------------------------------------------------------------
+Wiki                                                                  | PASS |
+2 critical tests, 2 passed, 0 failed
+2 tests total, 2 passed, 0 failed
+==============================================================================
+Output:  /home/lean/Desktop/4wiki/results/output.xml
+Log:     /home/lean/Desktop/4wiki/results/log.html
+Report:  /home/lean/Desktop/4wiki/results/report.html
+```
+
+The changes in the code above is the addition of another test case that searches the definition of some words, plus the application of the [Timeout] within the test cases. As previously done, if the test cases fail due to the timeout then something similar to this will be displyed(the timeout values per test cases are changed to ``2 seconds`` and ``3 seconds`` respectively.):
+
+```bash
+==============================================================================
+Wiki                                                                          
+==============================================================================
+[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Test timeout 2 seconds exceeded.
+Template and For Loops for Google                                     | FAIL |
+Setup failed:
+Test timeout 2 seconds exceeded.
+------------------------------------------------------------------------------
+[ WARN ] Keyword 'Capture Page Screenshot' could not be run on failure: Test timeout 3 seconds exceeded.
+Template and For Loops for the Definition of words                    | FAIL |
+Test timeout 3 seconds exceeded.
+------------------------------------------------------------------------------
+Wiki                                                                  | FAIL |
+2 critical tests, 0 passed, 2 failed
+2 tests total, 0 passed, 2 failed
+==============================================================================
+Output:  /home/lean/Desktop/4wiki/results/output.xml
+Log:     /home/lean/Desktop/4wiki/results/log.html
+Report:  /home/lean/Desktop/4wiki/results/report.html
+```
