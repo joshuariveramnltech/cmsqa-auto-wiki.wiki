@@ -2,8 +2,8 @@
 > **Note:** ``Windows Appium`` already comes with the built-in Appium Inspector unlike Ubuntu. Ubuntu users need to install the ``Appium Inspector`` separately.
 ---
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[<img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Windows_logo_-_2012.svg" alt="windows_logo" width=80px title="Windows" />](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium#appium-installation-in-windows)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[<img src="https://assets.ubuntu.com/v1/57a889f6-ubuntu-logo112.png" alt="ubuntu_logo" width=80px title="Ubuntu" />](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium#appium-installation-in-ubuntu)
+[<img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Windows_logo_-_2012.svg" alt="windows_logo" width=80px title="Windows" />](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium-Setup#appium-installation-in-windows)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+[<img src="https://assets.ubuntu.com/v1/57a889f6-ubuntu-logo112.png" alt="ubuntu_logo" width=80px title="Ubuntu" />](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Appium-Setup#appium-installation-in-ubuntu)
 
 ***
 
