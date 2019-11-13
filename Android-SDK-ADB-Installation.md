@@ -88,8 +88,8 @@ Verify if the installation is successful by opening a new Command Prompt and typ
 ## Ubuntu(Linux):
 
 ### Content:
-* [Downloading and Setup of Android SDK ADB in Ubuntu](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Android-SDK-ADB-Installation#step-1-1)
-* [KVM error upon running virtual device fix]()
+* [Downloading and Setup of Android SDK ADB in Ubuntu](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Android-SDK-ADB-Installation#downloading-and-setup-of-android-sdk-adb-in-ubuntu)
+* [KVM error upon running virtual device fix](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Android-SDK-ADB-Installation#kvm-error-upon-running-virtual-device-fix)
 
 ***
 
