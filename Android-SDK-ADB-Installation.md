@@ -87,6 +87,14 @@ Verify if the installation is successful by opening a new Command Prompt and typ
 
 ## Ubuntu(Linux):
 
+### Content:
+* [Downloading and Setup of Android SDK ADB in Ubuntu](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Android-SDK-ADB-Installation#step-1-1)
+* [KVM error upon running virtual device fix]()
+
+***
+
+## Downloading and Setup of Android SDK ADB in Ubuntu
+
 ### Step 1:
 
 Download the ``Android SDK Tools`` in the link below (``go to the bottom of the page and find the text, ‘Other Download Options’ and download the ‘SDK Tools Only’``) or ``download the whole IDE according to your needs``) :
@@ -153,3 +161,49 @@ Go to the folder android-studio and open the terminal in the bin folder then typ
 ```
 
 ![Imgur](https://i.imgur.com/H9szLsC.png) 
+
+
+***
+
+## KVM Error upon running virtual device fix
+
+When in Android Virtual Device Manager, trying to run the virtual device, and this message is encountered:
+
+> KVM is required to run this AVD. /dev/kvm device: permission denied. Grant current user access to /dev/kvm 
+
+Below are the steps to be taken to fix it and make the virtual device work.
+
+### Step 1:
+
+Go to the terminal and type: ``sudo apt install qemu-kvm``, then do as the prompted.
+
+### Step 2:
+
+In order to check which users are in the ``kvm`` group, use the command: ``grep kvm /etc/group``. This will return the following:
+
+```bash
+kvm:x:some_number:
+```
+
+If after the colon ``:`` there is nothing then it means there are no users in the kvm group. 
+
+### Step 3:
+
+Since running a virtual device requires your user to gain permission to access ``/dev/kvm``, you need to add your user to the kvm group. You can do this by typing the command below:
+
+```bash
+sudo adduser $USER kvm
+```
+
+### Step 4:
+
+Next, in order to change the group membership live for your user, type the command below:
+
+```bash
+newgrp kvm
+```
+
+### Step 5:
+
+Finally, restart your pc, then try running your virtual device again. It should be able to run and function as intended.
+
