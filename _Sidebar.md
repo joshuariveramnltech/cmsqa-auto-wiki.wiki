@@ -44,5 +44,8 @@
 ### Company Custom Test Libraries
 * [rf-appiumextensionlibrary](https://github.com/MainSystemDev/rf-appiumextensionlibrary)
 * [rf-captchalibrary](https://github.com/MainSystemDev/rf-captchalibrary)
+  * [Keyword Documentation](https://mainsystemdev.github.io/rf-captchalibrary/)
+* [rf-httplibrary](https://github.com/MainSystemDev/rf-httplibrary)
+* [rf-seleniumextensionlibrary](https://github.com/MainSystemDev/rf-seleniumextensionlibrary)
 * [rf-userpoolibrary](https://github.com/MainSystemDev/rf-userpoollibrary)
-
+  * [Keyword Documentation](https://mainsystemdev.github.io/rf-userpoollibrary/)
