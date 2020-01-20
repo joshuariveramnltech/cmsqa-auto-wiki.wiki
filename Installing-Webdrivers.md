@@ -1,10 +1,20 @@
-## Introduction:
-Web Automation on both web and mobile web make use of the webdrivers. 
+### Introduction:
+A **Webdriver** is a web automation framework that allows you to execute your tests against different browsers and it also enables you to use a programming language in creating your test scripts.
 
-## Installation:
+Below is a list of the needed webdrivers:
+* Chromedriver (for Chrome) 
+* Geckodriver  (for Firefox)
 
-### Step 1:  
-Download the latest release of webdrivers [here](https://www.seleniumhq.org/download/).
+***
 
-### Step 2:  
-After Downloading the latest webdriver for your browser, add the ``webdriver`` file to your ``PATH``. You can either create a new folder where you will keep all your webdrivers then add the whole folder to your PATH or you can alternatively put the webdriver into a folder already existing in your PATH, both will give the same result.
+### Chromedriver
+
+#### To begin your installation of Android SDK, select your Operating System(OS) below:  
+---
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+[<img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Windows_logo_-_2012.svg" alt="windows_logo" width=80px title="Windows" />](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Android-SDK-ADB-Installation#windows)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+[<img src="https://assets.ubuntu.com/v1/57a889f6-ubuntu-logo112.png" alt="ubuntu_logo" width=80px title="Ubuntu" />](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Android-SDK-ADB-Installation#ubuntulinux)
+
+***
+
+### Geckodriver
