@@ -14,12 +14,14 @@ Below is a list of the needed webdrivers:
 #### To begin your installation of Android SDK, select your Operating System(OS) below:  
 ---
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[<img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Windows_logo_-_2012.svg" alt="windows_logo" width=80px title="Windows" />](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Android-SDK-ADB-Installation#windows)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[<img src="https://assets.ubuntu.com/v1/57a889f6-ubuntu-logo112.png" alt="ubuntu_logo" width=80px title="Ubuntu" />](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Android-SDK-ADB-Installation#ubuntulinux)
+[<img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Windows_logo_-_2012.svg" alt="windows_logo" width=80px title="Windows" />](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Installing-Webdrivers#windows)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+[<img src="https://assets.ubuntu.com/v1/57a889f6-ubuntu-logo112.png" alt="ubuntu_logo" width=80px title="Ubuntu" />](https://github.com/joshuariveramnltech/cmsqa-auto-wiki/wiki/Installing-Webdrivers#ubuntu)
 
 ***
 
 ## Windows
+
+
 
 ## Ubuntu
 
