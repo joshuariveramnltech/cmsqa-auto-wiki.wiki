@@ -36,11 +36,9 @@ Below is a list of the needed webdrivers:
 
 Go to [this link](https://sites.google.com/a/chromium.org/chromedriver/downloads).
 
-``google-chrome --version``
-
 ### Step 2:
 
-Find the version of Chrome you have in your computer, then download the ChromeDriver with the equivalent version. Remember to pick the zip that is compatible with Ubuntu. 
+Find the version of Chrome you have in your computer, then download the ChromeDriver with the equivalent version. 
 
 To get your Chrome's version, go to your terminal and type:
 
@@ -48,7 +46,7 @@ To get your Chrome's version, go to your terminal and type:
 
 ### Step 3: 
 
-Unzip the downloaded zip file, then put the file in a folder.
+Extract the contents of the zip file, then put them in a folder.
 
 ### Step 4:
 
