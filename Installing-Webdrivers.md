@@ -25,6 +25,16 @@ Below is a list of the needed webdrivers:
 
 ## Ubuntu
 
+
+
+### Pre-requisite:
+> Note: Be sure you have installed Google Chrome in your machine.
+
+### Installation:
+
+
+``google-chrome --version``
+
 ***
 
 ### Geckodriver
